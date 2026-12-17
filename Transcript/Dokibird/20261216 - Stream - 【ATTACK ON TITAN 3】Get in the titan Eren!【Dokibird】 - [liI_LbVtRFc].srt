@@ -1,0 +1,9137 @@
+1
+00:04:52,470 --> 00:04:53,510
+Yo everybody!
+
+2
+00:04:54,110 --> 00:04:55,390
+Want to see a magic trick?
+
+3
+00:04:57,050 --> 00:04:57,570
+Boop!
+
+4
+00:04:58,970 --> 00:04:59,850
+There I am!
+
+5
+00:05:00,110 --> 00:05:01,950
+Sorry I was, my magic trick lagged.
+
+6
+00:05:03,050 --> 00:05:06,890
+It's the latency between me and my magic.
+
+7
+00:05:07,410 --> 00:05:10,170
+I had 800 ping connecting to my magic.
+
+8
+00:05:10,630 --> 00:05:10,970
+Whoa!
+
+9
+00:05:12,070 --> 00:05:13,050
+Now you see me.
+
+10
+00:05:13,450 --> 00:05:14,890
+Now you don't.
+
+11
+00:05:15,930 --> 00:05:16,730
+Hello everybody.
+
+12
+00:05:16,750 --> 00:05:18,610
+Sorry I had to start the stream late today.
+
+13
+00:05:18,910 --> 00:05:20,170
+I had to wait for the game to download.
+
+14
+00:05:20,390 --> 00:05:29,430
+got the download uh code for the game itself and it's a very
+big game so i was uh waiting for my game to finish loading
+
+15
+00:05:29,430 --> 00:05:36,610
+up uh before i could start the stream anyway uh because like
+i knew if i stream and download it's gonna buffer a bit it's
+
+16
+00:05:36,610 --> 00:05:43,870
+gonna slow down the download even more so i wanted to make
+sure it's fully done before i jump right into it uh anyway
+
+17
+00:05:43,870 --> 00:05:45,530
+before i begin
+
+18
+00:05:50,390 --> 00:05:59,470
+attack on titan three whoa they realize it's they're already
+on their third game wow we um there you go anyway guys first
+
+19
+00:05:59,470 --> 00:06:10,870
+off i want to say thank you to koi techmo for sponsoring
+today's stream oh my god i choked on my spit optimal main
+
+20
+00:06:10,870 --> 00:06:17,870
+character here uh imagine erin eager dies from choking on
+his own spit
+
+21
+00:06:22,050 --> 00:06:24,690
+Anyway, let me start that again.
+
+22
+00:06:25,390 --> 00:06:28,610
+Thank you again to Koei Tecmo for sponsoring today's stream.
+
+23
+00:06:29,310 --> 00:06:35,230
+If you want to take on the Titans yourself, you can click on
+the link pinned in my chat or in the description below.
+
+24
+00:06:35,350 --> 00:06:37,350
+It will really help out the stream a lot.
+
+25
+00:06:37,730 --> 00:06:41,070
+And also, the sponsors will also attack on Titan as well.
+
+26
+00:06:41,430 --> 00:06:46,850
+So if you want to support me, my channel, or the sponsor,
+please feel free to click on the link pinned in my chat or
+
+27
+00:06:46,850 --> 00:06:47,810
+in the description below.
+
+28
+00:06:50,830 --> 00:06:59,190
+available uh now right now yes you can actually buy the game
+right now or even wish listed if you're thinking about it on
+
+29
+00:06:59,190 --> 00:07:10,890
+ps5 xbox series xs uh steam and nintendo switch 2 uh and
+yeah it's been available since december 10th um all right so
+
+30
+00:07:10,890 --> 00:07:17,170
+for those who are confused about uh what this game is all
+about if you ever seen attack on titan if you ever read the
+
+31
+00:07:17,170 --> 00:07:24,730
+manga attack on titan um you're like, oh, the third game, do
+I need to play Attack on Titan 1 or 2?
+
+32
+00:07:25,230 --> 00:07:26,170
+You don't have to.
+
+33
+00:07:26,230 --> 00:07:32,610
+You can just play Attack on Titan 3, because Attack on Titan
+3 compiles the complete Attack on Titan saga.
+
+34
+00:07:33,050 --> 00:07:40,130
+So the other games, they might not finish the saga or
+anything, but this one it has all from start to finish all
+
+35
+00:07:40,130 --> 00:07:41,550
+the way to the end.
+
+36
+00:07:42,650 --> 00:07:48,090
+Includes all of the entire series itself in Attack on Titan
+3.
+
+37
+00:07:49,110 --> 00:07:56,330
+So, and it also goes further than before so this game goes
+further than the other previous iterations of Attack on
+
+38
+00:07:56,330 --> 00:08:05,970
+Titan 1 and 2 and so it includes the first in-game
+appearance of the 9 Titans if you're wondering what is the 9
+
+39
+00:08:05,970 --> 00:08:06,330
+Titans?
+
+40
+00:08:06,730 --> 00:08:12,010
+Oh, dokey spoiler, I didn't even tell you guys what the 9
+Titans are maybe I don't even know what the 9 Titans are I
+
+41
+00:08:12,010 --> 00:08:17,170
+just know that includes the 9 Titans like, ooh, 9...
+
+42
+00:08:17,170 --> 00:08:18,410
+Oh, it's the 9...
+
+43
+00:08:18,410 --> 00:08:19,670
+Okay, wait, wait, actually, that is a spoiler.
+
+44
+00:08:20,050 --> 00:08:25,490
+So for those who don't know, they're like, what's your
+experience with Attack on Titan?
+
+45
+00:08:29,450 --> 00:08:34,190
+If you want to find out who the Nine Titans are, go buy the
+game right now and experience it yourself.
+
+46
+00:08:35,530 --> 00:08:36,990
+Great segue, Janky Bury.
+
+47
+00:08:44,190 --> 00:08:54,130
+So my experience with Attack on Titan I thought it was a,
+I've told a story before, but I originally thought a Titanic
+
+48
+00:08:54,130 --> 00:09:11,630
+on Titan was a comedy because my very first experience with
+Attack on Titan is that, is that I saw a GIF of the Titans,
+
+49
+00:09:12,650 --> 00:09:21,730
+but the GIF, like a video, sorry, I saw GIFs and videos of
+the Titans, and the video, it's, was the music over the
+
+50
+00:09:21,730 --> 00:09:22,870
+videos was the
+
+51
+00:09:26,330 --> 00:09:35,410
+Like that song Yeah, yeah like all the the tenants running
+and you're like So happy
+
+52
+00:09:38,840 --> 00:09:45,230
+That was the song underneath and I was like oh that's so
+funny.
+
+53
+00:09:45,470 --> 00:09:54,610
+That's pretty silly So then I was like let me watch the
+first episode because this looks like a very funny anime So
+
+54
+00:09:54,610 --> 00:09:59,990
+that was literally my first encounter of Attack on Titan.
+
+55
+00:10:00,610 --> 00:10:03,490
+So I watched the first episode.
+
+56
+00:10:04,330 --> 00:10:10,850
+And obviously, for those who've never watched the first
+episode, I went blind.
+
+57
+00:10:12,310 --> 00:10:14,410
+And I was like, oh, I can't wait to check out this comedy.
+
+58
+00:10:15,090 --> 00:10:16,010
+And I was like, wow.
+
+59
+00:10:16,630 --> 00:10:17,750
+Wow, that's beautiful.
+
+60
+00:10:17,890 --> 00:10:19,010
+The animation is beautiful.
+
+61
+00:10:19,250 --> 00:10:21,290
+I wonder when the funny Titan's going to show.
+
+62
+00:10:24,810 --> 00:10:33,070
+Yeah, yeah, and so, and then that part happened, we're going
+to know, you're going to see what it is, because I'm going
+
+63
+00:10:33,070 --> 00:10:39,490
+to be playing this game, if it encompasses the entire saga
+of Attack on Titan, that part happened, I was like, oh, I
+
+64
+00:10:39,490 --> 00:10:49,210
+don't think this is a comedy, guys, I was like, I don't
+think this is a comedy, I might have stumbled into something
+
+65
+00:10:49,210 --> 00:11:02,250
+else, particular part which you don't see it when I play the
+game but after that I did kept reading after the first
+
+66
+00:11:02,250 --> 00:11:11,150
+season I was like oh this is very interesting so I kept I
+kept reading the manga itself because I got you know I was
+
+67
+00:11:11,150 --> 00:11:18,770
+like this is a very interesting series but there was like
+one character that kept me hooked and it was Berthold he was
+
+68
+00:11:18,770 --> 00:11:24,430
+like you know how like you're like he wasn't even any of the
+main characters he barely talked or anything but there's
+
+69
+00:11:24,430 --> 00:11:34,810
+something about him not because he was tall i just thought i
+just thought he was cute okay i he was actually my my oshi
+
+70
+00:11:34,810 --> 00:11:46,450
+in the series um it was my oshi in the series and i actually
+bought a lot of merch uh like a lot of birthold merch
+
+71
+00:11:46,450 --> 00:11:53,670
+because like he was literally my favorite character all the
+entire scene like and all the He was my favorite and it was
+
+72
+00:11:53,670 --> 00:12:01,590
+before the twist too before I didn't even know when he was
+just a There's a twist in there And it was before I like I
+
+73
+00:12:01,590 --> 00:12:05,430
+knew anything else other than the fact that he was just in
+the corp Like the survey corp.
+
+74
+00:12:05,450 --> 00:12:12,450
+I didn't know anything else about him But there's something
+about him that liked and then obviously even though with the
+
+75
+00:12:12,450 --> 00:12:21,950
+twist I still liked him, but then there was another twist
+and then I dropped the manga Because I got really sad when
+
+76
+00:12:21,950 --> 00:12:22,730
+it happened.
+
+77
+00:12:23,530 --> 00:12:24,190
+There's a spoiler.
+
+78
+00:12:24,330 --> 00:12:25,630
+I got really sad.
+
+79
+00:12:26,170 --> 00:12:27,310
+And I dropped the manga.
+
+80
+00:12:27,530 --> 00:12:30,430
+I had to like, like, I had to have like a, what's the word?
+
+81
+00:12:30,590 --> 00:12:31,830
+A recuperating period.
+
+82
+00:12:33,590 --> 00:12:39,190
+I needed, I needed, there's a spoiler there for those who
+are like, I want, I want to know what happened to Brithold.
+
+83
+00:12:39,930 --> 00:12:43,410
+Like, mute the stream for like 15 seconds.
+
+84
+00:12:43,950 --> 00:12:44,970
+All right, I'll get, I'll give a cat out.
+
+85
+00:12:45,150 --> 00:12:49,510
+Five, four, three, two, one.
+
+86
+00:12:49,670 --> 00:12:50,430
+He dies.
+
+87
+00:12:54,750 --> 00:12:57,350
+So I had to grieve.
+
+88
+00:12:57,630 --> 00:12:59,350
+I had to have a mourning period.
+
+89
+00:13:00,350 --> 00:13:01,570
+I was like, no!
+
+90
+00:13:02,110 --> 00:13:04,870
+That's the only character I cared about.
+
+91
+00:13:05,570 --> 00:13:07,790
+I bought all that merch!
+
+92
+00:13:08,150 --> 00:13:09,670
+So I had a mourning period.
+
+93
+00:13:10,150 --> 00:13:11,870
+And I had a grieving period.
+
+94
+00:13:12,510 --> 00:13:14,510
+And yeah.
+
+95
+00:13:15,770 --> 00:13:18,690
+I thought of everybody, he will survive.
+
+96
+00:13:19,110 --> 00:13:23,170
+I thought of everyone, he will survive till the end.
+
+97
+00:13:26,610 --> 00:13:39,490
+yeah a daddy would be the one of the special ones and so so
+i had a morning period i had a grieving period where i just
+
+98
+00:13:39,490 --> 00:13:48,110
+i couldn't i had to like that like i needed a break before i
+got back into it so i before i got back into it and this by
+
+99
+00:13:48,110 --> 00:13:55,750
+the way this was from reading the manga the manga was like
+800 chapters ahead of the anime so this was I knew what was
+
+100
+00:13:55,750 --> 00:14:01,550
+gonna happen obviously before the anime so I was 800
+chapters in so like and then so I needed like a greeting
+
+101
+00:14:01,550 --> 00:14:10,750
+period before I could read the manga again because at least
+the anime we weren't there yet like we weren't there yet so
+
+102
+00:14:10,750 --> 00:14:16,970
+so that was that's my experience uh with attack on titan
+I've never actually played any of the attack on titan games
+
+103
+00:14:16,970 --> 00:14:25,450
+before uh but I do love uh like all the games that koi has
+made so i'm super looking forward to to checking it out for
+
+104
+00:14:25,450 --> 00:14:31,990
+the first time um and i heard like the controls are really
+fights like you're on like you're on the the maneuver gear
+
+105
+00:14:31,990 --> 00:14:38,950
+and everything so uh this is gonna be super interesting to
+check it out um nsd thank you super chat thank you thank you
+
+106
+00:14:38,950 --> 00:14:48,930
+what colossal tragedy for dokeeper thank you Super chat.
+
+107
+00:14:49,210 --> 00:14:49,330
+Thank you.
+
+108
+00:14:49,330 --> 00:14:49,990
+Thank you.
+
+109
+00:14:50,250 --> 00:14:50,870
+Jakarta.
+
+110
+00:14:51,150 --> 00:14:51,170
+Thank you.
+
+111
+00:14:51,330 --> 00:14:51,670
+Super chat.
+
+112
+00:14:51,810 --> 00:14:51,970
+Thank you.
+
+113
+00:14:52,370 --> 00:14:52,630
+Thank you.
+
+114
+00:14:53,750 --> 00:14:53,750
+Thank you.
+
+115
+00:14:53,770 --> 00:15:00,870
+Uh, let me double check something real quick before we
+begin.
+
+116
+00:15:01,910 --> 00:15:05,250
+Um, also, you get to play as your own protagonist.
+
+117
+00:15:05,550 --> 00:15:10,910
+So instead of Aaron Yeager, we're gonna be Doki
+
+118
+00:15:14,430 --> 00:15:17,290
+Doki Doki Yeager.
+
+119
+00:15:19,250 --> 00:15:20,990
+Or Joey, let me show you.
+
+120
+00:15:21,010 --> 00:15:22,830
+Doki, the chosen one.
+
+121
+00:15:25,730 --> 00:15:26,010
+Ye.
+
+122
+00:15:26,210 --> 00:15:27,790
+Oh, I was gonna say yeager.
+
+123
+00:15:31,630 --> 00:15:33,470
+My original character.
+
+124
+00:15:34,230 --> 00:15:35,330
+Doki, the chosen one.
+
+125
+00:15:35,610 --> 00:15:36,010
+Why?
+
+126
+00:15:38,990 --> 00:15:40,010
+Wait, wait.
+
+127
+00:15:40,570 --> 00:15:42,490
+Doki, chosen one.
+
+128
+00:15:43,610 --> 00:15:44,030
+Ye.
+
+129
+00:15:45,810 --> 00:15:46,970
+There you go.
+
+130
+00:15:47,130 --> 00:15:47,330
+The.
+
+131
+00:15:50,250 --> 00:15:51,270
+Oh yeah.
+
+132
+00:15:51,750 --> 00:15:52,370
+Attack on 10.
+
+133
+00:15:52,870 --> 00:15:53,710
+Attack on 10.
+
+134
+00:15:53,930 --> 00:15:54,070
+No.
+
+135
+00:15:54,270 --> 00:15:55,190
+Thank you for the super chat.
+
+136
+00:15:55,350 --> 00:15:56,090
+Thank you.
+
+137
+00:15:56,090 --> 00:15:56,710
+Thank you.
+
+138
+00:15:59,670 --> 00:16:02,550
+It's almost the same.
+
+139
+00:16:03,990 --> 00:16:04,950
+There you go.
+
+140
+00:16:05,670 --> 00:16:06,430
+There you go.
+
+141
+00:16:09,210 --> 00:16:09,550
+All right.
+
+142
+00:16:10,410 --> 00:16:14,730
+So I admit my original OC, please do not steal.
+
+143
+00:16:14,730 --> 00:16:32,590
+and apparently I'm gonna be from the same generation oh wait
+you're right Jaeger as Levi and Hanke Hanjis are Hanji
+
+144
+00:16:36,860 --> 00:16:44,420
+and there's also going to be like special missions too so I
+can build my own squad don't worry we're all going to live
+
+145
+00:16:45,280 --> 00:16:56,720
+you guys trust me right uh and there's gonna be like bonding
+opportunities and oh wait is there my is my discord oh sorry
+
+146
+00:16:56,720 --> 00:17:05,360
+my discord leo i guess they're practicing right now they're
+they're practicing for the tournament right now sorry about
+
+147
+00:17:05,360 --> 00:17:12,640
+that uh uh what else is there
+
+148
+00:17:16,200 --> 00:17:17,840
+Let me see, let me make sure.
+
+149
+00:17:18,740 --> 00:17:18,900
+Oh.
+
+150
+00:17:20,160 --> 00:17:23,200
+That's be a little bitch right now.
+
+151
+00:17:28,280 --> 00:17:28,440
+All right.
+
+152
+00:17:29,280 --> 00:17:31,520
+I think we're ready to jump right into it.
+
+153
+00:17:31,700 --> 00:17:32,440
+I'm excited.
+
+154
+00:17:33,160 --> 00:17:34,020
+Sound guy, are you here?
+
+155
+00:17:34,600 --> 00:17:38,460
+If not, to promote one of the mods to be a sound guy.
+
+156
+00:17:42,260 --> 00:17:42,720
+All right.
+
+157
+00:17:44,220 --> 00:17:45,780
+Let me plug in my controller.
+
+158
+00:17:47,320 --> 00:17:48,120
+All right.
+
+159
+00:17:48,240 --> 00:17:48,960
+There you go.
+
+160
+00:17:49,920 --> 00:17:51,300
+Joki, the chosen one, Jaeger.
+
+161
+00:17:53,160 --> 00:17:53,720
+That's right.
+
+162
+00:17:53,960 --> 00:17:54,500
+It's me.
+
+163
+00:17:55,380 --> 00:17:56,980
+I'm the chosen one.
+
+164
+00:17:57,100 --> 00:17:58,300
+Jealous, Aaron.
+
+165
+00:17:59,340 --> 00:18:01,600
+Aaron could never do what I do.
+
+166
+00:18:01,880 --> 00:18:03,160
+Keep everyone alive.
+
+167
+00:18:05,700 --> 00:18:06,880
+That's me.
+
+168
+00:18:09,540 --> 00:18:10,680
+The one...
+
+169
+00:18:10,680 --> 00:18:10,980
+Hey!
+
+170
+00:18:11,600 --> 00:18:11,960
+No!
+
+171
+00:18:12,600 --> 00:18:13,020
+Hey!
+
+172
+00:18:13,900 --> 00:18:14,660
+No!
+
+173
+00:18:15,600 --> 00:18:16,500
+All right.
+
+174
+00:18:19,200 --> 00:18:21,320
+I am the chosen one.
+
+175
+00:18:23,760 --> 00:18:26,620
+It's practically in my name.
+
+176
+00:18:33,140 --> 00:18:34,300
+Hello, everybody.
+
+177
+00:18:36,560 --> 00:18:37,080
+Everything in it.
+
+178
+00:18:37,160 --> 00:18:38,500
+Whoa, look at that!
+
+179
+00:18:38,840 --> 00:18:40,040
+Oh, that's me!
+
+180
+00:18:44,100 --> 00:18:45,300
+Oh, shit.
+
+181
+00:18:45,640 --> 00:18:47,460
+Yeah, I definitely know what we're gonna do.
+
+182
+00:18:50,260 --> 00:18:52,120
+Aaron, who cares about that guy?
+
+183
+00:18:54,200 --> 00:18:55,660
+It's the chosen one.
+
+184
+00:18:55,800 --> 00:18:56,340
+That's me!
+
+185
+00:18:56,880 --> 00:18:57,660
+That's me!
+
+186
+00:19:01,780 --> 00:19:03,340
+Where are we dropping, boys?
+
+187
+00:19:07,280 --> 00:19:07,980
+Whoa.
+
+188
+00:19:08,180 --> 00:19:09,460
+Oh, my God.
+
+189
+00:19:10,900 --> 00:19:11,360
+R2?
+
+190
+00:19:11,540 --> 00:19:12,140
+L2, sorry.
+
+191
+00:19:13,100 --> 00:19:14,160
+Oh, my God.
+
+192
+00:19:14,820 --> 00:19:16,220
+I'm so good.
+
+193
+00:19:17,640 --> 00:19:19,660
+Don't worry, the chosen one's here.
+
+194
+00:19:20,160 --> 00:19:22,180
+I didn't give myself that title.
+
+195
+00:19:22,200 --> 00:19:22,820
+of course.
+
+196
+00:19:24,740 --> 00:19:25,980
+That's what everybody calls me.
+
+197
+00:19:27,980 --> 00:19:31,440
+Wee-wee-wee-wee.
+
+198
+00:19:39,500 --> 00:19:40,140
+Let's bring up...
+
+199
+00:19:40,140 --> 00:19:40,940
+Dodge!
+
+200
+00:19:41,320 --> 00:19:43,280
+Yeah, naturally dodge that.
+
+201
+00:19:45,520 --> 00:19:49,040
+Yeah, didn't have any prompt telling me what to do.
+
+202
+00:19:49,780 --> 00:19:51,600
+That's right, get out of here!
+
+203
+00:19:53,360 --> 00:19:53,720
+Alright.
+
+204
+00:19:54,780 --> 00:19:55,040
+Whoa.
+
+205
+00:19:57,160 --> 00:20:00,680
+Oh, just chosen one's I'm just following my destiny.
+
+206
+00:20:02,880 --> 00:20:05,460
+Oh, I can combo.
+
+207
+00:20:08,040 --> 00:20:09,220
+That's it.
+
+208
+00:20:12,060 --> 00:20:12,060
+Square!
+
+209
+00:20:12,520 --> 00:20:12,920
+Square!
+
+210
+00:20:13,580 --> 00:20:14,680
+My special move!
+
+211
+00:20:14,920 --> 00:20:15,920
+My signature move!
+
+212
+00:20:16,580 --> 00:20:17,000
+Square!
+
+213
+00:20:17,520 --> 00:20:18,920
+Oh, what's she gonna do next?
+
+214
+00:20:19,740 --> 00:20:20,220
+Square?
+
+215
+00:20:23,200 --> 00:20:24,080
+Oh.
+
+216
+00:20:24,560 --> 00:20:24,840
+Oh.
+
+217
+00:20:24,920 --> 00:20:25,360
+Circle!
+
+218
+00:20:25,620 --> 00:20:27,020
+They never expect this.
+
+219
+00:20:27,580 --> 00:20:28,500
+Hold R.
+
+220
+00:20:28,560 --> 00:20:39,900
+two and then do sir okay oh my god nobody expects this move
+oh nobody expects me to do it again nobody expects me to do
+
+221
+00:20:39,900 --> 00:20:49,000
+it third time or a fourth oh wait triangle damn what you got
+okay to be fair okay wait let me turn up the overall to be
+
+222
+00:20:49,000 --> 00:20:56,080
+fair uh there was a setting where i could make it smooth
+where like the tutorial wouldn't enter like wouldn't pause
+
+223
+00:20:56,080 --> 00:21:04,580
+for me um but i felt like I'm I would forget what the moves
+were like killing it they're like do you want to make it a
+
+224
+00:21:04,580 --> 00:21:11,160
+smooth experience or like you want the tutorial to pause the
+game for you so you can read what what the tutorial what we
+
+225
+00:21:11,160 --> 00:21:26,520
+have we're telling you to do uh I said yes please pause uh I
+was like yes I would like you to pause please all right all
+
+226
+00:21:26,520 --> 00:21:34,320
+right I knew that I good okay square circle triangle i gotta
+remember all these moves
+
+227
+00:21:39,700 --> 00:21:49,520
+what mikasa that's not doki the chosen one yeager don't
+worry mikasa i got got him low for you you're welcome
+
+228
+00:21:53,000 --> 00:21:57,640
+you're welcome it was so hard to do honestly
+
+229
+00:22:06,240 --> 00:22:09,000
+Mikasa with the kill steal.
+
+230
+00:22:09,940 --> 00:22:10,760
+I know, right?
+
+231
+00:22:21,060 --> 00:22:21,660
+God.
+
+232
+00:22:23,040 --> 00:22:23,540
+Don't worry.
+
+233
+00:22:24,440 --> 00:22:25,900
+I'm going to be in the history books.
+
+234
+00:22:26,620 --> 00:22:27,640
+They'll remember me.
+
+235
+00:22:28,620 --> 00:22:30,300
+They won't delete me from the history.
+
+236
+00:22:36,300 --> 00:22:37,820
+Whoa, spoiler!
+
+237
+00:22:40,780 --> 00:22:52,800
+it's okay that none of this is gonna happen because I'm now
+that Doki the chosen one is here I'll stop all of it oh
+
+238
+00:22:55,860 --> 00:23:02,920
+that was the one thing that was stopping that was preventing
+them from stopping all of this happening I was just not
+
+239
+00:23:02,920 --> 00:23:10,260
+there I will change the timeline
+
+240
+00:23:21,950 --> 00:23:33,430
+Ooh Orisha Ma Maria Let's all go to the mall From the fruit
+flies fight back From the fruit flies perspective Thank you
+
+241
+00:23:33,430 --> 00:23:35,630
+for the super chat Thank you Thank you
+
+242
+00:23:47,570 --> 00:23:48,610
+sound Hanjo
+
+243
+00:23:56,410 --> 00:24:00,410
+oh sorry i have to pause it so i can up the volume a little
+bit more
+
+244
+00:24:05,450 --> 00:24:14,950
+me Oh, wait, it's my POV right now!
+
+245
+00:24:15,790 --> 00:24:16,170
+Oh my god!
+
+246
+00:24:21,670 --> 00:24:25,350
+I actually own the cape and a jacket.
+
+247
+00:24:25,550 --> 00:24:26,550
+That was...
+
+248
+00:24:26,550 --> 00:24:28,590
+That's how much I was invested in this.
+
+249
+00:24:28,770 --> 00:24:30,950
+I actually have the cape and the...
+
+250
+00:24:30,950 --> 00:24:33,110
+The cape and the jacket right there.
+
+251
+00:24:33,310 --> 00:24:34,190
+I own one.
+
+252
+00:24:39,860 --> 00:24:43,580
+Don't worry, now that I'm here, we'll all live.
+
+253
+00:24:48,680 --> 00:24:54,140
+Um, um, guys, I think my, I think my device is faulty, guys.
+
+254
+00:25:00,320 --> 00:25:01,520
+Guys, it's not me.
+
+255
+00:25:01,780 --> 00:25:06,440
+You guys know I passed with, I had 100% in my grade in the
+training corps, guys.
+
+256
+00:25:06,600 --> 00:25:07,140
+You know me.
+
+257
+00:25:08,900 --> 00:25:12,480
+That was, like, rank one in my team in the training corps.
+
+258
+00:25:14,300 --> 00:25:15,840
+Guys, wait up!
+
+259
+00:25:17,340 --> 00:25:21,460
+My machine, my maneuver machine is faulty!
+
+260
+00:25:23,180 --> 00:25:23,940
+Oh.
+
+261
+00:25:27,660 --> 00:25:28,860
+Alright.
+
+262
+00:25:30,120 --> 00:25:33,060
+String, use, hold to...
+
+263
+00:25:34,000 --> 00:25:34,240
+Oh!
+
+264
+00:25:35,420 --> 00:25:39,060
+I can like use boost momentum with it.
+
+265
+00:25:54,540 --> 00:25:56,160
+It's how it's an era supposed to be.
+
+266
+00:25:56,420 --> 00:25:57,560
+It looks like the brass.
+
+267
+00:25:57,720 --> 00:25:58,780
+I've got other ideas.
+
+268
+00:25:59,640 --> 00:26:00,500
+I need to do something.
+
+269
+00:26:02,980 --> 00:26:04,240
+Why don't you suggest retreat?
+
+270
+00:26:04,420 --> 00:26:07,060
+I could go suggest we pull out.
+
+271
+00:26:07,180 --> 00:26:10,800
+Is it just not both retreating?
+
+272
+00:26:12,480 --> 00:26:13,000
+Like...
+
+273
+00:26:15,180 --> 00:26:16,620
+We should leave.
+
+274
+00:26:16,840 --> 00:26:17,540
+We should leave.
+
+275
+00:26:20,600 --> 00:26:21,120
+Okay.
+
+276
+00:26:21,260 --> 00:26:32,620
+uh yeah it's like should we leave or should we leave um you
+know i could go suggest we oh okay you know what you should
+
+277
+00:26:32,620 --> 00:26:35,260
+suggest it not me he'll listen to you
+
+278
+00:26:43,940 --> 00:26:49,960
+yeah i feel like you should suggest it there's boyfriend
+
+279
+00:26:55,920 --> 00:26:58,320
+All right, sound guy.
+
+280
+00:26:58,440 --> 00:26:59,960
+Oh, actually, I can't adjust it yet.
+
+281
+00:27:01,040 --> 00:27:01,940
+I'm not afraid.
+
+282
+00:27:02,180 --> 00:27:03,560
+I'm the chosen one.
+
+283
+00:27:04,460 --> 00:27:04,860
+Yeah!
+
+284
+00:27:06,800 --> 00:27:07,440
+Oh, cool.
+
+285
+00:27:07,960 --> 00:27:09,120
+Oscar and Gido.
+
+286
+00:27:10,060 --> 00:27:10,680
+My teammates.
+
+287
+00:27:12,160 --> 00:27:14,060
+Who are definitely gonna live.
+
+288
+00:27:16,360 --> 00:27:16,680
+Okay.
+
+289
+00:27:17,860 --> 00:27:19,360
+I can bring up the dialogue slider.
+
+290
+00:27:19,500 --> 00:27:21,520
+I just don't know when I can.
+
+291
+00:27:22,220 --> 00:27:23,720
+Because, yeah.
+
+292
+00:27:27,260 --> 00:27:28,320
+Who is he?
+
+293
+00:27:29,580 --> 00:27:30,920
+He wasn't part of my team, guys.
+
+294
+00:27:33,820 --> 00:27:36,480
+Guys, he wasn't part of my team, guys.
+
+295
+00:27:36,840 --> 00:27:37,820
+It doesn't count.
+
+296
+00:27:41,960 --> 00:27:43,120
+That's Levi's squad.
+
+297
+00:27:45,600 --> 00:27:47,480
+He doesn't count, guys.
+
+298
+00:27:50,880 --> 00:27:51,600
+Alright.
+
+299
+00:27:55,820 --> 00:27:56,440
+That's right.
+
+300
+00:27:57,520 --> 00:27:58,580
+It didn't look like that!
+
+301
+00:27:58,920 --> 00:27:59,300
+Did you?
+
+302
+00:28:02,620 --> 00:28:03,080
+Did you?
+
+303
+00:28:04,100 --> 00:28:04,560
+Boom!
+
+304
+00:28:10,360 --> 00:28:11,060
+Yeah, Oscar!
+
+305
+00:28:11,460 --> 00:28:12,860
+This is a 1v1!
+
+306
+00:28:20,960 --> 00:28:22,000
+That's right.
+
+307
+00:28:22,060 --> 00:28:22,560
+Look at that.
+
+308
+00:28:22,720 --> 00:28:22,920
+See?
+
+309
+00:28:23,100 --> 00:28:24,400
+My squad's got this.
+
+310
+00:28:27,100 --> 00:28:31,960
+I told you My squads got this
+
+311
+00:28:36,120 --> 00:28:44,200
+We're all gonna live Not him, not him, not him Not him, he
+doesn't count That guy was Levi's squad mate
+
+312
+00:28:47,220 --> 00:28:53,500
+Everyone but that one guy Oh Perry Oh there's Perry's
+
+313
+00:28:58,920 --> 00:28:59,860
+Oh, shit.
+
+314
+00:29:01,660 --> 00:29:02,480
+Oh, God, Leo.
+
+315
+00:29:02,640 --> 00:29:04,080
+Come on, don't be a pussy.
+
+316
+00:29:04,300 --> 00:29:05,500
+Get back out there.
+
+317
+00:29:08,760 --> 00:29:09,600
+What are your orders?
+
+318
+00:29:09,620 --> 00:29:10,080
+Harry!
+
+319
+00:29:10,640 --> 00:29:11,460
+Damn it!
+
+320
+00:29:15,660 --> 00:29:17,200
+What do you mean, Oscar?
+
+321
+00:29:17,580 --> 00:29:18,840
+We're so healthy.
+
+322
+00:29:20,180 --> 00:29:21,200
+Oh, no.
+
+323
+00:29:23,620 --> 00:29:24,740
+Every time.
+
+324
+00:29:25,460 --> 00:29:27,060
+Oh, no.
+
+325
+00:29:28,180 --> 00:29:31,980
+Oscar, I need to tell you, I'm sorry, but you're not doing
+so well, so I've got to kick you out of the squad.
+
+326
+00:29:32,780 --> 00:29:35,000
+All right, Oscar's not part of my team, by the way.
+
+327
+00:29:40,120 --> 00:29:40,760
+Oh, shit.
+
+328
+00:29:53,280 --> 00:29:55,400
+Yeah, we had to transfer him, guys.
+
+329
+00:29:56,540 --> 00:29:58,220
+Technically, he wasn't part of my team.
+
+330
+00:30:08,440 --> 00:30:10,560
+I thought you were number one in your class.
+
+331
+00:30:10,780 --> 00:30:12,320
+I mean, did you just see my team?
+
+332
+00:30:12,440 --> 00:30:14,680
+There was a reason why I was number one.
+
+333
+00:30:19,140 --> 00:30:22,140
+Did you see my competition, guys?
+
+334
+00:30:23,340 --> 00:30:25,420
+No wonder I'm the chosen one.
+
+335
+00:30:33,240 --> 00:30:35,800
+I mean, I got him low for Edwin.
+
+336
+00:30:36,160 --> 00:30:37,680
+Just saying.
+
+337
+00:30:38,520 --> 00:30:39,980
+I'm just gonna save.
+
+338
+00:30:43,280 --> 00:30:45,980
+Who was the one that got him 1 HP?
+
+339
+00:30:47,060 --> 00:30:48,400
+Another kill steal.
+
+340
+00:30:54,500 --> 00:30:56,020
+It's okay, they're all sleeping.
+
+341
+00:30:56,180 --> 00:30:57,020
+My team will live.
+
+342
+00:30:59,680 --> 00:31:00,720
+Don't worry, squad.
+
+343
+00:31:01,180 --> 00:31:02,700
+We're gonna live till the rumbling.
+
+344
+00:31:07,200 --> 00:31:08,160
+Oh, shit.
+
+345
+00:31:08,940 --> 00:31:10,140
+Captain's not here!
+
+346
+00:31:12,680 --> 00:31:14,020
+Oh, man.
+
+347
+00:31:14,420 --> 00:31:16,680
+suck for whoever squad she was from.
+
+348
+00:31:18,220 --> 00:31:19,940
+I would never let that happen.
+
+349
+00:31:26,170 --> 00:31:27,990
+Whose squad just got wiped there?
+
+350
+00:31:28,590 --> 00:31:30,930
+Such amateur moves.
+
+351
+00:31:32,290 --> 00:31:34,810
+That was just about to save you.
+
+352
+00:31:39,450 --> 00:31:40,970
+You're so right, Levi.
+
+353
+00:31:42,010 --> 00:31:44,310
+A real captain bravely runs away.
+
+354
+00:31:49,340 --> 00:31:50,780
+That was a one-man squad.
+
+355
+00:31:50,800 --> 00:31:52,720
+My horse survived.
+
+356
+00:31:56,020 --> 00:31:57,060
+Hey guys.
+
+357
+00:31:57,720 --> 00:31:58,360
+Look everybody.
+
+358
+00:31:58,680 --> 00:31:59,280
+There's my squad.
+
+359
+00:32:03,540 --> 00:32:05,480
+See, I told you my squad's alive.
+
+360
+00:32:07,700 --> 00:32:08,280
+What's he carrying?
+
+361
+00:32:08,400 --> 00:32:09,300
+What was he carrying?
+
+362
+00:32:15,780 --> 00:32:16,500
+Yeah, see?
+
+363
+00:32:17,300 --> 00:32:19,000
+Not a total wipeout.
+
+364
+00:32:19,580 --> 00:32:21,220
+My horse and I lived.
+
+365
+00:32:29,970 --> 00:32:31,070
+Back at Maul Maria.
+
+366
+00:32:31,270 --> 00:32:31,510
+Whoops.
+
+367
+00:32:34,050 --> 00:32:36,390
+Sorry, let me say I had to check something real quick.
+
+368
+00:32:42,360 --> 00:32:43,380
+Oh, this is a scene where...
+
+369
+00:32:43,380 --> 00:32:45,240
+Oh, these are like additional scenes.
+
+370
+00:32:45,600 --> 00:32:48,420
+So, like, we never seen, like, what happened.
+
+371
+00:32:49,120 --> 00:32:49,840
+Oh, look at...
+
+372
+00:32:49,840 --> 00:32:52,480
+There's the side characters, Mikasa and Aaron.
+
+373
+00:32:53,140 --> 00:32:54,840
+They're not as important as me, of course.
+
+374
+00:33:00,110 --> 00:33:02,010
+Joki, why did you grab their recipe?
+
+375
+00:33:02,270 --> 00:33:03,410
+We can rest them.
+
+376
+00:33:03,750 --> 00:33:04,070
+Who?
+
+377
+00:33:04,350 --> 00:33:04,810
+I know.
+
+378
+00:33:06,330 --> 00:33:07,890
+They're not the main characters.
+
+379
+00:33:09,490 --> 00:33:11,970
+It don't matter as much as me.
+
+380
+00:33:33,390 --> 00:33:35,190
+Oh my god, that was the arm.
+
+381
+00:33:35,310 --> 00:33:36,730
+I was like, is that body part he's holding?
+
+382
+00:33:39,610 --> 00:33:40,870
+I'm sorry, ma'am.
+
+383
+00:33:41,250 --> 00:33:43,110
+He was not part of my squad, just so you know.
+
+384
+00:33:43,250 --> 00:33:44,550
+Everybody lived in my team.
+
+385
+00:33:47,130 --> 00:33:49,650
+Yeah, this is from the first episode, first chapter.
+
+386
+00:33:56,050 --> 00:33:57,150
+Look, you're lucky, ma'am.
+
+387
+00:33:57,290 --> 00:33:58,570
+At least you have a body to bury.
+
+388
+00:33:59,010 --> 00:34:00,250
+Some are just in a Titan.
+
+389
+00:34:02,570 --> 00:34:06,110
+There was a reason why he was ranked 20 in his class.
+
+390
+00:34:06,590 --> 00:34:07,750
+You should expect that.
+
+391
+00:34:18,810 --> 00:34:24,090
+Yeah, we saw the ocean and everything.
+
+392
+00:34:25,050 --> 00:34:25,050
+Oh,
+
+393
+00:34:31,530 --> 00:34:33,650
+my, I would have lied.
+
+394
+00:34:35,110 --> 00:34:36,870
+I would have fucking lied.
+
+395
+00:34:38,970 --> 00:34:41,490
+Like a real cat, like a real leading.
+
+396
+00:34:55,130 --> 00:34:55,470
+Oh.
+
+397
+00:35:06,800 --> 00:35:08,360
+Oh, yeah, Moses was so brave.
+
+398
+00:35:08,680 --> 00:35:10,740
+He killed, like, 67 Titans.
+
+399
+00:35:11,380 --> 00:35:12,200
+Oh, my God.
+
+400
+00:35:12,280 --> 00:35:13,180
+But then he got greedy.
+
+401
+00:35:18,680 --> 00:35:21,240
+I was a one-man squad.
+
+402
+00:35:21,460 --> 00:35:22,600
+What do you want me to do?
+
+403
+00:35:24,020 --> 00:35:25,700
+It was only me.
+
+404
+00:35:26,060 --> 00:35:28,040
+Oh my god, who killed the dove?
+
+405
+00:35:41,500 --> 00:35:43,880
+He had to break the record.
+
+406
+00:35:44,300 --> 00:35:45,620
+The titan-killing record.
+
+407
+00:35:46,220 --> 00:35:51,020
+Even the bird.
+
+408
+00:35:51,040 --> 00:35:52,460
+The roots aren't safe.
+
+409
+00:36:05,680 --> 00:36:08,480
+As me!
+
+410
+00:36:14,460 --> 00:36:17,260
+That's me!
+
+411
+00:36:17,920 --> 00:36:20,460
+That's me!
+
+412
+00:36:21,320 --> 00:36:22,960
+The Survey Corps!
+
+413
+00:36:23,360 --> 00:36:24,740
+Join the Survey Corps!
+
+414
+00:36:25,520 --> 00:36:28,700
+You'll have a 90% chance of not dying.
+
+415
+00:36:31,760 --> 00:36:32,040
+...
+
+416
+00:36:32,040 --> 00:36:32,080
+...
+
+417
+00:36:33,180 --> 00:36:33,860
+...
+
+418
+00:36:40,220 --> 00:36:41,420
+Don't worry, Yulian.
+
+419
+00:36:44,520 --> 00:36:45,200
+...
+
+420
+00:36:45,200 --> 00:36:45,220
+...
+
+421
+00:36:45,220 --> 00:36:45,280
+...
+
+422
+00:36:45,280 --> 00:36:45,300
+...
+
+423
+00:36:50,740 --> 00:36:55,220
+and not just, not casualties, then it won't account for the
+success.
+
+424
+00:36:59,380 --> 00:37:02,780
+Come on, everybody, join the Survey Corps!
+
+425
+00:37:03,840 --> 00:37:08,460
+The most fun unit of all the military units.
+
+426
+00:37:10,660 --> 00:37:12,960
+We have the most fun out of everybody.
+
+427
+00:37:13,860 --> 00:37:15,160
+You're just missing in action.
+
+428
+00:37:24,180 --> 00:37:29,300
+90% missing in action, 1% killed in action.
+
+429
+00:37:37,110 --> 00:37:40,410
+He looks very friendly.
+
+430
+00:38:00,870 --> 00:38:02,250
+See, look, they're smiling.
+
+431
+00:38:02,990 --> 00:38:04,370
+Jakato, are you a super chat?
+
+432
+00:38:04,390 --> 00:38:04,670
+Thank you.
+
+433
+00:38:04,990 --> 00:38:05,490
+Thank you.
+
+434
+00:38:06,530 --> 00:38:09,310
+Don't worry, the chosen one is here yet again.
+
+435
+00:38:27,620 --> 00:38:29,160
+I'm controlling this right now.
+
+436
+00:38:31,200 --> 00:38:32,440
+The hero's here.
+
+437
+00:38:35,100 --> 00:38:35,640
+I left it out.
+
+438
+00:38:35,800 --> 00:38:37,540
+You know I'm Levi's best friend.
+
+439
+00:38:38,240 --> 00:38:38,460
+Oh, look.
+
+440
+00:38:39,000 --> 00:38:40,480
+The background characters are here.
+
+441
+00:38:41,040 --> 00:38:41,280
+All right.
+
+442
+00:38:41,560 --> 00:38:42,960
+Back to what I was doing.
+
+443
+00:38:45,720 --> 00:38:46,360
+Oh, no.
+
+444
+00:38:46,540 --> 00:38:48,180
+I have PTSD.
+
+445
+00:38:48,960 --> 00:38:54,340
+Ah, fuck, I didn't get therapy for this.
+
+446
+00:38:57,160 --> 00:38:58,960
+I forgot to get therapy.
+
+447
+00:39:00,880 --> 00:39:03,480
+Oh, no, not the PTSD.
+
+448
+00:39:12,670 --> 00:39:15,930
+Oh, there's like, like, context.
+
+449
+00:39:16,050 --> 00:39:16,850
+The Survey Corps.
+
+450
+00:39:17,510 --> 00:39:20,110
+It's explore the world outside the walls.
+
+451
+00:39:20,990 --> 00:39:22,670
+The PTSD debuff.
+
+452
+00:39:22,810 --> 00:39:24,390
+God damn it, roll the debuff.
+
+453
+00:39:26,490 --> 00:39:28,450
+I fucked up my quick time event.
+
+454
+00:39:29,790 --> 00:39:30,770
+AR, thank you for the super chat.
+
+455
+00:39:30,910 --> 00:39:31,190
+Thank you.
+
+456
+00:39:31,250 --> 00:39:31,950
+Thank you.
+
+457
+00:39:32,850 --> 00:39:34,790
+Go, go, go, go.
+
+458
+00:39:34,790 --> 00:39:35,190
+Oh, God.
+
+459
+00:39:36,570 --> 00:39:37,110
+Oh, God.
+
+460
+00:39:37,210 --> 00:39:39,330
+Oh, no.
+
+461
+00:39:39,630 --> 00:39:39,690
+Oh.
+
+462
+00:39:50,350 --> 00:39:57,550
+The giant destroyed the giant's inlost was the Wall-Maria
+
+463
+00:40:04,990 --> 00:40:16,810
+And those who don't know the trainer for the training court
+was the guy who was the ex-leader of the survey court.
+
+464
+00:40:19,130 --> 00:40:27,610
+That's not kind of amateur thinking lost their entire squad
+in their first mission.
+
+465
+00:40:28,230 --> 00:40:28,890
+Kidding me, me.
+
+466
+00:40:35,630 --> 00:40:40,150
+Imagine, imagine having their entire squad done.
+
+467
+00:40:42,670 --> 00:40:43,730
+What a noob.
+
+468
+00:40:47,910 --> 00:40:48,770
+Couldn't be me.
+
+469
+00:40:48,930 --> 00:40:50,050
+I'm the chosen one.
+
+470
+00:40:50,470 --> 00:40:51,990
+It must be another Jaeger.
+
+471
+00:40:52,230 --> 00:40:54,770
+You know, spelled with ends with an E instead of an R.
+
+472
+00:40:55,390 --> 00:40:56,110
+See, I'm Eran.
+
+473
+00:40:56,370 --> 00:40:58,310
+I'm Doki, the chosen one Jaeger.
+
+474
+00:40:58,730 --> 00:40:59,570
+That ends with an R.
+
+475
+00:41:01,650 --> 00:41:04,030
+It might have been Doki, the chosen one Jaeger.
+
+476
+00:41:04,250 --> 00:41:05,450
+That ends with an E.
+
+477
+00:41:08,780 --> 00:41:10,480
+Also, my whole squad didn't get wiped.
+
+478
+00:41:10,620 --> 00:41:11,280
+My horse lived.
+
+479
+00:41:14,160 --> 00:41:14,580
+There.
+
+480
+00:41:15,700 --> 00:41:16,040
+There.
+
+481
+00:41:23,980 --> 00:41:24,580
+Oh,
+
+482
+00:41:29,940 --> 00:41:31,260
+the trading corp today?
+
+483
+00:41:33,020 --> 00:41:35,740
+Oh, am I supposed to, like, teach them?
+
+484
+00:41:36,940 --> 00:41:41,400
+Everything I know because of all my experience and accolades
+under my belt?
+
+485
+00:41:44,120 --> 00:41:44,720
+Oh,
+
+486
+00:41:51,740 --> 00:41:53,100
+I get to customize my face.
+
+487
+00:41:53,120 --> 00:41:53,540
+now.
+
+488
+00:41:54,360 --> 00:41:55,420
+Oh, I'll get a haircut.
+
+489
+00:41:57,340 --> 00:41:57,880
+Oh, my God.
+
+490
+00:41:57,980 --> 00:41:59,660
+What do I just look like Aaron Jaeger?
+
+491
+00:42:00,920 --> 00:42:01,360
+Wait.
+
+492
+00:42:02,660 --> 00:42:06,560
+Yeah, I'll be like, honestly, I mistaken identity.
+
+493
+00:42:08,720 --> 00:42:10,460
+Well, thank you for the super chat.
+
+494
+00:42:10,580 --> 00:42:10,720
+Thank you.
+
+495
+00:42:11,080 --> 00:42:11,560
+Thank you.
+
+496
+00:42:11,860 --> 00:42:12,280
+Thank you.
+
+497
+00:42:12,280 --> 00:42:12,880
+Hey, Doki.
+
+498
+00:42:13,020 --> 00:42:14,740
+I'm being attacked by Titan right now.
+
+499
+00:42:14,860 --> 00:42:18,700
+I hope the court unit that was here to save me doesn't have
+PTSD.
+
+500
+00:42:19,260 --> 00:42:20,740
+Thank you for the super chat.
+
+501
+00:42:20,820 --> 00:42:21,100
+Thank you.
+
+502
+00:42:21,500 --> 00:42:21,880
+Thank you.
+
+503
+00:42:22,440 --> 00:42:22,900
+Nepers.
+
+504
+00:42:23,120 --> 00:42:23,880
+Thank you, the super chat.
+
+505
+00:42:23,980 --> 00:42:24,560
+Thank you, thank you.
+
+506
+00:42:24,680 --> 00:42:28,560
+The VA has determined that your TSD is not service-related.
+
+507
+00:42:28,740 --> 00:42:31,200
+You'll have to pay out of pocket for therapy.
+
+508
+00:42:31,660 --> 00:42:32,220
+Thank you, the super chat.
+
+509
+00:42:32,260 --> 00:42:32,660
+Thank you, thank you.
+
+510
+00:42:32,720 --> 00:42:33,960
+I wonder if I can...
+
+511
+00:42:33,960 --> 00:42:34,740
+Okay, which one?
+
+512
+00:42:34,920 --> 00:42:36,000
+I assume this looks like Aaron.
+
+513
+00:42:37,020 --> 00:42:38,040
+Wait, can I...
+
+514
+00:42:38,040 --> 00:42:38,580
+I don't know how much...
+
+515
+00:42:38,580 --> 00:42:39,420
+Oh, I can!
+
+516
+00:42:39,620 --> 00:42:40,760
+All right, let me...
+
+517
+00:42:41,480 --> 00:42:42,540
+Let me see.
+
+518
+00:42:42,760 --> 00:42:43,140
+All right.
+
+519
+00:42:43,400 --> 00:42:44,460
+Let me see how...
+
+520
+00:42:45,400 --> 00:42:47,200
+Let me pull up Aaron's model.
+
+521
+00:42:47,880 --> 00:42:51,440
+You know, obviously, you can get me mistaken for Aaron.
+
+522
+00:42:51,640 --> 00:42:52,040
+I...
+
+523
+00:42:53,280 --> 00:43:11,400
+honest to stake Aaron Jaeger attack on Titan 3 let me grab
+this model real quick alright honestly I think that was
+
+524
+00:43:11,400 --> 00:43:18,020
+these oh my else you see the true Aaron Jaeger
+
+525
+00:43:21,120 --> 00:43:24,820
+let's see Ooh, these eyelashes, though.
+
+526
+00:43:25,900 --> 00:43:27,820
+I have time to look good.
+
+527
+00:43:30,680 --> 00:43:32,260
+I feel like these.
+
+528
+00:43:34,180 --> 00:43:34,860
+Let's see.
+
+529
+00:43:35,120 --> 00:43:36,180
+Oh, my God.
+
+530
+00:43:39,540 --> 00:43:39,960
+I don't know.
+
+531
+00:43:41,540 --> 00:43:42,940
+Oh, they're still...
+
+532
+00:43:44,460 --> 00:43:45,520
+Okay, wait, wait.
+
+533
+00:43:46,200 --> 00:43:46,840
+I think...
+
+534
+00:43:49,060 --> 00:43:50,140
+I think...
+
+535
+00:43:50,140 --> 00:43:51,200
+Is I heard this one?
+
+536
+00:43:51,200 --> 00:43:52,540
+Okay, we're going to keep this one for...
+
+537
+00:43:52,560 --> 00:44:00,180
+now and then we'll fix everything else what's the type all
+
+538
+00:44:03,280 --> 00:44:17,940
+right brownness there you go position all right uh oh my god
+there's the customization there's so much customization to
+
+539
+00:44:17,940 --> 00:44:26,480
+this okay let's see eyebrows okay they are busier he has
+bushy eyebrows Yeah, I think...
+
+540
+00:44:26,480 --> 00:44:27,660
+Okay, and then...
+
+541
+00:44:31,180 --> 00:44:32,140
+Wait, what is this?
+
+542
+00:44:32,620 --> 00:44:32,640
+Color?
+
+543
+00:44:41,740 --> 00:44:42,740
+Is it not black?
+
+544
+00:44:45,200 --> 00:44:45,560
+Alright.
+
+545
+00:44:46,640 --> 00:44:47,660
+Oh, there we go.
+
+546
+00:44:47,780 --> 00:44:48,380
+Oh, there we go.
+
+547
+00:44:48,460 --> 00:44:49,640
+That's what it is.
+
+548
+00:44:50,260 --> 00:44:50,620
+Uh...
+
+549
+00:44:51,260 --> 00:44:52,240
+Is it busier?
+
+550
+00:44:52,500 --> 00:44:53,720
+I think these are the busiest...
+
+551
+00:44:53,720 --> 00:44:54,480
+Oh, wait, I can't...
+
+552
+00:44:54,480 --> 00:44:54,760
+No.
+
+553
+00:44:58,040 --> 00:45:01,380
+No, these are the busiest that would make sense the most.
+
+554
+00:45:02,420 --> 00:45:03,400
+I mean, I could make it better.
+
+555
+00:45:03,480 --> 00:45:03,940
+Yeah, I can...
+
+556
+00:45:03,960 --> 00:45:05,100
+make increase the size.
+
+557
+00:45:07,680 --> 00:45:07,980
+Here we go.
+
+558
+00:45:08,800 --> 00:45:09,960
+And then...
+
+559
+00:45:11,800 --> 00:45:12,960
+Not Aaron.
+
+560
+00:45:13,700 --> 00:45:15,460
+I stand next to each other.
+
+561
+00:45:16,180 --> 00:45:16,760
+Next to him.
+
+562
+00:45:17,200 --> 00:45:18,140
+Being like, I don't...
+
+563
+00:45:18,140 --> 00:45:19,520
+I think we look very different.
+
+564
+00:45:22,460 --> 00:45:23,520
+His arch?
+
+565
+00:45:23,760 --> 00:45:24,960
+Maybe like...
+
+566
+00:45:26,780 --> 00:45:27,740
+Like that.
+
+567
+00:45:28,420 --> 00:45:29,960
+And then...
+
+568
+00:45:34,930 --> 00:45:36,250
+Alright, I think that's good.
+
+569
+00:45:36,630 --> 00:45:37,210
+Eyes.
+
+570
+00:45:40,190 --> 00:45:46,470
+um i literally think it's this i think it's this these are
+pro tag eyes right there these are arrowing when he still
+
+571
+00:45:46,470 --> 00:46:00,610
+had hope in his eyes oh wait yes this is arrow and jager
+eyes yeah yeah yeah wait sorry joki joki jager all right and
+
+572
+00:46:03,320 --> 00:46:13,680
+then i think that's good honestly i need to change the color
+there you are what are the colors of his eyes it's like
+
+573
+00:46:13,680 --> 00:46:19,060
+greenish right is
+
+574
+00:46:22,740 --> 00:46:41,260
+it that green or is it lighter like you mean Aaron looks
+similar to me I was born first wait Aaron Yeager excuse you
+
+575
+00:46:41,260 --> 00:46:58,480
+I was born first what are the color what are the color of
+aaron's ha yager's eyes okay they're green they are green i
+
+576
+00:46:58,480 --> 00:47:11,540
+knew it okay i think they're they are lighter though i'm
+pretty sure like like that right like that right
+
+577
+00:47:16,620 --> 00:47:27,620
+uh holy he's possessed when the trauma hits
+
+578
+00:47:32,820 --> 00:47:34,680
+all right uh
+
+579
+00:47:37,790 --> 00:47:42,130
+all right we're good okay i think the nose the nose is
+already
+
+580
+00:47:45,980 --> 00:47:50,820
+i want to just see what the other options are i think the
+nose is already pure Aaron.
+
+581
+00:47:51,740 --> 00:47:52,420
+I think we're good.
+
+582
+00:47:53,180 --> 00:47:53,640
+Mouth?
+
+583
+00:48:00,390 --> 00:48:01,790
+I think we're good here.
+
+584
+00:48:03,410 --> 00:48:04,910
+Wait, I can...
+
+585
+00:48:08,200 --> 00:48:09,580
+Let's get rid of the fullness.
+
+586
+00:48:09,960 --> 00:48:10,520
+The ears.
+
+587
+00:48:16,390 --> 00:48:18,210
+Alright, let's grab those ears.
+
+588
+00:48:20,690 --> 00:48:21,090
+Uh...
+
+589
+00:48:24,480 --> 00:48:26,640
+I think we're good on skin color.
+
+590
+00:48:30,530 --> 00:48:32,450
+That concludes it!
+
+591
+00:48:33,050 --> 00:48:33,730
+No.
+
+592
+00:48:34,530 --> 00:48:35,910
+How do I change the...
+
+593
+00:48:37,050 --> 00:48:38,290
+Oh, oh, there you go.
+
+594
+00:48:38,410 --> 00:48:38,650
+There's more.
+
+595
+00:48:42,620 --> 00:48:43,420
+Show hair.
+
+596
+00:48:45,540 --> 00:48:45,980
+There's more.
+
+597
+00:48:46,120 --> 00:48:47,160
+I was going to say there's no way.
+
+598
+00:48:47,280 --> 00:48:47,500
+All right.
+
+599
+00:48:47,580 --> 00:48:48,360
+Where is air?
+
+600
+00:48:48,460 --> 00:48:48,780
+Okay.
+
+601
+00:48:49,200 --> 00:48:51,160
+I think that's actually his hair.
+
+602
+00:48:52,160 --> 00:48:52,980
+I'm pretty sure.
+
+603
+00:48:53,060 --> 00:48:53,560
+Oh, wait, no.
+
+604
+00:48:53,880 --> 00:48:54,140
+Yes!
+
+605
+00:48:54,800 --> 00:48:55,600
+It's type one.
+
+606
+00:48:55,660 --> 00:48:56,200
+Because that's...
+
+607
+00:48:57,140 --> 00:48:58,600
+That's Armin Mikasa.
+
+608
+00:48:58,840 --> 00:48:59,520
+Okay, there we go.
+
+609
+00:48:59,740 --> 00:49:01,060
+Oh, now we're cooking.
+
+610
+00:49:02,060 --> 00:49:03,400
+Now we're cooking.
+
+611
+00:49:03,700 --> 00:49:04,020
+Okay.
+
+612
+00:49:05,780 --> 00:49:08,220
+It's like dark brown, I'm pretty sure.
+
+613
+00:49:08,780 --> 00:49:09,780
+It's like...
+
+614
+00:49:11,700 --> 00:49:12,120
+Uh...
+
+615
+00:49:15,080 --> 00:49:16,760
+It's like...
+
+616
+00:49:24,430 --> 00:49:25,730
+Like this.
+
+617
+00:49:27,010 --> 00:49:28,430
+I like how there's like...
+
+618
+00:49:29,110 --> 00:49:29,910
+Three colors.
+
+619
+00:49:30,130 --> 00:49:32,190
+Blonde, orange, or red.
+
+620
+00:49:34,230 --> 00:49:36,430
+Okay, it's like...
+
+621
+00:49:41,000 --> 00:49:42,220
+Like that, right?
+
+622
+00:49:49,510 --> 00:49:51,670
+Enough to know it's brown.
+
+623
+00:49:51,790 --> 00:49:57,630
+like this oh it's perfect wait i think we got it yeah and
+then
+
+624
+00:50:01,680 --> 00:50:18,100
+what even are the facial hair good i'm not erin almost
+almost i'm his cousin baron erin with a mustache it's like
+
+625
+00:50:18,100 --> 00:50:24,180
+people over like people with the disguises like i'm
+definitely not iron jagger i'm off.
+
+626
+00:50:25,260 --> 00:50:26,860
+Insert a one of...
+
+627
+00:50:28,080 --> 00:50:30,800
+We got a sort of one of mustache.
+
+628
+00:50:33,060 --> 00:50:35,380
+I do the mustache.
+
+629
+00:50:38,500 --> 00:50:41,600
+It's like Aaron, is Aaron with a mustache?
+
+630
+00:50:42,180 --> 00:50:45,000
+Is that this evil twin brother?
+
+631
+00:50:48,040 --> 00:50:49,940
+It's so good.
+
+632
+00:50:50,500 --> 00:50:51,940
+It's so good.
+
+633
+00:50:56,980 --> 00:51:13,540
+all right or do we want to build tramite mustache like wait
+which one do you want the handlebar or or this one or do you
+
+634
+00:51:13,540 --> 00:51:23,920
+want Aaron evil Aaron golden thank you for the super chat
+thank you thank you are you sure all right Which one?
+
+635
+00:51:24,180 --> 00:51:27,200
+The handlebar or this mustache?
+
+636
+00:51:28,640 --> 00:51:30,400
+Are you sure your mustache?
+
+637
+00:51:37,170 --> 00:51:38,650
+Aaron with a mustache.
+
+638
+00:51:39,850 --> 00:51:41,050
+I'll make a pull.
+
+639
+00:51:41,230 --> 00:51:43,670
+I'll make a pull while we look at the other stuff.
+
+640
+00:51:46,370 --> 00:51:47,530
+Which mustache?
+
+641
+00:51:48,470 --> 00:51:49,770
+And I'll make a third option.
+
+642
+00:51:49,930 --> 00:51:50,890
+No mustache.
+
+643
+00:51:51,830 --> 00:51:52,210
+No.
+
+644
+00:51:53,470 --> 00:51:54,010
+Um.
+
+645
+00:51:56,110 --> 00:51:56,690
+Handlebar.
+
+646
+00:51:57,070 --> 00:51:57,670
+Are you sure?
+
+647
+00:52:03,180 --> 00:52:04,960
+There we go.
+
+648
+00:52:08,040 --> 00:52:11,600
+While we- While you guys decide, I'll look at the other
+options.
+
+649
+00:52:15,940 --> 00:52:17,820
+Oh, I get to have war pain and stuff.
+
+650
+00:52:17,920 --> 00:52:20,200
+Oh, I get to have freckles and scars.
+
+651
+00:52:21,240 --> 00:52:24,520
+I get a retro become Monsieur Jaeger.
+
+652
+00:52:25,160 --> 00:52:26,140
+Monsieur Jaeger!
+
+653
+00:52:28,640 --> 00:52:30,640
+I'm an eyeshadow too.
+
+654
+00:52:34,720 --> 00:52:35,280
+Eyelash.
+
+655
+00:52:36,720 --> 00:52:38,600
+Ooh, wait, I swear it went a little bit.
+
+656
+00:52:38,720 --> 00:52:39,260
+Whoa!
+
+657
+00:52:41,860 --> 00:52:43,540
+Wait, I swear it went...
+
+658
+00:52:43,540 --> 00:52:44,280
+Yeah!
+
+659
+00:52:45,480 --> 00:52:49,440
+Now we're straying away further and further away from Aaron
+Yeager.
+
+660
+00:52:53,640 --> 00:52:54,740
+We'll do this.
+
+661
+00:52:55,220 --> 00:52:56,740
+Oh, I like that, actually.
+
+662
+00:53:04,330 --> 00:53:05,450
+Wait, uh...
+
+663
+00:53:07,530 --> 00:53:09,230
+There, a little subtle.
+
+664
+00:53:10,490 --> 00:53:13,090
+A little bit, I want to be a little subtle, you know?
+
+665
+00:53:16,270 --> 00:53:17,290
+Ooh, I'm blushing.
+
+666
+00:53:17,710 --> 00:53:18,650
+I'm blushing.
+
+667
+00:53:22,860 --> 00:53:24,400
+Like a subtle blush.
+
+668
+00:53:25,980 --> 00:53:26,740
+And then lips.
+
+669
+00:53:30,500 --> 00:53:31,680
+Alright, alright, we're good.
+
+670
+00:53:32,360 --> 00:53:32,920
+Yeah, the lash.
+
+671
+00:53:33,060 --> 00:53:36,240
+I know the eyelash really makes it whole.
+
+672
+00:53:38,320 --> 00:53:38,680
+Okay.
+
+673
+00:53:39,040 --> 00:53:39,440
+Okay.
+
+674
+00:53:41,760 --> 00:53:54,370
+uh well i can be like super tall what was the default we're
+really tiny gotta be super tall
+
+675
+00:53:57,720 --> 00:54:08,900
+all right what's the head size tiny aaron make him a short
+dude right you're so right he's short king
+
+676
+00:54:15,420 --> 00:54:23,260
+we want big aaron or short aaron Guys, what should we want?
+
+677
+00:54:24,980 --> 00:54:26,320
+Short, tiny evil Aaron.
+
+678
+00:54:31,080 --> 00:54:32,500
+That's not fair.
+
+679
+00:54:33,000 --> 00:54:34,080
+What about equality?
+
+680
+00:54:36,560 --> 00:54:37,640
+Wait a minute.
+
+681
+00:54:37,960 --> 00:54:39,560
+Wait, wait a minute.
+
+682
+00:54:39,920 --> 00:54:40,600
+Wait a minute.
+
+683
+00:54:40,960 --> 00:54:41,000
+Wait a minute.
+
+684
+00:54:41,080 --> 00:54:42,160
+Do I see the vision?
+
+685
+00:54:42,640 --> 00:54:43,080
+Do you see?
+
+686
+00:54:48,520 --> 00:54:50,360
+Do you see the vision?
+
+687
+00:54:50,840 --> 00:54:52,580
+Yeah, you said it, it's you.
+
+688
+00:54:56,000 --> 00:54:56,680
+No,
+
+689
+00:55:02,420 --> 00:55:03,740
+I do not.
+
+690
+00:55:09,000 --> 00:55:10,420
+All right, perfect.
+
+691
+00:55:11,960 --> 00:55:12,380
+Perfect.
+
+692
+00:55:13,700 --> 00:55:16,080
+All right, it looks like handlebar has one.
+
+693
+00:55:16,220 --> 00:55:18,000
+Let me put handlebar in there.
+
+694
+00:55:21,340 --> 00:55:22,020
+Yes.
+
+695
+00:55:25,680 --> 00:55:25,880
+Ooh.
+
+696
+00:55:28,040 --> 00:55:29,320
+There we go.
+
+697
+00:55:30,940 --> 00:55:31,140
+Uh.
+
+698
+00:55:37,310 --> 00:55:39,170
+Oh, that's cute though.
+
+699
+00:55:39,490 --> 00:55:40,610
+That's cute.
+
+700
+00:55:41,250 --> 00:55:41,590
+That's cute.
+
+701
+00:55:41,590 --> 00:55:42,230
+Once I wear.
+
+702
+00:55:43,610 --> 00:55:45,250
+I can have glasses on.
+
+703
+00:55:46,310 --> 00:55:47,270
+He's so cool.
+
+704
+00:55:48,070 --> 00:55:49,010
+I can have earrings?
+
+705
+00:55:49,230 --> 00:55:50,650
+What kind of earrings do I have on?
+
+706
+00:55:56,400 --> 00:55:57,080
+Alright.
+
+707
+00:55:57,240 --> 00:55:57,920
+Oh, voice.
+
+708
+00:55:58,220 --> 00:55:58,560
+Oh.
+
+709
+00:56:18,480 --> 00:56:20,360
+This sounds like Aaron the most.
+
+710
+00:56:21,180 --> 00:56:22,200
+Yeah, that sounds like him.
+
+711
+00:56:23,440 --> 00:56:24,740
+Wow, I could change his pitch.
+
+712
+00:56:26,800 --> 00:56:27,780
+Oh, that's cool.
+
+713
+00:56:32,060 --> 00:56:32,780
+That's cool.
+
+714
+00:56:34,840 --> 00:56:36,780
+Doing his lash cosplay.
+
+715
+00:56:37,160 --> 00:56:38,460
+Real, thank you with a super chat.
+
+716
+00:56:38,560 --> 00:56:38,780
+Thank you.
+
+717
+00:56:39,280 --> 00:56:39,660
+Thank you.
+
+718
+00:56:40,080 --> 00:56:41,180
+Oh, and I'm thinking with a super chat.
+
+719
+00:56:41,240 --> 00:56:41,400
+Thank you.
+
+720
+00:56:41,520 --> 00:56:41,860
+Thank you.
+
+721
+00:56:41,900 --> 00:56:43,060
+I don't know this Aaron person.
+
+722
+00:56:43,220 --> 00:56:44,500
+I'm Guy and Cognito.
+
+723
+00:56:44,920 --> 00:56:45,700
+Thank you with super chat.
+
+724
+00:56:45,760 --> 00:56:46,440
+Thank you.
+
+725
+00:56:46,440 --> 00:56:46,840
+Thank you.
+
+726
+00:56:47,560 --> 00:56:47,920
+Chikado.
+
+727
+00:56:48,120 --> 00:56:48,840
+Thank you with super chat.
+
+728
+00:56:48,880 --> 00:56:49,060
+Thank you.
+
+729
+00:56:49,180 --> 00:56:49,520
+Thank you.
+
+730
+00:56:49,600 --> 00:56:52,960
+To be honest, I'm expecting to see a doki inside inside the
+attack of Titan Engine.
+
+731
+00:56:53,380 --> 00:56:56,780
+But there's even more blurs and better than I thought it
+would be.
+
+732
+00:56:57,320 --> 00:56:57,940
+All right, guys.
+
+733
+00:56:58,760 --> 00:57:01,240
+Oh, wait, I didn't see the Kinoza art, guys.
+
+734
+00:57:01,460 --> 00:57:03,520
+Do we type 2?
+
+735
+00:57:05,160 --> 00:57:09,240
+Type 2 build or type 1 build?
+
+736
+00:57:10,040 --> 00:57:12,140
+The choice is in your hands.
+
+737
+00:57:17,060 --> 00:57:18,460
+Type yes.
+
+738
+00:57:19,840 --> 00:57:20,560
+Type 2.
+
+739
+00:57:21,080 --> 00:57:22,340
+2 fleet.
+
+740
+00:57:24,240 --> 00:57:25,820
+All right, we'll do type 2.
+
+741
+00:57:25,900 --> 00:57:26,820
+Oh, I can...
+
+742
+00:57:27,400 --> 00:57:27,640
+Oh.
+
+743
+00:57:29,220 --> 00:57:31,120
+Oh, but it's gonna hide it.
+
+744
+00:57:31,120 --> 00:57:32,060
+Hide it all!
+
+745
+00:57:33,020 --> 00:57:36,180
+Okay, we're definitely keep... Wait, wait a minute.
+
+746
+00:57:39,380 --> 00:57:40,940
+Give me a sec.
+
+747
+00:57:45,990 --> 00:57:46,570
+Let's see.
+
+748
+00:57:50,750 --> 00:57:53,050
+Alright, we definitely... We gotta keep the default.
+
+749
+00:57:53,250 --> 00:57:54,890
+We gotta keep the default on.
+
+750
+00:57:55,390 --> 00:57:57,050
+I like the jacket on.
+
+751
+00:57:57,170 --> 00:57:58,150
+It's more professional.
+
+752
+00:57:59,170 --> 00:58:00,230
+Oh, I could have goggles?
+
+753
+00:58:00,490 --> 00:58:00,690
+Oh.
+
+754
+00:58:01,430 --> 00:58:03,070
+Yeah, keep the goggles on.
+
+755
+00:58:03,790 --> 00:58:05,130
+Ooh, I like the gloves.
+
+756
+00:58:05,350 --> 00:58:06,950
+I honestly, I would rather just keep everything.
+
+757
+00:58:08,490 --> 00:58:08,790
+There's...
+
+758
+00:58:08,790 --> 00:58:09,150
+There's...
+
+759
+00:58:09,150 --> 00:58:09,930
+They're a classic.
+
+760
+00:58:11,510 --> 00:58:11,890
+Yeah.
+
+761
+00:58:12,310 --> 00:58:13,250
+That's a classic.
+
+762
+00:58:14,270 --> 00:58:14,850
+Are we safe?
+
+763
+00:58:14,970 --> 00:58:15,250
+Look.
+
+764
+00:58:15,750 --> 00:58:16,170
+Yes.
+
+765
+00:58:16,910 --> 00:58:18,890
+This is not Aaron Yeager.
+
+766
+00:58:24,240 --> 00:58:25,240
+Alright, how do I...
+
+767
+00:58:26,460 --> 00:58:26,900
+Yes.
+
+768
+00:58:27,000 --> 00:58:27,500
+Are you sure?
+
+769
+00:58:27,940 --> 00:58:28,120
+Yeah.
+
+770
+00:58:28,740 --> 00:58:29,260
+I gotta wait.
+
+771
+00:58:29,300 --> 00:58:30,680
+We should have went with the other rat stash.
+
+772
+00:58:31,200 --> 00:58:31,760
+Are you sure?
+
+773
+00:58:34,700 --> 00:58:36,220
+I'm having way too much fun.
+
+774
+00:58:36,240 --> 00:58:39,360
+on the on the character customization
+
+775
+00:58:46,960 --> 00:58:53,200
+all right give me a say i just gotta double check something
+take care and think
+
+776
+00:58:59,340 --> 00:59:01,980
+what is it this is the jacket
+
+777
+00:59:06,920 --> 00:59:08,320
+Really?
+
+778
+00:59:09,860 --> 00:59:12,880
+It's me, not Ayrgyz.
+
+779
+00:59:16,500 --> 00:59:19,540
+Who are you?
+
+780
+00:59:19,540 --> 00:59:19,960
+I'm Ayrgyz.
+
+781
+00:59:19,960 --> 00:59:33,420
+I don't know.
+
+782
+00:59:34,340 --> 00:59:38,240
+I don't know.
+
+783
+00:59:39,540 --> 00:59:43,420
+Of course.
+
+784
+00:59:44,540 --> 00:59:45,700
+That's too much of this.
+
+785
+00:59:50,960 --> 00:59:54,320
+Um, why does Aaron, Look like me.
+
+786
+00:59:56,360 --> 00:59:59,520
+I'll have you know I was born first.
+
+787
+01:00:00,640 --> 01:00:02,500
+I'm older, technically.
+
+788
+01:00:12,490 --> 01:00:12,990
+Pencil tip.
+
+789
+01:00:13,210 --> 01:00:13,910
+Thank you, a super chat.
+
+790
+01:00:13,930 --> 01:00:14,850
+Thank you, thank you, Doki.
+
+791
+01:00:14,970 --> 01:00:16,830
+Which type of, how would you want to have?
+
+792
+01:00:17,170 --> 01:00:19,690
+How long do you think you would survive an attack on Titan
+1?
+
+793
+01:00:19,770 --> 01:00:21,890
+I'll survive all the way to the end, of course.
+
+794
+01:00:24,010 --> 01:00:25,450
+I'd be the founding Titan.
+
+795
+01:00:28,130 --> 01:00:29,490
+Yeah, see, I have a must.
+
+796
+01:00:29,510 --> 01:00:42,910
+dash exactly all right now we can fix the uh this
+accessibility um okay all right up um and then we bring down
+
+797
+01:00:42,910 --> 01:00:53,130
+sound effects right i'm bringing this down real quick um and
+then up the overall
+
+798
+01:00:56,480 --> 01:01:06,020
+all right let me know if it's better sound guy let me see if
+it apply yeah What does it do I have?
+
+799
+01:01:06,120 --> 01:01:07,060
+Why should I say you game?
+
+800
+01:01:07,400 --> 01:01:08,360
+Oh, that day.
+
+801
+01:01:14,380 --> 01:01:15,700
+Aaron's got more chest.
+
+802
+01:01:16,220 --> 01:01:17,320
+Um, excuse me.
+
+803
+01:01:17,660 --> 01:01:18,820
+This is Doki.
+
+804
+01:01:19,280 --> 01:01:20,440
+The chosen one, Yager.
+
+805
+01:01:21,780 --> 01:01:22,540
+Can I talk to anybody?
+
+806
+01:01:22,660 --> 01:01:23,300
+No, not yet.
+
+807
+01:01:24,340 --> 01:01:25,580
+I should let me go this way.
+
+808
+01:01:26,800 --> 01:01:27,040
+Sprint.
+
+809
+01:01:27,440 --> 01:01:27,560
+Oh.
+
+810
+01:01:28,680 --> 01:01:29,420
+And sprint.
+
+811
+01:01:30,260 --> 01:01:31,340
+Jakarta, leave a super chest.
+
+812
+01:01:31,360 --> 01:01:32,200
+Thank you.
+
+813
+01:01:32,480 --> 01:01:32,700
+Sound guy.
+
+814
+01:01:32,800 --> 01:01:33,700
+Let me know the sounds better.
+
+815
+01:01:35,440 --> 01:01:38,980
+Uh, I have to go to the training corp.
+
+816
+01:01:39,440 --> 01:01:40,500
+I'll say hi to them.
+
+817
+01:01:45,350 --> 01:01:45,830
+Don't worry.
+
+818
+01:01:46,130 --> 01:01:48,010
+The chosen one here is here.
+
+819
+01:01:53,320 --> 01:01:54,100
+Um, excuse you.
+
+820
+01:01:54,180 --> 01:01:55,520
+I beat the fruit flies.
+
+821
+01:01:55,700 --> 01:01:56,920
+I won in the end.
+
+822
+01:01:57,840 --> 01:01:59,360
+There were multiple bodies.
+
+823
+01:01:59,840 --> 01:02:00,960
+There were multiple corpses.
+
+824
+01:02:02,740 --> 01:02:04,040
+I slayed them all.
+
+825
+01:02:04,280 --> 01:02:05,640
+Just like I'm going to slay all the Titans.
+
+826
+01:02:06,340 --> 01:02:09,320
+Oh, there's Sasha.
+
+827
+01:02:14,380 --> 01:02:15,740
+Get away from me.
+
+828
+01:02:16,220 --> 01:02:17,700
+Don't touch me.
+
+829
+01:02:19,560 --> 01:02:20,840
+Personal space.
+
+830
+01:02:24,520 --> 01:02:27,280
+You outstretched or killed, like a true squad leader.
+
+831
+01:02:38,050 --> 01:02:40,730
+You tell who are the main characters and who aren't.
+
+832
+01:02:41,990 --> 01:03:11,270
+none of them because it's me it's on here this game
+encompasses from beginning to the end of attack on titan so
+
+833
+01:03:11,270 --> 01:03:13,990
+i'm sure me a really long game too.
+
+834
+01:03:15,970 --> 01:03:18,270
+Oh my god, are you?
+
+835
+01:03:18,790 --> 01:03:19,870
+Are you Danny?
+
+836
+01:03:20,890 --> 01:03:25,350
+Oh my god.
+
+837
+01:03:26,050 --> 01:03:28,110
+He looks just like me.
+
+838
+01:03:36,160 --> 01:03:38,920
+He's the one copying me.
+
+839
+01:03:45,620 --> 01:03:46,660
+Impasa!
+
+840
+01:03:49,280 --> 01:03:50,880
+Why is he copying?
+
+841
+01:03:51,060 --> 01:03:53,740
+There can only be one Yeager.
+
+842
+01:03:56,540 --> 01:03:58,860
+The resemblance is uncanny.
+
+843
+01:04:11,080 --> 01:04:14,240
+I expect you all to show initiative.
+
+844
+01:04:20,360 --> 01:04:21,160
+Yes.
+
+845
+01:04:29,220 --> 01:04:30,600
+You versus the cooler.
+
+846
+01:04:31,200 --> 01:04:32,760
+You versus the cooler.
+
+847
+01:04:34,080 --> 01:04:34,180
+.
+
+848
+01:04:34,180 --> 01:04:34,220
+.
+
+849
+01:04:34,220 --> 01:04:34,260
+.
+
+850
+01:04:34,260 --> 01:04:34,640
+.
+
+851
+01:04:34,640 --> 01:04:35,280
+.
+
+852
+01:04:35,280 --> 01:04:36,020
+.
+
+853
+01:04:36,860 --> 01:04:37,660
+.
+
+854
+01:04:51,120 --> 01:04:53,920
+Oh my god, Spirit, I was so close.
+
+855
+01:04:54,320 --> 01:04:56,620
+I was so close to it.
+
+856
+01:04:58,960 --> 01:05:00,700
+Which was the real Aaron?
+
+857
+01:05:04,880 --> 01:05:08,640
+I think I did a really good job, guys.
+
+858
+01:05:09,140 --> 01:05:11,880
+I mean, it can't be Aaron.
+
+859
+01:05:12,040 --> 01:05:12,900
+He has a mustache.
+
+860
+01:05:17,180 --> 01:05:19,120
+What you talking about?
+
+861
+01:05:19,140 --> 01:05:21,680
+They don't look the same at all.
+
+862
+01:05:22,400 --> 01:05:24,060
+This one has a mustache.
+
+863
+01:05:30,460 --> 01:05:32,380
+You're in the same picture.
+
+864
+01:05:39,740 --> 01:05:41,700
+I should have made it more tad.
+
+865
+01:05:41,940 --> 01:05:42,920
+God damn it.
+
+866
+01:05:43,000 --> 01:05:43,620
+This is the area.
+
+867
+01:05:44,000 --> 01:05:45,460
+Look, I was an engineer.
+
+868
+01:05:46,040 --> 01:05:48,080
+I quit the survey corps.
+
+869
+01:05:49,120 --> 01:05:49,940
+I retired.
+
+870
+01:05:50,780 --> 01:05:52,640
+I'm not in the sun anymore.
+
+871
+01:05:52,720 --> 01:05:57,460
+I just god damn it forgot about that
+
+872
+01:06:02,820 --> 01:06:07,900
+The inside air versus the outside air
+
+873
+01:06:11,320 --> 01:06:25,250
+Exactly You won't become I'm a scout.
+
+874
+01:06:27,270 --> 01:06:28,410
+It's a PTSD.
+
+875
+01:06:30,110 --> 01:06:31,510
+It's a PTSD.
+
+876
+01:06:37,790 --> 01:06:40,650
+It's like talking to him here.
+
+877
+01:06:41,950 --> 01:06:53,290
+He's like talking to him here.
+
+878
+01:06:53,690 --> 01:06:54,170
+He's like talking to a mirror.
+
+879
+01:06:54,170 --> 01:06:59,050
+I think I had done myself in this time, guys.
+
+880
+01:07:12,930 --> 01:07:16,470
+Guys, I just haven't seen the sun in a long time.
+
+881
+01:07:16,770 --> 01:07:17,750
+It's been a while.
+
+882
+01:07:18,530 --> 01:07:19,490
+I'm an engineer.
+
+883
+01:07:28,230 --> 01:07:28,770
+Okay,
+
+884
+01:07:33,490 --> 01:07:35,770
+bring down overall Titan bit.
+
+885
+01:07:35,950 --> 01:07:36,280
+All right.
+
+886
+01:07:36,810 --> 01:07:38,910
+Let me fix that real quick, guys.
+
+887
+01:07:40,990 --> 01:07:43,010
+All right, let me know what's better sound, yeah.
+
+888
+01:07:43,270 --> 01:07:47,610
+All right.
+
+889
+01:07:57,250 --> 01:07:58,830
+I got you.
+
+890
+01:07:59,310 --> 01:07:59,970
+I got you, bro.
+
+891
+01:08:01,150 --> 01:08:01,590
+All right.
+
+892
+01:08:02,190 --> 01:08:02,670
+Let's see.
+
+893
+01:08:02,750 --> 01:08:03,830
+Talk with the cadets.
+
+894
+01:08:07,660 --> 01:08:08,660
+They're like over here.
+
+895
+01:08:11,640 --> 01:08:12,700
+How do I get there?
+
+896
+01:08:12,900 --> 01:08:13,640
+Oh, they're over here.
+
+897
+01:08:13,780 --> 01:08:14,120
+Sorry.
+
+898
+01:08:16,000 --> 01:08:18,140
+This Aaron Yugi gets lost.
+
+899
+01:08:19,460 --> 01:08:21,340
+Where's the giant exclamation point?
+
+900
+01:08:24,160 --> 01:08:24,840
+Oh, wait.
+
+901
+01:08:24,840 --> 01:08:27,180
+No, this is the...
+
+902
+01:08:27,180 --> 01:08:27,920
+Is that not?
+
+903
+01:08:28,240 --> 01:08:28,880
+Is it here?
+
+904
+01:08:29,820 --> 01:08:31,040
+Oh, they already get lost.
+
+905
+01:08:31,700 --> 01:08:32,560
+Yeah, it is here.
+
+906
+01:08:33,980 --> 01:08:35,380
+Oh, and fast travel.
+
+907
+01:08:35,540 --> 01:08:37,600
+I thought, okay, we're gonna fast travel a little bit back.
+
+908
+01:08:39,240 --> 01:08:39,680
+Alright.
+
+909
+01:08:40,380 --> 01:08:40,940
+Oh, I, okay.
+
+910
+01:08:41,260 --> 01:08:44,120
+If I, okay, I can technically I can change it.
+
+911
+01:08:44,160 --> 01:08:46,840
+I can make it more accurate.
+
+912
+01:08:51,760 --> 01:08:53,700
+Officer chosen one Yeager.
+
+913
+01:08:56,460 --> 01:08:58,100
+I'm glad this is voice acting.
+
+914
+01:08:58,800 --> 01:08:59,320
+It's really cool.
+
+915
+01:09:01,840 --> 01:09:05,660
+It looks very pretty, yeah.
+
+916
+01:09:10,360 --> 01:09:12,780
+You need to place in top 10, bro.
+
+917
+01:09:13,740 --> 01:09:24,160
+I think you think it was super chat.
+
+918
+01:09:24,840 --> 01:09:25,020
+you.
+
+919
+01:09:25,640 --> 01:09:26,800
+Gordon, take a super chat.
+
+920
+01:09:26,860 --> 01:09:27,500
+Thank you.
+
+921
+01:09:27,500 --> 01:09:29,560
+Solid Yeager and Liquid Yeager.
+
+922
+01:09:30,340 --> 01:09:30,460
+Thank you.
+
+923
+01:09:30,720 --> 01:09:30,940
+Super chat.
+
+924
+01:09:31,040 --> 01:09:31,140
+Thank you.
+
+925
+01:09:31,580 --> 01:09:33,160
+Oh, I'm definitely solid Yeager.
+
+926
+01:09:37,120 --> 01:09:38,360
+Oh my gosh.
+
+927
+01:09:38,500 --> 01:09:39,340
+Am I getting bribed?
+
+928
+01:09:40,040 --> 01:09:40,680
+Oh, Gene.
+
+929
+01:09:40,920 --> 01:09:43,100
+You know how to get to the top.
+
+930
+01:09:43,180 --> 01:09:45,500
+You're practically made for the military.
+
+931
+01:09:47,720 --> 01:09:54,200
+You feel like you and Gene have a deep relationship and
+build trust between yourself and your comrades by talking to
+
+932
+01:09:54,200 --> 01:10:01,480
+them or them gifts as your trust grows you stand to benefit
+from uh your relationship in ways that depends on your
+
+933
+01:10:01,480 --> 01:10:12,260
+comrades personality speaking with comrades who have a green
+icon above them will grant you a gift oh my god i'm not
+
+934
+01:10:12,260 --> 01:10:22,600
+gonna comment i'm not gonna comment about it all right wait
+wait okay we got sad all right okay i can make this i can
+
+935
+01:10:22,600 --> 01:10:25,600
+make this more accurate Give me a sec.
+
+936
+01:10:25,840 --> 01:10:27,440
+I can make this more accurate.
+
+937
+01:10:27,560 --> 01:10:28,500
+I just need to...
+
+938
+01:10:28,500 --> 01:10:29,420
+Alright, there we go.
+
+939
+01:10:30,000 --> 01:10:30,220
+Okay.
+
+940
+01:10:30,640 --> 01:10:31,860
+I gotta take a screenshot.
+
+941
+01:10:32,500 --> 01:10:32,960
+I...
+
+942
+01:10:36,380 --> 01:10:38,580
+I can make this more accurate.
+
+943
+01:10:41,300 --> 01:10:41,780
+Alright.
+
+944
+01:10:42,340 --> 01:10:42,760
+Oh, fuck.
+
+945
+01:10:42,900 --> 01:10:43,940
+I can't take a screenshot.
+
+946
+01:10:44,760 --> 01:10:45,640
+God damn it.
+
+947
+01:10:46,640 --> 01:10:48,900
+My snipping tool paused the game.
+
+948
+01:10:50,020 --> 01:10:50,420
+No!
+
+949
+01:10:54,270 --> 01:10:55,390
+Okay, that's fine.
+
+950
+01:10:55,510 --> 01:10:55,730
+That's fine.
+
+951
+01:10:55,790 --> 01:10:56,950
+I can memorize this.
+
+952
+01:10:57,510 --> 01:10:59,830
+Alright, okay, I need a change.
+
+953
+01:11:00,290 --> 01:11:01,590
+I just didn't make him tan.
+
+954
+01:11:01,750 --> 01:11:02,330
+That's it.
+
+955
+01:11:02,650 --> 01:11:07,790
+Wait, actually, no, it's fine because it makes sense that
+I'm not tan It makes sense guys.
+
+956
+01:11:08,610 --> 01:11:10,110
+Is it the tan or the nose too?
+
+957
+01:11:10,650 --> 01:11:11,910
+Maybe the nose as well.
+
+958
+01:11:12,550 --> 01:11:15,510
+Let me see All right, I need you to okay, wait.
+
+959
+01:11:16,510 --> 01:11:17,870
+Oh, no, the nose is perfect.
+
+960
+01:11:18,270 --> 01:11:26,130
+I think it's because his eyes are smaller No, it's just
+because I have eyelashes on but I think I'm not changing the
+
+961
+01:11:26,130 --> 01:11:47,390
+eyelash the shirt i don't have a shirt guys i don't i don't
+have a shirt it's literally okay the hair could be a little
+
+962
+01:11:47,390 --> 01:11:54,870
+lightweight yeah okay i just need to make the hair a little
+lighter but everything else is practically the same it's
+
+963
+01:11:54,870 --> 01:11:58,250
+just he wasn't he's not That's the only thing I'm missing.
+
+964
+01:11:58,990 --> 01:11:59,370
+Wait, let's see.
+
+965
+01:11:59,410 --> 01:12:00,970
+I think there's a mirror here.
+
+966
+01:12:02,330 --> 01:12:03,550
+Oh, this is where people are eating.
+
+967
+01:12:03,810 --> 01:12:05,830
+Where the heck is the mirror?
+
+968
+01:12:09,750 --> 01:12:10,790
+Gotta find the mirror.
+
+969
+01:12:10,850 --> 01:12:12,230
+This is very important, guys.
+
+970
+01:12:13,410 --> 01:12:15,470
+I got perfect Aaron.
+
+971
+01:12:16,790 --> 01:12:17,910
+Sorry, not Aaron.
+
+972
+01:12:19,190 --> 01:12:19,890
+I think it's here.
+
+973
+01:12:20,430 --> 01:12:21,630
+I'm pretty sure.
+
+974
+01:12:22,690 --> 01:12:23,830
+This is where I came out of.
+
+975
+01:12:23,850 --> 01:12:24,450
+This is my engineer.
+
+976
+01:12:24,490 --> 01:12:25,510
+Yeah, this is my office.
+
+977
+01:12:26,050 --> 01:12:26,630
+There you go.
+
+978
+01:12:27,950 --> 01:12:38,870
+it's okay all right change appearance all right it's the
+hair okay hair color
+
+979
+01:12:42,440 --> 01:12:57,190
+it's like there we go yeah there we go no okay we can slowly
+become more tan oh yeah
+
+980
+01:13:02,750 --> 01:13:05,690
+Yeah, Aaron, identity theft is not a joke.
+
+981
+01:13:06,630 --> 01:13:11,950
+Let me see, where is the skin color?
+
+982
+01:13:13,050 --> 01:13:14,270
+We gotta be more tan.
+
+983
+01:13:17,110 --> 01:13:20,010
+Let's face paint, facial...
+
+984
+01:13:20,010 --> 01:13:20,950
+Oh, it's complexion.
+
+985
+01:13:21,010 --> 01:13:21,610
+There we go.
+
+986
+01:13:22,670 --> 01:13:23,390
+What is this?
+
+987
+01:13:25,050 --> 01:13:26,410
+Oh, I can be like Aaron.
+
+988
+01:13:26,590 --> 01:13:29,070
+I could be like Aaron, but with PTSD.
+
+989
+01:13:29,550 --> 01:13:31,130
+Technically, I am Aaron with PTSD.
+
+990
+01:13:31,150 --> 01:13:31,870
+PTSD.
+
+991
+01:13:36,150 --> 01:13:37,370
+Oh my god, there's like crow's feet.
+
+992
+01:13:37,850 --> 01:13:39,350
+There's mid-cheek lines.
+
+993
+01:13:39,670 --> 01:13:40,170
+Oh, wait.
+
+994
+01:13:40,650 --> 01:13:42,190
+Wait, I think that adds to.
+
+995
+01:13:42,950 --> 01:13:43,810
+Actually, I don't know.
+
+996
+01:13:45,370 --> 01:13:47,850
+Aaron, but what if he just smiles more?
+
+997
+01:13:49,070 --> 01:13:52,230
+Like, maybe a tiny bit, so you can sort of see it.
+
+998
+01:13:54,970 --> 01:13:55,530
+Uh...
+
+999
+01:13:55,530 --> 01:13:56,990
+Totally be tan, Aaron.
+
+1000
+01:13:58,950 --> 01:13:59,850
+This, right?
+
+1001
+01:14:01,470 --> 01:14:02,460
+All right.
+
+1002
+01:14:03,670 --> 01:14:04,190
+There we go.
+
+1003
+01:14:04,370 --> 01:14:05,570
+There we go.
+
+1004
+01:14:06,430 --> 01:14:07,030
+Got tan.
+
+1005
+01:14:07,610 --> 01:14:08,670
+Let's compare.
+
+1006
+01:14:08,870 --> 01:14:09,990
+Let's compare now.
+
+1007
+01:14:14,290 --> 01:14:14,450
+All right.
+
+1008
+01:14:14,510 --> 01:14:15,430
+I got tan, Aaron.
+
+1009
+01:14:16,190 --> 01:14:18,910
+Oh my god, he's still more tan than me.
+
+1010
+01:14:19,230 --> 01:14:21,910
+He actually is still more tan.
+
+1011
+01:14:22,430 --> 01:14:22,910
+Okay.
+
+1012
+01:14:23,570 --> 01:14:25,090
+Oh my god, Aaron.
+
+1013
+01:14:26,190 --> 01:14:27,750
+That's how he get cancer.
+
+1014
+01:14:28,070 --> 01:14:28,830
+Yeah, stop.
+
+1015
+01:14:29,630 --> 01:14:30,250
+Yeah.
+
+1016
+01:14:33,610 --> 01:14:34,170
+Okay.
+
+1017
+01:14:35,990 --> 01:14:40,010
+Oh, I didn't save it.
+
+1018
+01:14:40,230 --> 01:14:41,330
+That makes sense.
+
+1019
+01:14:41,510 --> 01:14:42,470
+Now, I thought I did.
+
+1020
+01:14:46,850 --> 01:14:47,590
+Are you sure?
+
+1021
+01:14:48,170 --> 01:14:48,870
+Yeah, I'm sure.
+
+1022
+01:14:50,150 --> 01:14:51,450
+Did I not save it?
+
+1023
+01:14:57,960 --> 01:14:58,520
+Oh.
+
+1024
+01:14:59,060 --> 01:15:00,180
+Wait, we're getting there.
+
+1025
+01:15:00,260 --> 01:15:01,480
+We're getting there, guys.
+
+1026
+01:15:03,300 --> 01:15:04,160
+We're almost there.
+
+1027
+01:15:07,740 --> 01:15:09,120
+We're almost there.
+
+1028
+01:15:11,880 --> 01:15:14,080
+This is the entire sponsor stream.
+
+1029
+01:15:17,980 --> 01:15:18,940
+It's like...
+
+1030
+01:15:18,940 --> 01:15:20,640
+No, it's like...
+
+1031
+01:15:20,640 --> 01:15:21,080
+This.
+
+1032
+01:15:23,860 --> 01:15:24,340
+There.
+
+1033
+01:15:24,480 --> 01:15:24,980
+It's like this.
+
+1034
+01:15:25,080 --> 01:15:25,680
+It's very close.
+
+1035
+01:15:25,820 --> 01:15:26,000
+Okay.
+
+1036
+01:15:27,080 --> 01:15:27,920
+I think we're good.
+
+1037
+01:15:28,380 --> 01:15:29,720
+Wait, did it give me my...
+
+1038
+01:15:33,160 --> 01:15:34,780
+Oh, it didn't register.
+
+1039
+01:15:34,980 --> 01:15:35,220
+Okay.
+
+1040
+01:15:38,220 --> 01:15:40,420
+That wouldn't be like a little bit.
+
+1041
+01:15:41,720 --> 01:15:42,580
+All right, there we go.
+
+1042
+01:15:45,340 --> 01:15:47,260
+All right, I got out of the tanning salon.
+
+1043
+01:15:49,860 --> 01:15:51,040
+There we go.
+
+1044
+01:15:51,460 --> 01:15:52,660
+Oh, perfect.
+
+1045
+01:15:53,320 --> 01:15:54,100
+There we go.
+
+1046
+01:15:54,960 --> 01:15:55,780
+Oh, my God.
+
+1047
+01:15:56,040 --> 01:15:58,200
+It's practically...
+
+1048
+01:15:58,200 --> 01:15:58,520
+Okay.
+
+1049
+01:15:59,400 --> 01:16:00,220
+Oh, my God, even...
+
+1050
+01:16:00,220 --> 01:16:03,960
+Okay, the hair color is a little lighter, but I think we got
+it.
+
+1051
+01:16:04,260 --> 01:16:04,700
+I...
+
+1052
+01:16:07,720 --> 01:16:08,340
+I think we got it.
+
+1053
+01:16:08,480 --> 01:16:10,260
+I think I think this is it.
+
+1054
+01:16:10,420 --> 01:16:12,860
+I think this is as good as I as close as I can get
+
+1055
+01:16:16,560 --> 01:16:27,280
+This is actually as close as I can get See we're practice as
+close as I can get to the real Aaron Yeager I don't think
+
+1056
+01:16:27,280 --> 01:16:29,700
+there's any no more notes no notes.
+
+1057
+01:16:29,840 --> 01:16:30,440
+It's perfect.
+
+1058
+01:16:31,000 --> 01:16:34,820
+All right, let's talk to everybody Oh my god my oh she
+
+1059
+01:16:38,300 --> 01:16:48,920
+Oh, my god, he's so hot.
+
+1060
+01:16:50,780 --> 01:16:52,040
+Get out of here, Arlen.
+
+1061
+01:16:52,760 --> 01:16:54,060
+Nobody likes you.
+
+1062
+01:16:55,300 --> 01:16:57,280
+You're away from him.
+
+1063
+01:16:59,300 --> 01:17:00,040
+This is scary.
+
+1064
+01:17:11,160 --> 01:17:12,400
+He's very dull.
+
+1065
+01:17:12,720 --> 01:17:14,720
+Some would say he's a Colossus.
+
+1066
+01:17:16,280 --> 01:17:16,900
+Unrelated.
+
+1067
+01:17:17,080 --> 01:17:18,500
+Unrelated, by the way.
+
+1068
+01:17:21,920 --> 01:17:22,320
+Karela?
+
+1069
+01:17:22,320 --> 01:17:22,460
+Karela?
+
+1070
+01:17:24,800 --> 01:17:25,600
+Oh!
+
+1071
+01:17:29,880 --> 01:17:31,360
+He's so cute.
+
+1072
+01:17:36,440 --> 01:17:37,680
+I'm sorry I'm getting lost.
+
+1073
+01:17:37,720 --> 01:17:40,940
+his eyes i don't even know what he's saying
+
+1074
+01:17:56,900 --> 01:18:07,040
+don't worry i'll change the timeline berthold i'll change
+the timeline Don't worry!
+
+1075
+01:18:07,440 --> 01:18:08,260
+You live!
+
+1076
+01:18:09,380 --> 01:18:10,960
+I'll make sure you live!
+
+1077
+01:18:11,580 --> 01:18:12,460
+Fuck off, Armin!
+
+1078
+01:18:15,740 --> 01:18:17,960
+Chat, can I give you a gift?
+
+1079
+01:18:18,320 --> 01:18:20,880
+Can I give you the gift that Jean gave me?
+
+1080
+01:18:21,420 --> 01:18:22,460
+Wait, yes!
+
+1081
+01:18:22,900 --> 01:18:23,260
+Okay!
+
+1082
+01:18:24,580 --> 01:18:25,800
+You go, bring them!
+
+1083
+01:18:29,120 --> 01:18:32,320
+Hey, Bertolt,
+
+1084
+01:18:38,840 --> 01:18:41,420
+He did nothing wrong.
+
+1085
+01:18:42,140 --> 01:18:44,560
+It's Christmas all over again.
+
+1086
+01:18:51,060 --> 01:18:52,540
+Bertho did nothing wrong.
+
+1087
+01:18:52,920 --> 01:18:53,560
+Oh, my God.
+
+1088
+01:18:53,880 --> 01:18:56,020
+I really should shoot Bertho grew.
+
+1089
+01:18:58,440 --> 01:18:59,540
+Wait, if I'm smiling?
+
+1090
+01:19:00,080 --> 01:19:01,760
+Oh, my God, I am.
+
+1091
+01:19:05,180 --> 01:19:07,080
+Okay, it's the same thing.
+
+1092
+01:19:08,320 --> 01:19:11,100
+I just gotta, I'm investing it all in on Bertold.
+
+1093
+01:19:12,180 --> 01:19:12,680
+All in.
+
+1094
+01:19:14,820 --> 01:19:17,080
+The opposite chosen one, Yeager.
+
+1095
+01:19:19,700 --> 01:19:20,700
+You should cut it.
+
+1096
+01:19:20,760 --> 01:19:21,600
+No, probably, but your hair.
+
+1097
+01:19:21,720 --> 01:19:23,600
+But your hair is so beautiful.
+
+1098
+01:19:24,340 --> 01:19:25,440
+It's not creepy at all.
+
+1099
+01:19:28,500 --> 01:19:29,500
+Some guy.
+
+1100
+01:19:32,560 --> 01:19:34,540
+poor jean
+
+1101
+01:19:38,220 --> 01:19:42,360
+Just some guy
+
+1102
+01:19:45,480 --> 01:19:52,860
+Damn jean Not very important
+
+1103
+01:19:58,980 --> 01:20:03,080
+Don't worry bro You got this bro.
+
+1104
+01:20:03,180 --> 01:20:05,880
+I'll cheer you up I'll be cheering you on.
+
+1105
+01:20:07,660 --> 01:20:09,460
+Some guy.
+
+1106
+01:20:10,780 --> 01:20:11,420
+Akani!
+
+1107
+01:20:17,720 --> 01:20:31,400
+There's no way Levi is shorter than me.
+
+1108
+01:20:34,380 --> 01:20:35,220
+Maybe.
+
+1109
+01:20:39,100 --> 01:20:41,640
+Oh, Marco!
+
+1110
+01:20:43,520 --> 01:20:46,520
+Somewhere I'll change the timeline, Marco.
+
+1111
+01:20:49,480 --> 01:20:51,180
+I'll be the hero.
+
+1112
+01:20:55,900 --> 01:20:57,280
+He's got a gem.
+
+1113
+01:20:57,800 --> 01:21:01,160
+As we all know, Marco definitely lives past chapter two.
+
+1114
+01:21:04,980 --> 01:21:07,940
+Hey, that's me.
+
+1115
+01:21:12,230 --> 01:21:14,750
+You'll hear all about it during the lectures, yeah.
+
+1116
+01:21:17,490 --> 01:21:19,250
+I can't let them know I'm weak.
+
+1117
+01:21:20,930 --> 01:21:22,190
+They'll lose respect.
+
+1118
+01:21:37,970 --> 01:21:40,310
+Marco, we're returning attack on Titan.
+
+1119
+01:21:42,410 --> 01:21:43,810
+Please report back.
+
+1120
+01:21:44,190 --> 01:21:45,590
+Okay, I'll report back.
+
+1121
+01:21:46,650 --> 01:21:47,130
+All right.
+
+1122
+01:21:49,150 --> 01:21:51,010
+Uh, Pencil, thank you for the super chat.
+
+1123
+01:21:51,130 --> 01:21:52,090
+Thank you.
+
+1124
+01:21:52,190 --> 01:21:52,870
+Oh, wait.
+
+1125
+01:21:53,690 --> 01:21:54,330
+Who's this guy?
+
+1126
+01:21:54,730 --> 01:21:55,630
+Oh, it's Hans!
+
+1127
+01:21:56,790 --> 01:21:57,470
+It's me.
+
+1128
+01:21:58,050 --> 01:21:59,790
+Oh my god, I'm so sure I have to look up.
+
+1129
+01:22:02,150 --> 01:22:06,290
+Oh my god, I'm so sure I have to look up.
+
+1130
+01:22:06,990 --> 01:22:14,370
+No more.
+
+1131
+01:22:14,490 --> 01:22:15,630
+They're in perfect hands.
+
+1132
+01:22:16,690 --> 01:22:17,770
+I got this, guys.
+
+1133
+01:22:18,050 --> 01:22:18,450
+Oh, hey!
+
+1134
+01:22:19,090 --> 01:22:19,830
+Girl squad!
+
+1135
+01:22:27,230 --> 01:22:31,090
+I like how everything is voice acted though.
+
+1136
+01:22:31,570 --> 01:22:33,850
+Definitely very like high budget production.
+
+1137
+01:22:39,150 --> 01:22:40,110
+The girlies.
+
+1138
+01:22:55,330 --> 01:22:57,430
+I just want to join in.
+
+1139
+01:22:57,670 --> 01:22:59,830
+I just want to get to know you cadets.
+
+1140
+01:23:07,010 --> 01:23:07,930
+Whoa, rude.
+
+1141
+01:23:08,610 --> 01:23:10,090
+This is why you don't have friends.
+
+1142
+01:23:10,110 --> 01:23:11,430
+except for Historia.
+
+1143
+01:23:12,410 --> 01:23:13,310
+She's only...
+
+1144
+01:23:14,030 --> 01:23:16,290
+She's like friends with everyone.
+
+1145
+01:23:23,990 --> 01:23:25,570
+That's why you're an orphan.
+
+1146
+01:23:26,750 --> 01:23:27,410
+Oh, sorry, Krista.
+
+1147
+01:23:29,630 --> 01:23:30,470
+Oops, sorry.
+
+1148
+01:23:32,670 --> 01:23:34,450
+I mean, I mean.
+
+1149
+01:23:38,750 --> 01:23:40,090
+Don't worry, don't worry.
+
+1150
+01:23:40,110 --> 01:23:41,330
+That's just her middle name.
+
+1151
+01:23:41,470 --> 01:23:42,990
+It's not a spoiler or anything.
+
+1152
+01:23:46,010 --> 01:23:46,570
+I...
+
+1153
+01:23:47,590 --> 01:23:49,510
+That's just her middle name, guys.
+
+1154
+01:23:49,850 --> 01:23:50,930
+It's not a spoiler.
+
+1155
+01:23:51,190 --> 01:23:52,070
+I promise.
+
+1156
+01:23:58,380 --> 01:23:59,220
+Wait, who's this one?
+
+1157
+01:23:59,500 --> 01:24:00,100
+Who's this guy?
+
+1158
+01:24:00,440 --> 01:24:00,840
+Tom?
+
+1159
+01:24:01,780 --> 01:24:02,100
+Thomas?
+
+1160
+01:24:02,120 --> 01:24:02,680
+Thomas?
+
+1161
+01:24:08,240 --> 01:24:10,000
+What did she mean by this?
+
+1162
+01:24:11,860 --> 01:24:12,800
+Oh, Thomas.
+
+1163
+01:24:15,580 --> 01:24:16,380
+I don't know, like...
+
+1164
+01:24:16,380 --> 01:24:25,660
+Okay, for those who don't know, like, attack on Titan, uh,
+lore, um, technically, it's like, um, everyone who's in,
+
+1165
+01:24:26,300 --> 01:24:27,100
+uh...
+
+1166
+01:24:27,100 --> 01:24:28,140
+How is this place called?
+
+1167
+01:24:28,580 --> 01:24:30,140
+Uh, what is this region called?
+
+1168
+01:24:30,500 --> 01:24:35,260
+Everyone who's, like, here, it's like a mix of different
+nationalities and everything.
+
+1169
+01:24:35,800 --> 01:24:37,200
+So, like...
+
+1170
+01:24:37,200 --> 01:24:40,320
+So, like, uh, Bertolt, he's German.
+
+1171
+01:24:40,780 --> 01:24:41,720
+I think, I'm pretty sure.
+
+1172
+01:24:41,860 --> 01:24:43,700
+I think he's German, too.
+
+1173
+01:24:44,880 --> 01:24:47,320
+But, like, everybody's, like, from different nationalities
+and stuff.
+
+1174
+01:24:47,740 --> 01:24:48,380
+Because they're all...
+
+1175
+01:24:48,380 --> 01:24:48,920
+Like, it's just...
+
+1176
+01:24:48,920 --> 01:24:49,800
+It's based in Europe.
+
+1177
+01:24:50,540 --> 01:24:52,340
+And then Kasa's, like, the only Asian.
+
+1178
+01:24:53,320 --> 01:24:54,980
+That's why her name is also Japanese.
+
+1179
+01:24:55,120 --> 01:24:56,160
+Yeah, Paradis.
+
+1180
+01:24:56,860 --> 01:24:57,420
+Or Paradise?
+
+1181
+01:24:57,740 --> 01:24:58,920
+Is it Paradis or Paradise?
+
+1182
+01:25:00,260 --> 01:25:03,300
+Yeah, Ryder's absolutely German.
+
+1183
+01:25:07,540 --> 01:25:08,100
+Yeah.
+
+1184
+01:25:08,500 --> 01:25:10,260
+So, everybody's, like...
+
+1185
+01:25:11,860 --> 01:25:12,860
+Everybody's from different...
+
+1186
+01:25:12,860 --> 01:25:15,320
+I know Connie's apparently supposed to be American.
+
+1187
+01:25:15,780 --> 01:25:17,480
+Connie's supposed to be American.
+
+1188
+01:25:18,540 --> 01:25:21,840
+I don't remember where Aaron's supposed to be.
+
+1189
+01:25:22,640 --> 01:25:23,460
+But, like, everybody's...
+
+1190
+01:25:23,460 --> 01:25:26,200
+Of course I remember Bertel's nationality.
+
+1191
+01:25:28,800 --> 01:25:31,400
+Yeah, her and Levi are, like...
+
+1192
+01:25:31,400 --> 01:25:32,400
+I used to call him Levi.
+
+1193
+01:25:33,080 --> 01:25:35,860
+But apparently, Levi, because I would...
+
+1194
+01:25:35,860 --> 01:25:37,540
+That's not really a spoiler.
+
+1195
+01:25:38,260 --> 01:25:38,500
+But...
+
+1196
+01:25:38,500 --> 01:25:39,820
+Oh, yeah, because his name is Jaeger.
+
+1197
+01:25:40,080 --> 01:25:40,520
+Yeah, sorry.
+
+1198
+01:25:40,740 --> 01:25:41,840
+Because you know from their...
+
+1199
+01:25:41,860 --> 01:25:42,500
+last names.
+
+1200
+01:25:42,600 --> 01:25:45,280
+Yes, because Connie Springer, that's an American last name.
+
+1201
+01:25:45,840 --> 01:25:48,540
+Aaron Yeager, that's like a German last name.
+
+1202
+01:25:49,300 --> 01:25:52,020
+Um, his name is Berthold Hoover, I think.
+
+1203
+01:25:52,360 --> 01:25:57,780
+And, um, but they're all from different nationalities.
+
+1204
+01:26:00,080 --> 01:26:02,040
+So, I don't know if he's Tomah Thomas.
+
+1205
+01:26:02,360 --> 01:26:03,860
+It depends if he's French or not.
+
+1206
+01:26:07,160 --> 01:26:15,840
+I didn't like about I don't know I really okay I know it's
+like I really liked his personality and his uh character
+
+1207
+01:26:15,840 --> 01:26:24,740
+design I really liked his character like his personality and
+character design that's why like I really like Berthold like
+
+1208
+01:26:24,740 --> 01:26:31,360
+he's like this shy guy like this shy guy and everything I
+was like, aw, he's so cute.
+
+1209
+01:26:32,420 --> 01:26:36,180
+It's like, like, this is like a, the tall, shy guy.
+
+1210
+01:26:38,840 --> 01:26:40,400
+The person outside, tall.
+
+1211
+01:26:41,600 --> 01:26:43,060
+What the sign?
+
+1212
+01:26:46,200 --> 01:26:49,280
+I'm going to
+
+1213
+01:26:54,200 --> 01:26:55,280
+talk to everybody.
+
+1214
+01:26:57,760 --> 01:27:03,560
+Uh, it has to be.
+
+1215
+01:27:03,580 --> 01:27:06,580
+I haven't really made much of an impression except for one
+guy.
+
+1216
+01:27:16,560 --> 01:27:23,080
+Yeah, I'm right on it.
+
+1217
+01:27:23,120 --> 01:27:24,820
+Of course I am.
+
+1218
+01:27:33,040 --> 01:27:35,040
+All right, I'm ready.
+
+1219
+01:27:35,900 --> 01:27:37,840
+I'm ready to actually play the game now.
+
+1220
+01:27:38,200 --> 01:27:41,280
+Sorry, I got a little distracted, making not Aaron Yeager.
+
+1221
+01:27:42,540 --> 01:27:43,700
+Oh, now I can...
+
+1222
+01:27:43,700 --> 01:27:46,020
+Oh, I can check the difficulty now.
+
+1223
+01:27:46,180 --> 01:27:46,740
+I'll do normal.
+
+1224
+01:27:49,720 --> 01:27:52,120
+Manual handle, basic controls.
+
+1225
+01:27:53,300 --> 01:27:54,660
+I'll do the standard.
+
+1226
+01:27:58,980 --> 01:28:00,840
+Do I have to change any of this?
+
+1227
+01:28:01,000 --> 01:28:03,200
+I feel like it's fine, honestly.
+
+1228
+01:28:05,960 --> 01:28:07,020
+Oh, what did I do?
+
+1229
+01:28:07,200 --> 01:28:08,020
+What did I do, guys?
+
+1230
+01:28:08,560 --> 01:28:09,320
+Wait, what did I...
+
+1231
+01:28:09,320 --> 01:28:11,200
+Did I change anything accidentally?
+
+1232
+01:28:11,940 --> 01:28:12,420
+I don't know.
+
+1233
+01:28:13,340 --> 01:28:13,720
+Oh, okay.
+
+1234
+01:28:13,920 --> 01:28:14,780
+No, no, automatically.
+
+1235
+01:28:14,980 --> 01:28:15,760
+Okay, I didn't.
+
+1236
+01:28:17,460 --> 01:28:17,860
+Um...
+
+1237
+01:28:17,860 --> 01:28:19,040
+Hell yeah, let's show that.
+
+1238
+01:28:19,060 --> 01:28:19,460
+Gore!
+
+1239
+01:28:25,340 --> 01:28:26,560
+And then, like, there was something...
+
+1240
+01:28:26,580 --> 01:28:32,220
+I knew there was something, like, quirky, mysterious about
+Berthold, and that's what hooked me up, because I was like,
+
+1241
+01:28:32,560 --> 01:28:38,220
+oh, there's something, like, he's hiding a secret, because I
+liked the character even before the big twist.
+
+1242
+01:28:39,380 --> 01:28:41,520
+And I was like, oh, there's something up about him.
+
+1243
+01:28:55,100 --> 01:28:56,760
+Yeah, there's something mysterious.
+
+1244
+01:28:57,620 --> 01:28:59,280
+A very colossus secret.
+
+1245
+01:29:01,400 --> 01:29:03,240
+All right, don't worry, I got you.
+
+1246
+01:29:04,760 --> 01:29:05,820
+Pressing L-Tune.
+
+1247
+01:29:06,300 --> 01:29:07,120
+Okay, that's just...
+
+1248
+01:29:07,120 --> 01:29:07,740
+Okay, what?
+
+1249
+01:29:07,980 --> 01:29:11,360
+Fire your anchors by holding down our L-Tune.
+
+1250
+01:29:11,420 --> 01:29:11,780
+Oh, okay.
+
+1251
+01:29:12,360 --> 01:29:13,280
+I can just hold it.
+
+1252
+01:29:15,480 --> 01:29:15,840
+Okay.
+
+1253
+01:29:31,170 --> 01:29:32,030
+Oh, okay.
+
+1254
+01:29:32,210 --> 01:29:33,170
+Sorry to just do that.
+
+1255
+01:29:33,390 --> 01:29:33,850
+And then...
+
+1256
+01:29:34,970 --> 01:29:36,010
+And then...
+
+1257
+01:29:36,030 --> 01:29:46,390
+I made it.
+
+1258
+01:30:01,730 --> 01:30:07,550
+All right, holding down releases your anchor.
+
+1259
+01:30:07,690 --> 01:30:22,910
+you gain a lot okay hold and then oh l2nx okay all right i
+have to do l2nx and then hold l2x hold all right there you
+
+1260
+01:30:22,910 --> 01:30:31,290
+go all right all right that should be faster now
+
+1261
+01:30:38,450 --> 01:30:38,970
+Easy!
+
+1262
+01:30:42,110 --> 01:30:43,150
+So easy!
+
+1263
+01:30:44,370 --> 01:30:46,650
+Chikada, thank you for the super chat, thank you, thank you!
+
+1264
+01:30:47,170 --> 01:30:51,590
+Doki likes Berso and Takao and Titan and Starscream and
+Transformer, two completely different characters with
+
+1265
+01:30:51,590 --> 01:30:53,690
+nothing common, making Doki unique.
+
+1266
+01:30:54,370 --> 01:30:54,370
+Yeah!
+
+1267
+01:30:54,590 --> 01:30:56,490
+Thank you for the super chat, thank you, thank you!
+
+1268
+01:30:59,490 --> 01:31:02,930
+Okay, pressing will make you fire into- oh, okay.
+
+1269
+01:31:03,770 --> 01:31:06,210
+Oh, these controls are a lot complicated than I thought.
+
+1270
+01:31:07,690 --> 01:31:13,350
+anchor to you'll cling to a serverless you can then fire
+anchor somewhere else enabling move out and touch in between
+
+1271
+01:31:13,350 --> 01:31:28,370
+okay so okay I can just press square oh okay okay I can move
+that okay oh my god these cookies are oh this is a bit
+
+1272
+01:31:28,370 --> 01:31:42,970
+complicated I'm so bad at aiming with controller let me just
+move a little bit yes yep that's how real veteran does it
+
+1273
+01:31:42,970 --> 01:32:03,490
+that's me yep i'm a natural that's right it's how a real
+veteran does it that's right that's how a real veteran does
+
+1274
+01:32:03,490 --> 01:32:06,390
+it Obviously.
+
+1275
+01:32:09,210 --> 01:32:11,310
+Real chosen one energy.
+
+1276
+01:32:11,730 --> 01:32:12,270
+What the fuck?
+
+1277
+01:32:19,860 --> 01:32:21,320
+Guys, it's been that.
+
+1278
+01:32:21,720 --> 01:32:23,160
+Guys, I was retired.
+
+1279
+01:32:23,340 --> 01:32:24,220
+They brought me back.
+
+1280
+01:32:26,420 --> 01:32:27,980
+They brought me out of retirement.
+
+1281
+01:32:31,720 --> 01:32:33,880
+Ignore that flag on my face.
+
+1282
+01:32:43,200 --> 01:32:53,120
+okay there might okay there is another reason why why bertha
+was my favorite character but he was for me he was like
+
+1283
+01:32:53,120 --> 01:33:03,620
+there's a it's quite similar to the star scream he was the
+uh bicycle for me i shipped him with everybody but he
+
+1284
+01:33:13,740 --> 01:33:14,260
+Okay.
+
+1285
+01:33:15,780 --> 01:33:16,260
+Target, man.
+
+1286
+01:33:16,540 --> 01:33:18,260
+Oh, I just need to press...
+
+1287
+01:33:20,280 --> 01:33:22,400
+You see, you see now.
+
+1288
+01:33:27,700 --> 01:33:34,200
+To enter slow mode, then use R to adjust your aim and select
+L1 to release and exit slow.
+
+1289
+01:33:34,460 --> 01:33:34,900
+Oh,
+
+1290
+01:33:38,640 --> 01:33:39,380
+holding it.
+
+1291
+01:33:40,260 --> 01:33:41,020
+Oh!
+
+1292
+01:33:46,780 --> 01:33:48,900
+I see you.
+
+1293
+01:33:49,780 --> 01:33:50,860
+I did it.
+
+1294
+01:33:51,240 --> 01:33:52,060
+What do you want?
+
+1295
+01:33:52,600 --> 01:33:53,680
+While locked on?
+
+1296
+01:33:53,860 --> 01:33:54,000
+Oh.
+
+1297
+01:33:55,180 --> 01:33:56,580
+Okay, I unlocked it.
+
+1298
+01:34:00,380 --> 01:34:02,160
+Oh, of course the catcher.
+
+1299
+01:34:03,440 --> 01:34:05,620
+All my favorites are catcher.
+
+1300
+01:34:15,400 --> 01:34:23,680
+Press Square Wild Titus in your crosshair And start closing
+in once you're in Renegi attack Alright
+
+1301
+01:34:28,940 --> 01:34:34,720
+That's right That's how real gamer does it Boom
+
+1302
+01:34:39,800 --> 01:34:40,680
+That's it
+
+1303
+01:34:58,540 --> 01:35:00,460
+We're supposed to kill all of them now.
+
+1304
+01:35:03,040 --> 01:35:07,200
+Okay, after landing Press Square again, let's release Dragon
+Fire to carry out chain attack.
+
+1305
+01:35:08,920 --> 01:35:09,960
+Until predetermined...
+
+1306
+01:35:11,600 --> 01:35:26,940
+you can perform a part what's the exact time though
+perfectly well square I assume here what would be the what
+
+1307
+01:35:26,940 --> 01:35:43,200
+would be the exact time I assume oh it's here okay it's the
+you can see it it's the The little glow.
+
+1308
+01:35:44,140 --> 01:35:45,640
+I see it now.
+
+1309
+01:35:47,100 --> 01:35:48,200
+Yeah, the white flash.
+
+1310
+01:35:57,800 --> 01:35:58,320
+Alright.
+
+1311
+01:36:00,480 --> 01:36:04,460
+Okay, by continuously attacking them, I guess I have to aim
+for the limbs.
+
+1312
+01:36:09,280 --> 01:36:09,740
+Alright, there you go.
+
+1313
+01:36:09,840 --> 01:36:10,880
+Perfectly timed!
+
+1314
+01:36:11,600 --> 01:36:13,660
+a true prodigy.
+
+1315
+01:36:17,980 --> 01:36:18,680
+That's right.
+
+1316
+01:36:19,660 --> 01:36:21,640
+Maybe I'm also a Levi.
+
+1317
+01:36:24,620 --> 01:36:25,620
+That's right.
+
+1318
+01:36:26,480 --> 01:36:27,580
+I'm the secret cousin.
+
+1319
+01:36:28,660 --> 01:36:30,560
+The long-lost Levi cousin.
+
+1320
+01:36:32,140 --> 01:36:32,320
+Bye-bye.
+
+1321
+01:36:42,060 --> 01:36:44,120
+That's why I'm the chosen one.
+
+1322
+01:36:44,480 --> 01:36:50,260
+By holding out, by holding out R2, while you're aiming in
+focus mode, by holding out R2, time around you will slow
+
+1323
+01:36:50,260 --> 01:36:53,420
+down unless you care for line up your sights on the bottom
+part.
+
+1324
+01:36:53,500 --> 01:36:54,740
+You want while in focus mode.
+
+1325
+01:36:55,240 --> 01:36:55,820
+Press 12.
+
+1326
+01:36:55,960 --> 01:36:56,440
+Oh, sorry, 12.
+
+1327
+01:36:56,720 --> 01:36:57,340
+Press square.
+
+1328
+01:36:57,480 --> 01:36:59,460
+I don't know where 12 came from, guys.
+
+1329
+01:36:59,900 --> 01:37:00,280
+I...
+
+1330
+01:37:00,980 --> 01:37:01,940
+It's a game.
+
+1331
+01:37:04,640 --> 01:37:05,080
+Uh...
+
+1332
+01:37:05,080 --> 01:37:05,880
+Useful.
+
+1333
+01:37:06,000 --> 01:37:06,260
+Okay.
+
+1334
+01:37:08,980 --> 01:37:09,960
+Where is he?
+
+1335
+01:37:12,760 --> 01:37:14,600
+Oh, it's over there.
+
+1336
+01:37:21,620 --> 01:37:22,040
+Oh, okay.
+
+1337
+01:37:22,300 --> 01:37:23,100
+There you go.
+
+1338
+01:37:23,920 --> 01:37:25,000
+That's right, full screen!
+
+1339
+01:37:27,920 --> 01:37:29,200
+There you go.
+
+1340
+01:37:32,820 --> 01:37:34,400
+The full screen slash!
+
+1341
+01:37:37,680 --> 01:37:39,380
+You'll never be me, Eren.
+
+1342
+01:37:40,700 --> 01:37:42,020
+You'll never be like me.
+
+1343
+01:37:51,920 --> 01:37:52,800
+All right.
+
+1344
+01:37:53,920 --> 01:37:57,260
+Yeah, go to the next stage now.
+
+1345
+01:37:58,020 --> 01:37:58,900
+I think he's very fun.
+
+1346
+01:37:59,500 --> 01:38:00,560
+I'm enjoying a lot.
+
+1347
+01:38:01,580 --> 01:38:03,760
+You can tell a lot of love was put into this.
+
+1348
+01:38:08,760 --> 01:38:10,680
+This is just a tutorial too.
+
+1349
+01:38:11,360 --> 01:38:12,660
+The controls are very unique.
+
+1350
+01:38:13,960 --> 01:38:15,360
+But you guys want to check it out yourself.
+
+1351
+01:38:17,360 --> 01:38:18,440
+You can download the game.
+
+1352
+01:38:18,760 --> 01:38:25,320
+I'm sorry, you can buy the game or wish list it by clicking
+on my link in the pin chat or in the description below
+
+1353
+01:38:26,380 --> 01:38:34,120
+Hello, Connie I just can't believe like everything is voice
+acted including like the background characters, too I like
+
+1354
+01:38:34,120 --> 01:38:42,300
+that Because you know voice acting is really expensive too
+Uh
+
+1355
+01:38:50,060 --> 01:38:59,000
+I'll say both of you got you both got promise you're both
+good Yeah, I'm a fence sitter.
+
+1356
+01:38:59,440 --> 01:39:04,160
+I'm an undecided voter Yeah, be more convincing
+
+1357
+01:39:09,320 --> 01:39:11,720
+Are these all the original voice actors?
+
+1358
+01:39:11,840 --> 01:39:14,660
+Oh, that's so I like that That's really cool.
+
+1359
+01:39:14,780 --> 01:39:16,400
+They got all the original voice actors to be part of it
+
+1360
+01:39:21,000 --> 01:39:25,760
+Makes me feel like I'm actually in the, like, you know, in
+Attack on Titan.
+
+1361
+01:39:28,340 --> 01:39:29,300
+You know, in Attack on Titan.
+
+1362
+01:39:34,180 --> 01:39:35,980
+You're so easy to read, Aaron.
+
+1363
+01:39:46,720 --> 01:39:48,420
+You're so easy to read, Aaron.
+
+1364
+01:39:48,760 --> 01:39:49,560
+Where's Berkald?
+
+1365
+01:39:50,640 --> 01:39:51,420
+Where is he?
+
+1366
+01:40:01,220 --> 01:40:04,440
+He's better than joining the Survey Corps.
+
+1367
+01:40:06,520 --> 01:40:08,000
+There are noble aspirations.
+
+1368
+01:40:08,860 --> 01:40:10,420
+...
+
+1369
+01:40:10,420 --> 01:40:10,720
+...
+
+1370
+01:40:10,720 --> 01:40:10,800
+...
+
+1371
+01:40:10,800 --> 01:40:11,060
+...
+
+1372
+01:40:12,380 --> 01:40:13,200
+...
+
+1373
+01:40:22,120 --> 01:40:25,760
+Uh, fully disrespected, jean.
+
+1374
+01:40:30,520 --> 01:40:38,740
+All right, let's see.
+
+1375
+01:40:39,620 --> 01:40:40,460
+I think that's everybody.
+
+1376
+01:40:40,700 --> 01:40:41,400
+Where's Bertos?
+
+1377
+01:40:42,160 --> 01:40:43,140
+Where is he?
+
+1378
+01:40:43,440 --> 01:40:45,240
+I want to talk to him!
+
+1379
+01:40:49,520 --> 01:40:50,640
+Now I'm ready.
+
+1380
+01:40:52,380 --> 01:40:52,980
+Yeah.
+
+1381
+01:40:53,860 --> 01:40:59,200
+I like how they integrate a tutorial as like a training for
+the training court.
+
+1382
+01:40:59,980 --> 01:41:00,760
+That's really smart.
+
+1383
+01:41:04,140 --> 01:41:06,060
+Check out, I think it was Super Chat.
+
+1384
+01:41:06,540 --> 01:41:06,900
+Thank you.
+
+1385
+01:41:07,140 --> 01:41:08,200
+Oh, there's more?
+
+1386
+01:41:08,660 --> 01:41:10,800
+Yeah, watch how it's done, boys.
+
+1387
+01:41:12,560 --> 01:41:14,080
+Chosen one is here.
+
+1388
+01:41:16,600 --> 01:41:18,600
+Enter a mock battle to review everything.
+
+1389
+01:41:18,760 --> 01:41:21,220
+You can leave it to the trainees and skip it.
+
+1390
+01:41:21,320 --> 01:41:23,040
+Would you like to continue as is?
+
+1391
+01:41:24,440 --> 01:41:26,460
+Using a feature unlocked as you progress.
+
+1392
+01:41:26,560 --> 01:41:28,020
+No, I'll show them how it's done.
+
+1393
+01:41:28,340 --> 01:41:29,020
+Watch this!
+
+1394
+01:41:30,400 --> 01:41:30,540
+Boom!
+
+1395
+01:41:34,740 --> 01:41:35,700
+That's right!
+
+1396
+01:41:38,580 --> 01:41:39,240
+That's right!
+
+1397
+01:41:41,620 --> 01:41:43,560
+You wish you were just as good as me!
+
+1398
+01:41:45,060 --> 01:41:46,000
+Is it still you?
+
+1399
+01:41:46,540 --> 01:41:47,020
+My not.
+
+1400
+01:41:53,160 --> 01:42:00,560
+though okay wait this is give me a sec give me a sec the
+training one that needs a training was a little confused oh
+
+1401
+01:42:00,560 --> 01:42:13,260
+it's because i was on focus mode oh okay that makes sense
+i'm gonna save i killed everybody they're not but there's
+
+1402
+01:42:13,260 --> 01:42:14,100
+still one more
+
+1403
+01:42:19,740 --> 01:42:24,560
+Oh, fuck, okay, got it.
+
+1404
+01:42:25,220 --> 01:42:25,820
+That's right.
+
+1405
+01:42:28,340 --> 01:42:29,340
+Boom!
+
+1406
+01:42:29,840 --> 01:42:30,520
+Ha-ha!
+
+1407
+01:42:32,500 --> 01:42:34,540
+Catch up, trainees!
+
+1408
+01:42:36,180 --> 01:42:38,780
+You wish you were as cool as me.
+
+1409
+01:42:42,780 --> 01:42:43,780
+Boom!
+
+1410
+01:42:48,780 --> 01:42:58,200
+Oh my god Ha ha All right, got perfect this Oh,
+
+1411
+01:43:03,100 --> 01:43:13,680
+it's the last one I got it, that should be it See, I'm
+cooking Wish they were as good as me
+
+1412
+01:43:21,060 --> 01:43:22,240
+I'm an expert.
+
+1413
+01:43:22,640 --> 01:43:23,420
+I'm professional.
+
+1414
+01:43:23,860 --> 01:43:25,920
+That's why they called me out of retirement, guys.
+
+1415
+01:43:35,210 --> 01:43:37,230
+Can't wait for my first mission.
+
+1416
+01:43:38,570 --> 01:43:38,690
+You're right.
+
+1417
+01:43:38,730 --> 01:43:40,610
+We haven't seen Annie a lot, though.
+
+1418
+01:43:43,830 --> 01:43:45,070
+Wonder what she's up to.
+
+1419
+01:43:47,790 --> 01:43:48,650
+For shadowing.
+
+1420
+01:43:48,750 --> 01:43:50,030
+He's a lurry device.
+
+1421
+01:43:52,970 --> 01:43:59,630
+I wonder where Annie is Keep it like us Aaron?
+
+1422
+01:44:00,010 --> 01:44:04,450
+Oh, and then Aaron with mustache It always throws me off
+every time
+
+1423
+01:44:08,130 --> 01:44:08,810
+That's not true
+
+1424
+01:44:20,030 --> 01:44:21,350
+The sun was in my eye.
+
+1425
+01:44:44,780 --> 01:44:47,860
+I won't let them see my fear.
+
+1426
+01:44:49,600 --> 01:44:50,460
+That's how.
+
+1427
+01:44:52,200 --> 01:44:54,220
+Lying is the trait of a good leader.
+
+1428
+01:44:58,040 --> 01:45:00,020
+Yoday cat, not mine.
+
+1429
+01:45:00,480 --> 01:45:02,320
+I can hide it very, very well.
+
+1430
+01:45:11,120 --> 01:45:13,160
+How dare you!
+
+1431
+01:45:17,880 --> 01:45:20,140
+You don't quit before I did!
+
+1432
+01:45:20,360 --> 01:45:20,680
+Keith!
+
+1433
+01:45:24,610 --> 01:45:28,090
+That's why Edwin was the better leader than you'll ever be.
+
+1434
+01:45:35,910 --> 01:45:36,470
+That's right.
+
+1435
+01:45:36,590 --> 01:45:39,250
+Now I'm- oh, he's making me spiteful on purpose.
+
+1436
+01:45:39,510 --> 01:45:39,870
+That's smart.
+
+1437
+01:45:44,600 --> 01:45:45,160
+That's smart.
+
+1438
+01:45:47,480 --> 01:45:49,360
+Oh, look, they have a profile about me.
+
+1439
+01:45:55,610 --> 01:45:56,190
+That's cool.
+
+1440
+01:45:56,370 --> 01:45:59,890
+Like, when you're waiting for loading screen, you can read
+up on the lore of each character.
+
+1441
+01:46:07,340 --> 01:46:09,380
+I quit after he quit.
+
+1442
+01:46:09,540 --> 01:46:11,200
+So I lasted longer.
+
+1443
+01:46:14,420 --> 01:46:17,500
+And he's the reason why I have PTSD now.
+
+1444
+01:46:17,780 --> 01:46:19,220
+Because of his shit leadership.
+
+1445
+01:46:20,020 --> 01:46:21,460
+It's his fault.
+
+1446
+01:46:28,950 --> 01:46:29,830
+Sorry, Erwin.
+
+1447
+01:46:29,970 --> 01:46:30,830
+I thought it was Erwin.
+
+1448
+01:46:30,990 --> 01:46:33,850
+And so when chat was like Edwin, and then I got one guy.
+
+1449
+01:46:34,330 --> 01:46:35,570
+I was like, oh, there's Erwin.
+
+1450
+01:46:35,750 --> 01:46:36,910
+Because I said Erwin first.
+
+1451
+01:46:36,990 --> 01:46:38,390
+And then someone's like, oh, Miss Edwin.
+
+1452
+01:46:38,550 --> 01:46:39,630
+I was like, Edwin, okay.
+
+1453
+01:46:43,950 --> 01:46:50,110
+Because I said Erwin first, and I got one guy to think it
+was Edwin.
+
+1454
+01:46:50,310 --> 01:46:52,710
+I doubted my own memory.
+
+1455
+01:47:11,010 --> 01:47:11,210
+Alright.
+
+1456
+01:47:14,690 --> 01:47:15,370
+Uh...
+
+1457
+01:47:20,630 --> 01:47:23,490
+No Armin, no one cares what you have to say.
+
+1458
+01:47:24,470 --> 01:47:25,070
+Not me.
+
+1459
+01:47:25,450 --> 01:47:27,050
+Especially not me.
+
+1460
+01:47:28,470 --> 01:47:31,930
+You might be like, why do you hate Artemis so much, you'll
+know why?
+
+1461
+01:47:33,790 --> 01:47:35,310
+There's a reason.
+
+1462
+01:47:50,950 --> 01:47:52,550
+He's not catching strays.
+
+1463
+01:47:52,550 --> 01:47:54,550
+He deserves it.
+
+1464
+01:47:58,850 --> 01:48:03,510
+There's also like a lot of people hate Armin because of one
+chapter.
+
+1465
+01:48:05,610 --> 01:48:07,230
+I won't spoil us to what it is.
+
+1466
+01:48:07,490 --> 01:48:09,370
+You'll find out in the game yourself.
+
+1467
+01:48:11,110 --> 01:48:12,010
+You'll find out in the game.
+
+1468
+01:48:12,030 --> 01:48:13,310
+Actually, you can find out in the game yourself.
+
+1469
+01:48:13,610 --> 01:48:15,350
+You buy the game right now on Steam.
+
+1470
+01:48:16,150 --> 01:48:19,670
+It's out on almost, I think it's on on almost all platforms
+too.
+
+1471
+01:48:26,870 --> 01:48:31,310
+Like when it happened, people were angry.
+
+1472
+01:48:38,170 --> 01:48:42,390
+Yeah, you're very good at reinventing yourself.
+
+1473
+01:48:43,250 --> 01:48:43,830
+Oh,
+
+1474
+01:48:51,850 --> 01:48:54,250
+don't have it on PS5, don't have a PS5 or Xbox.
+
+1475
+01:48:54,670 --> 01:48:56,710
+Don't worry, it's on Steam!
+
+1476
+01:48:58,450 --> 01:48:58,530
+Yeah!
+
+1477
+01:49:07,460 --> 01:49:10,180
+It's your lucky day, it's also on Steam!
+
+1478
+01:49:16,980 --> 01:49:19,740
+Oh, Aaron?
+
+1479
+01:49:22,680 --> 01:49:25,080
+Your loser?
+
+1480
+01:49:25,180 --> 01:49:25,840
+Huh, loser?
+
+1481
+01:49:26,660 --> 01:49:31,500
+It's a bad ending.
+
+1482
+01:49:31,500 --> 01:49:33,300
+Hushinuke UMAZRAU.
+
+1483
+01:49:34,060 --> 01:49:34,980
+Ah.
+
+1484
+01:49:35,140 --> 01:49:40,520
+You are you, yukan, and you two, and you are the wires and
+you're going to die.
+
+1485
+01:49:41,440 --> 01:49:43,940
+And then you're going to kill the other people.
+
+1486
+01:49:43,940 --> 01:49:44,040
+That's what?
+
+1487
+01:49:44,440 --> 01:49:45,700
+That's your life.
+
+1488
+01:49:48,580 --> 01:49:50,820
+Yeah, I'm here too, guys.
+
+1489
+01:49:51,300 --> 01:49:55,240
+Hey, you two not any arguing yet.
+
+1490
+01:49:56,200 --> 01:49:57,640
+Five points from Gene.
+
+1491
+01:50:00,000 --> 01:50:02,180
+Yeah, arguing when you'll lose points, guys.
+
+1492
+01:50:03,180 --> 01:50:04,560
+I know you want to be top 10.
+
+1493
+01:50:07,300 --> 01:50:08,240
+That's right.
+
+1494
+01:50:10,060 --> 01:50:12,040
+You can't be top 10 if you keep arguing.
+
+1495
+01:50:23,540 --> 01:50:25,560
+Only Aaron actually cares.
+
+1496
+01:50:25,840 --> 01:50:28,400
+You feel like you had more or less understood each other.
+
+1497
+01:50:28,600 --> 01:50:29,640
+Wait, did he like that?
+
+1498
+01:50:30,240 --> 01:50:30,840
+Freak!
+
+1499
+01:50:33,400 --> 01:50:37,480
+I would think it would like raise the relationship with
+Aaron instead.
+
+1500
+01:50:39,280 --> 01:50:39,820
+...
+
+1501
+01:50:39,820 --> 01:50:40,160
+...
+
+1502
+01:50:40,160 --> 01:50:40,940
+...
+
+1503
+01:50:40,940 --> 01:50:41,280
+...
+
+1504
+01:50:41,280 --> 01:50:41,340
+...
+
+1505
+01:50:50,080 --> 01:50:53,840
+Don't worry, Thomas is definitely going to survive in the
+first mission.
+
+1506
+01:50:54,980 --> 01:51:02,280
+I literally forgot who Thomas was until, like, I looked at
+him a little longer and I was like, oh, there's a reason why
+
+1507
+01:51:02,280 --> 01:51:03,760
+I forgot about you.
+
+1508
+01:51:06,220 --> 01:51:07,740
+So, oh, Emi!
+
+1509
+01:51:08,300 --> 01:51:08,640
+Emi!
+
+1510
+01:51:09,380 --> 01:51:10,800
+Back off from Bertol.
+
+1511
+01:51:11,260 --> 01:51:11,940
+Back off!
+
+1512
+01:51:19,780 --> 01:51:24,460
+Also, a little fun fact.
+
+1513
+01:51:26,400 --> 01:51:31,420
+A little fun fact, but hoodies technically don't exist in
+Paradees.
+
+1514
+01:51:32,260 --> 01:51:37,280
+So, like, it was like foreshadowing about where she's
+actually from.
+
+1515
+01:51:38,620 --> 01:51:45,860
+Because hoodies are considered new technology or that
+doesn't technically doesn't exist here.
+
+1516
+01:51:49,920 --> 01:51:52,240
+Because you would see, like, no one else wears hoodies.
+
+1517
+01:51:53,480 --> 01:51:54,960
+Yeah, he's like, what a strange outfit.
+
+1518
+01:51:55,020 --> 01:51:56,460
+Did you invent this all yourself?
+
+1519
+01:51:58,880 --> 01:52:01,040
+She was good, but not the best.
+
+1520
+01:52:01,160 --> 01:52:01,420
+Oh, wait.
+
+1521
+01:52:01,500 --> 01:52:02,320
+Sorry, I didn't see.
+
+1522
+01:52:05,760 --> 01:52:06,860
+Yeah, good, man.
+
+1523
+01:52:09,660 --> 01:52:10,260
+That's right.
+
+1524
+01:52:10,460 --> 01:52:11,340
+You're not the best.
+
+1525
+01:52:12,820 --> 01:52:13,160
+Yeah.
+
+1526
+01:52:23,260 --> 01:52:25,520
+All right, you feel like you and Annie understood.
+
+1527
+01:52:25,620 --> 01:52:26,380
+Oh, she likes that.
+
+1528
+01:52:26,440 --> 01:52:27,980
+She likes that I didn't compliment her.
+
+1529
+01:52:29,260 --> 01:52:29,340
+Ooh.
+
+1530
+01:52:30,360 --> 01:52:32,260
+Like to play hard to get.
+
+1531
+01:52:32,940 --> 01:52:33,040
+Bertolt?
+
+1532
+01:52:33,460 --> 01:52:33,640
+Bertolt?
+
+1533
+01:52:34,080 --> 01:52:34,320
+Bertolt!
+
+1534
+01:52:35,340 --> 01:52:36,200
+No, Bertolt!
+
+1535
+01:52:37,780 --> 01:52:38,220
+No, Bertolt!
+
+1536
+01:52:40,860 --> 01:52:47,080
+Yeah, cloaks is this, but not hoodies.
+
+1537
+01:52:47,900 --> 01:52:48,060
+Yeah.
+
+1538
+01:52:52,110 --> 01:52:52,830
+They have an invitation.
+
+1539
+01:52:52,850 --> 01:52:54,170
+I haven't invented that here yet.
+
+1540
+01:52:54,410 --> 01:52:55,570
+Who's this guy?
+
+1541
+01:52:58,610 --> 01:52:59,130
+Lodge?
+
+1542
+01:53:01,710 --> 01:53:06,250
+Yeah, I don't think the...
+
+1543
+01:53:06,250 --> 01:53:09,330
+I don't think the Survey Corps is good for you.
+
+1544
+01:53:10,190 --> 01:53:12,150
+Maybe you need to try harder.
+
+1545
+01:53:14,910 --> 01:53:15,550
+It's Lodge!
+
+1546
+01:53:27,990 --> 01:53:34,610
+all right yeah you're just not good enough i don't know what
+to say buddy that's course i like all the dialogue
+
+1547
+01:53:34,610 --> 01:53:44,650
+interactions too the fact that all of it is uh voice acted
+is nice did i talk to everybody i think i did all right
+
+1548
+01:53:48,590 --> 01:53:57,390
+way um i'll go back to the training area i'm like i like
+that we can change our appearance to whenever we want it's a
+
+1549
+01:53:57,390 --> 01:54:11,160
+good feature uh pick the combat guide and talk to the access
+game view the action tutorials uh oh i can practice it oh my
+
+1550
+01:54:11,160 --> 01:54:14,060
+god guys oh
+
+1551
+01:54:17,640 --> 01:54:19,740
+Is this a combat guy?
+
+1552
+01:54:22,500 --> 01:54:24,820
+Time has not been kind to you, buddy.
+
+1553
+01:54:26,080 --> 01:54:27,840
+That's like everything I learned already.
+
+1554
+01:54:28,540 --> 01:54:29,000
+Hi, Armin.
+
+1555
+01:54:29,780 --> 01:54:31,340
+My guy, I can't believe I'm sure it in Armin.
+
+1556
+01:54:34,460 --> 01:54:36,380
+Oh my god, keep just for Armin?
+
+1557
+01:54:37,180 --> 01:54:40,520
+Why did no one tell me this was Armin called from you?
+
+1558
+01:54:40,620 --> 01:54:42,000
+I should have ghosted.
+
+1559
+01:54:47,100 --> 01:54:59,360
+god damn it if i knew this is for arm and i wouldn't have
+shown up i'm like sorry bro we got rescheduled and i just
+
+1560
+01:54:59,360 --> 01:55:01,580
+keep rescheduling rescheduling
+
+1561
+01:55:07,410 --> 01:55:13,490
+but it's also available on this game is also available on
+nintendo switch too if you guys want to check if you guys
+
+1562
+01:55:13,490 --> 01:55:21,430
+don't have pc shoot our xbox but you have a nintendo switch
+you can get on the nintendo switch nobody is thinking of a
+
+1563
+01:55:21,430 --> 01:55:27,310
+super chat thank you thank you good afternoon tokyo we're
+doing well today i am i've enjoyed this game a lot so far
+
+1564
+01:55:27,310 --> 01:55:29,610
+thank you again to koi for the sponsor
+
+1565
+01:55:37,010 --> 01:55:46,530
+oh thank you for the rain thank you i appreciate it okay
+yeah why did you the command didn't We've done better.
+
+1566
+01:55:46,830 --> 01:55:47,450
+It's so true.
+
+1567
+01:55:48,030 --> 01:55:48,950
+Ha ha ha ha.
+
+1568
+01:56:07,650 --> 01:56:08,490
+I mean,
+
+1569
+01:56:12,250 --> 01:56:13,990
+I hate to tell you this.
+
+1570
+01:56:14,150 --> 01:56:15,250
+Don't quit your day job.
+
+1571
+01:56:30,460 --> 01:56:36,000
+They're fascinated by it outside well, just like I was, but
+that means venturing beyond the walls.
+
+1572
+01:56:41,820 --> 01:56:49,100
+It was just that one time I fucked up, guys, kept in my
+entire identity after that.
+
+1573
+01:56:51,900 --> 01:56:56,260
+Just one time I let 20 people die.
+
+1574
+01:57:00,860 --> 01:57:02,820
+It's just once.
+
+1575
+01:57:17,920 --> 01:57:20,640
+Looks like I still help as an instructor.
+
+1576
+01:57:21,260 --> 01:57:22,680
+I have to keep looking out for these kids.
+
+1577
+01:57:22,700 --> 01:57:23,660
+going forward
+
+1578
+01:57:33,280 --> 01:57:47,440
+yeah who hasn't lost the squad or two it's practically the
+only thing that happens in the survey core come on guys
+
+1579
+01:57:47,440 --> 01:58:02,450
+happens to everybody if anything Levi has lost more people
+than me two years later I keep thinking that's Aaron that I
+
+1580
+01:58:02,450 --> 01:58:08,230
+see the mustache I If that's it, we'll be able to fight
+together.
+
+1581
+01:58:08,730 --> 01:58:11,550
+In today's training, we'll move to the next stage.
+
+1582
+01:58:12,250 --> 01:58:17,070
+We'll be ready for the next
+
+1583
+01:58:30,340 --> 01:58:30,620
+stage.
+
+1584
+01:58:30,960 --> 01:58:32,360
+The next stage, huh?
+
+1585
+01:58:33,500 --> 01:58:36,400
+As if I'm a soldier, I'll do whatever I want to do.
+
+1586
+01:58:38,140 --> 01:58:39,840
+That's why I'm a liner, huh?
+
+1587
+01:58:40,740 --> 01:58:44,440
+If I'm the one who will be able to help me out, then what
+will be the next?
+
+1588
+01:58:53,740 --> 01:58:54,900
+Don't worry, Thomas.
+
+1589
+01:58:55,160 --> 01:58:57,760
+If anything, you'll survive till the end.
+
+1590
+01:58:57,960 --> 01:58:58,900
+I just know it.
+
+1591
+01:58:59,220 --> 01:59:00,320
+Yeah, you'll be fine.
+
+1592
+01:59:01,980 --> 01:59:03,440
+Wait, actually, I don't care about you two.
+
+1593
+01:59:03,800 --> 01:59:05,000
+Aren't you nervous, Bertald?
+
+1594
+01:59:07,180 --> 01:59:08,220
+Move out of the way.
+
+1595
+01:59:08,360 --> 01:59:09,600
+I didn't talk to Bertald.
+
+1596
+01:59:10,240 --> 01:59:10,340
+I'm sorry.
+
+1597
+01:59:11,460 --> 01:59:11,960
+I'm sorry.
+
+1598
+01:59:12,720 --> 01:59:13,180
+I'm sorry.
+
+1599
+01:59:15,020 --> 01:59:15,520
+Oh.
+
+1600
+01:59:15,860 --> 01:59:16,580
+I'm a liner.
+
+1601
+01:59:17,660 --> 01:59:17,880
+I'm a liner.
+
+1602
+01:59:18,280 --> 01:59:18,480
+I'm a beginner.
+
+1603
+01:59:18,760 --> 01:59:19,100
+Oh.
+
+1604
+01:59:27,720 --> 01:59:30,300
+Oh my god, guys, he talked to me.
+
+1605
+01:59:32,040 --> 01:59:34,180
+Because he was talking to me, guys.
+
+1606
+01:59:37,800 --> 01:59:45,180
+Oh my god, he looked at me.
+
+1607
+01:59:45,580 --> 01:59:46,920
+He knows I exist.
+
+1608
+01:59:55,690 --> 01:59:57,630
+That was, yeah, that's my meet and greet.
+
+1609
+02:00:03,010 --> 02:00:07,430
+All right, when you perform, you can perform various
+depending on the situation.
+
+1610
+02:00:07,830 --> 02:00:08,870
+Boost moves are unique.
+
+1611
+02:00:10,690 --> 02:00:11,870
+Okay, now I can do boost.
+
+1612
+02:00:12,830 --> 02:00:15,830
+Press O, release to form, use it to reposition quickly.
+
+1613
+02:00:17,210 --> 02:00:18,750
+It's Ryan and Broccoli.
+
+1614
+02:00:18,930 --> 02:00:20,430
+Thank you for the super chat, King.
+
+1615
+02:00:20,510 --> 02:00:21,110
+Thank you, thank you.
+
+1616
+02:00:21,230 --> 02:00:21,610
+Yeah.
+
+1617
+02:00:24,470 --> 02:00:25,130
+All right.
+
+1618
+02:00:29,730 --> 02:00:30,690
+All right.
+
+1619
+02:00:31,270 --> 02:00:31,550
+What's up?
+
+1620
+02:00:31,850 --> 02:00:32,290
+What's next?
+
+1621
+02:00:32,690 --> 02:00:37,850
+Holding down circle while clinging to his surface or closing
+it on tight will make you use a tight inner surface as a
+
+1622
+02:00:37,850 --> 02:00:40,250
+threat hole to perform a boost jump.
+
+1623
+02:00:40,730 --> 02:00:43,190
+High into it allows you to reach elevated vantage points.
+
+1624
+02:00:43,430 --> 02:00:43,970
+Ooh, okay.
+
+1625
+02:00:44,210 --> 02:00:44,610
+Oh, okay.
+
+1626
+02:00:46,830 --> 02:00:47,190
+Oh.
+
+1627
+02:00:47,650 --> 02:00:48,010
+Oh.
+
+1628
+02:00:48,010 --> 02:00:48,090
+Oh.
+
+1629
+02:00:48,090 --> 02:00:48,150
+Oh.
+
+1630
+02:00:48,150 --> 02:00:48,490
+Oh.
+
+1631
+02:00:48,930 --> 02:00:49,410
+Oh.
+
+1632
+02:00:51,750 --> 02:00:52,850
+Like here?
+
+1633
+02:00:54,110 --> 02:00:55,690
+Oh, anchor and zen.
+
+1634
+02:00:56,050 --> 02:00:56,130
+Oh!
+
+1635
+02:00:57,930 --> 02:00:59,630
+Oh, that's a neat mechanic.
+
+1636
+02:01:03,050 --> 02:01:03,690
+Okay.
+
+1637
+02:01:04,370 --> 02:01:06,710
+Hold down L2 and quickly lower the altitude.
+
+1638
+02:01:06,930 --> 02:01:08,970
+If you hit the ground, you'll perform a blue slide.
+
+1639
+02:01:12,010 --> 02:01:13,150
+Ooh, the movement.
+
+1640
+02:01:18,730 --> 02:01:20,390
+Now I'm drifting!
+
+1641
+02:01:25,570 --> 02:01:28,290
+Yeah, I'm maneuvering now.
+
+1642
+02:01:32,270 --> 02:01:33,070
+Oh, I don't know.
+
+1643
+02:01:33,230 --> 02:01:34,510
+These controls are crazy.
+
+1644
+02:01:37,250 --> 02:01:39,350
+Let's see if I remember any of them.
+
+1645
+02:01:46,620 --> 02:01:48,340
+What is it, Thomas?
+
+1646
+02:01:55,620 --> 02:02:01,800
+I should have oh switch with my don't tell oh yeah don't
+tell them but here
+
+1647
+02:02:09,760 --> 02:02:18,320
+all right here you go look at that I'm such a good leader
+now I'm out of gas I'll just have to try and limp back to
+
+1648
+02:02:18,320 --> 02:02:29,120
+the rendezvous point oh my god use my stupid legs oh my god
+I can't run out of fuel Uh, be careful not to run out.
+
+1649
+02:02:31,420 --> 02:02:34,220
+Uh, what causes you to use gas?
+
+1650
+02:02:34,680 --> 02:02:36,840
+Move L2, firing anchors.
+
+1651
+02:02:37,540 --> 02:02:39,380
+Okay, so I can technically run.
+
+1652
+02:02:41,220 --> 02:02:41,900
+Oh.
+
+1653
+02:02:45,870 --> 02:02:47,130
+Oh my god.
+
+1654
+02:02:47,330 --> 02:02:50,770
+I actually don't have enough gas for this.
+
+1655
+02:02:52,210 --> 02:02:54,270
+Oh my god, not in this economy.
+
+1656
+02:03:06,730 --> 02:03:08,410
+It's like, where's our water boy?
+
+1657
+02:03:08,630 --> 02:03:10,050
+Where's our canister boy?
+
+1658
+02:03:12,750 --> 02:03:18,210
+Looks like I'll wave at Shaz is none of the wiser about time
+to replenish my gas and blades for the next drill.
+
+1659
+02:03:19,410 --> 02:03:19,690
+All right.
+
+1660
+02:03:21,970 --> 02:03:31,070
+okay blades one to four like i can run out of blade oh my
+god there's your ability oh my god don't worry no titan's
+
+1661
+02:03:31,070 --> 02:03:36,310
+gonna eat me there should be a supply oh hey there burthal
+
+1662
+02:03:39,610 --> 02:03:46,130
+are you tired you need a break it's okay you need a break
+
+1663
+02:03:49,690 --> 02:03:50,350
+I remember that.
+
+1664
+02:03:50,990 --> 02:03:53,610
+I didn't know if I was going to be able to get out of here.
+
+1665
+02:03:56,210 --> 02:03:56,690
+Yeah.
+
+1666
+02:03:58,170 --> 02:04:02,130
+When they told me they didn't come here, I thought I was
+going to get out of here.
+
+1667
+02:04:02,130 --> 02:04:08,810
+You know, Krista, Yumil, and Daz, all three of us were safe,
+and what's the best of all.
+
+1668
+02:04:09,610 --> 02:04:13,430
+Daz was Yumil and Kassugare, but all three of us were alone.
+
+1669
+02:04:14,270 --> 02:04:14,930
+They came here.
+
+1670
+02:04:15,250 --> 02:04:18,570
+But today's training has become a little bit more difficult.
+
+1671
+02:04:22,310 --> 02:04:22,850
+Me?
+
+1672
+02:04:25,550 --> 02:04:28,850
+Oh, you need personal training?
+
+1673
+02:04:29,050 --> 02:04:29,910
+Oh, don't worry, guys.
+
+1674
+02:04:30,250 --> 02:04:30,950
+I got you.
+
+1675
+02:04:32,070 --> 02:04:33,050
+Rhino, you don't have to come.
+
+1676
+02:04:33,670 --> 02:04:35,030
+I think you're very tired.
+
+1677
+02:04:38,350 --> 02:04:38,510
+.
+
+1678
+02:04:38,510 --> 02:04:38,930
+.
+
+1679
+02:04:51,590 --> 02:05:02,130
+I don't know what what's worse dying in battle are getting
+roasted from the mmm well what is dying
+
+1680
+02:05:06,290 --> 02:05:10,760
+I wonder what's worse
+
+1681
+02:05:15,330 --> 02:05:20,050
+yeah man you aren't me so secretive right now now.
+
+1682
+02:05:20,530 --> 02:05:21,750
+It's almost like you're planning something.
+
+1683
+02:05:22,830 --> 02:05:22,870
+Hmm.
+
+1684
+02:05:26,550 --> 02:05:27,730
+I'm ready.
+
+1685
+02:05:28,370 --> 02:05:29,210
+100%.
+
+1686
+02:05:33,190 --> 02:05:37,950
+Yeah, it can't be.
+
+1687
+02:05:38,470 --> 02:05:39,250
+Not any.
+
+1688
+02:05:41,030 --> 02:05:41,590
+All right, sorry.
+
+1689
+02:05:43,070 --> 02:05:43,930
+Oh,
+
+1690
+02:05:47,630 --> 02:05:48,210
+all the skills?
+
+1691
+02:05:53,090 --> 02:05:56,370
+Yeah, but we're never going to leave the walls.
+
+1692
+02:05:58,170 --> 02:06:00,430
+He's crazy enough to join a survey corps.
+
+1693
+02:06:12,900 --> 02:06:16,100
+Some Titan target dummies have parts to have higher
+durability.
+
+1694
+02:06:16,360 --> 02:06:19,060
+These higher durability will appear in black, so pay
+attention to them.
+
+1695
+02:06:21,340 --> 02:06:29,880
+up in advance okay so i need to use boost moons for this
+release during a boost slide oh my god this is very
+
+1696
+02:06:29,880 --> 02:06:41,980
+strategic okay sin blue slide your boost slide type becomes
+more power consumes consumes a lot of gas okay oh
+
+1697
+02:06:46,040 --> 02:06:58,840
+oh i messed up wait what why did i miss that up Oh, I have
+to release it.
+
+1698
+02:07:00,700 --> 02:07:02,840
+Oh my god, I have to get the timing correct for this.
+
+1699
+02:07:06,820 --> 02:07:08,480
+I didn't mess up the timing!
+
+1700
+02:07:13,830 --> 02:07:15,490
+Oh my god!
+
+1701
+02:07:15,670 --> 02:07:16,510
+Come on!
+
+1702
+02:07:18,310 --> 02:07:20,830
+Okay, I can't mess up the timing, apparently.
+
+1703
+02:07:23,930 --> 02:07:25,530
+Yeah, I'm holding it.
+
+1704
+02:07:31,680 --> 02:07:33,020
+I'm holding it!
+
+1705
+02:07:37,300 --> 02:07:38,400
+Is that not...
+
+1706
+02:07:38,400 --> 02:07:39,180
+Should I let go?
+
+1707
+02:07:44,380 --> 02:07:46,140
+The southern, now close in.
+
+1708
+02:07:50,530 --> 02:07:55,330
+Oh my god, I had to, like, hold it the entire way.
+
+1709
+02:07:55,830 --> 02:07:57,470
+Oh my god, okay.
+
+1710
+02:07:58,550 --> 02:08:00,770
+I didn't realize I had to hold it the entire way.
+
+1711
+02:08:02,210 --> 02:08:02,490
+Alright.
+
+1712
+02:08:04,650 --> 02:08:05,230
+Wee!
+
+1713
+02:08:09,990 --> 02:08:11,430
+Alright, I got it.
+
+1714
+02:08:12,390 --> 02:08:15,890
+I let it go because I thought I wanted me to let go.
+
+1715
+02:08:17,530 --> 02:08:21,130
+You have to hold it.
+
+1716
+02:08:23,850 --> 02:08:25,890
+Because it says, no, but it says release it.
+
+1717
+02:08:26,070 --> 02:08:29,710
+So I didn't realize I had to wait until it told me to
+release.
+
+1718
+02:08:30,610 --> 02:08:35,110
+Okay, aiming to dive towards a titan from downward arrow
+will appear alongside.
+
+1719
+02:08:36,690 --> 02:08:38,790
+Okay, drop attacks deal extra damage.
+
+1720
+02:08:40,230 --> 02:08:41,830
+Let's use titans.
+
+1721
+02:08:41,890 --> 02:08:43,130
+themselves as footholds.
+
+1722
+02:08:43,270 --> 02:08:44,330
+Oh, yeah, they're boost jumps.
+
+1723
+02:08:45,670 --> 02:08:45,670
+Okay.
+
+1724
+02:08:46,990 --> 02:08:52,770
+And then...
+
+1725
+02:08:55,030 --> 02:08:56,750
+All right.
+
+1726
+02:08:59,710 --> 02:09:02,570
+Here's the other one.
+
+1727
+02:09:05,210 --> 02:09:06,110
+All right.
+
+1728
+02:09:12,650 --> 02:09:13,930
+Fuck, okay.
+
+1729
+02:09:15,350 --> 02:09:16,350
+Oh, this one's...
+
+1730
+02:09:16,350 --> 02:09:19,710
+Oh my god, come on!
+
+1731
+02:09:23,490 --> 02:09:23,910
+Yeah!
+
+1732
+02:09:26,380 --> 02:09:27,580
+There you go.
+
+1733
+02:09:29,460 --> 02:09:30,480
+Oh, this one's difficult.
+
+1734
+02:09:35,280 --> 02:09:36,420
+That's this!
+
+1735
+02:09:37,040 --> 02:09:38,260
+It's attack on Titan.
+
+1736
+02:09:48,370 --> 02:09:49,450
+Oh, that's difficult.
+
+1737
+02:09:49,650 --> 02:09:50,630
+That's hard to do.
+
+1738
+02:09:58,340 --> 02:09:59,480
+That one was difficult.
+
+1739
+02:10:02,260 --> 02:10:03,260
+Oh, man.
+
+1740
+02:10:03,460 --> 02:10:06,480
+The Wonder the Titans are so hard to kill.
+
+1741
+02:10:09,360 --> 02:10:10,540
+Oh, my God.
+
+1742
+02:10:12,080 --> 02:10:14,160
+So many moves.
+
+1743
+02:10:16,240 --> 02:10:18,020
+Not just square.
+
+1744
+02:10:19,020 --> 02:10:21,560
+There's square and a circle.
+
+1745
+02:10:27,640 --> 02:10:29,100
+Doki, wait, that's me!
+
+1746
+02:10:29,600 --> 02:10:30,320
+Doki, the chosen one!
+
+1747
+02:10:30,400 --> 02:10:31,700
+Yay, I'm in the game!
+
+1748
+02:10:34,600 --> 02:10:37,120
+Guys, I'm in the game!
+
+1749
+02:10:38,340 --> 02:10:41,420
+I have an official Wikipedia page!
+
+1750
+02:10:47,740 --> 02:10:48,360
+Um,
+
+1751
+02:10:55,640 --> 02:10:56,720
+yeah, I'm canon.
+
+1752
+02:10:58,980 --> 02:11:01,940
+Oh, instructor chosen one, can you help?
+
+1753
+02:11:07,140 --> 02:11:09,920
+That's what the chosen one is supposed to do, guys.
+
+1754
+02:11:30,380 --> 02:11:31,880
+Lucky for you.
+
+1755
+02:11:32,380 --> 02:11:33,740
+I'm an engineer.
+
+1756
+02:11:34,800 --> 02:11:36,060
+Leave it to me.
+
+1757
+02:11:36,920 --> 02:11:38,580
+I'm so cool.
+
+1758
+02:12:12,860 --> 02:12:13,880
+Let's see.
+
+1759
+02:12:20,380 --> 02:12:22,500
+I should look for the town being, yeah.
+
+1760
+02:12:37,340 --> 02:12:38,920
+I'm so humble.
+
+1761
+02:12:40,280 --> 02:12:40,960
+So humble.
+
+1762
+02:12:41,140 --> 02:12:41,760
+That's me.
+
+1763
+02:12:42,560 --> 02:12:45,080
+Who is that the chosen one would be so humble?
+
+1764
+02:13:04,040 --> 02:13:05,100
+She's so cool.
+
+1765
+02:13:05,300 --> 02:13:06,040
+Oh, I know.
+
+1766
+02:13:06,340 --> 02:13:06,560
+Oh!
+
+1767
+02:13:08,440 --> 02:13:11,100
+Some Bulidoki bird, the chosen one.
+
+1768
+02:13:27,500 --> 02:13:28,600
+Some days later.
+
+1769
+02:13:54,700 --> 02:13:57,960
+Yeah, do your cleaning duties first, bro.
+
+1770
+02:14:13,360 --> 02:14:16,220
+I'm so popular, guys.
+
+1771
+02:14:19,340 --> 02:14:21,400
+Oh, Krista's now accompanying me?
+
+1772
+02:14:22,640 --> 02:14:24,560
+Oh, keep believes in me.
+
+1773
+02:14:24,720 --> 02:14:25,620
+I knew it.
+
+1774
+02:14:26,300 --> 02:14:27,700
+I'm so trustworthy.
+
+1775
+02:14:28,860 --> 02:14:31,300
+I told you, would you trust me with your life?
+
+1776
+02:14:31,740 --> 02:14:32,620
+Because they would.
+
+1777
+02:14:33,820 --> 02:14:34,700
+I can only walk.
+
+1778
+02:14:41,060 --> 02:14:43,840
+Uh, you mean, is that dokey...
+
+1779
+02:14:43,840 --> 02:14:46,520
+You mean, is that dokeybird without a mustache?
+
+1780
+02:14:46,640 --> 02:14:47,740
+I was here first.
+
+1781
+02:14:48,580 --> 02:14:49,860
+I was born first.
+
+1782
+02:14:52,060 --> 02:14:53,480
+Damn, or walking right now?
+
+1783
+02:14:53,820 --> 02:14:54,780
+Wait, there's somebody here.
+
+1784
+02:14:56,060 --> 02:14:56,440
+Hold on.
+
+1785
+02:15:10,960 --> 02:15:12,240
+Who's that?
+
+1786
+02:15:17,840 --> 02:15:18,480
+Hypothermia?
+
+1787
+02:15:18,980 --> 02:15:21,400
+How the fuck did you get hypothermia, Krista?
+
+1788
+02:15:41,800 --> 02:15:44,640
+We're just glad you're okay, girl.
+
+1789
+02:15:45,500 --> 02:15:48,440
+I'm just glad you're okay, girl.
+
+1790
+02:16:00,820 --> 02:16:08,700
+all right we gotta go this way public information has been
+updated oh blizzard training i was gonna say how did you get
+
+1791
+02:16:08,700 --> 02:16:13,480
+oh there was a blizzard training oh what the also what the
+there's
+
+1792
+02:16:18,440 --> 02:16:19,960
+matter more in the future.
+
+1793
+02:16:22,220 --> 02:16:24,060
+I was like, is that me?
+
+1794
+02:16:26,940 --> 02:16:28,260
+That's so good.
+
+1795
+02:16:28,680 --> 02:16:33,240
+I know my character customization is so accurate.
+
+1796
+02:16:36,400 --> 02:16:38,560
+He's like, where did my mustache go?
+
+1797
+02:16:38,960 --> 02:16:40,100
+Where did it go?
+
+1798
+02:16:43,700 --> 02:16:48,420
+Oh, wait, she's doing it there, oh, she's doing her iconic
+pose.
+
+1799
+02:16:48,440 --> 02:16:49,520
+Oh, I like that.
+
+1800
+02:16:49,600 --> 02:16:53,940
+I like the illustrations in the back.
+
+1801
+02:16:56,760 --> 02:16:58,280
+Oh, look, yeah, she has a potato.
+
+1802
+02:16:58,900 --> 02:17:00,500
+It gets me every time.
+
+1803
+02:17:00,980 --> 02:17:02,240
+It never gets old.
+
+1804
+02:17:05,220 --> 02:17:08,300
+Oh, you see your relationship status with everybody, too.
+
+1805
+02:17:09,440 --> 02:17:11,520
+What if I romance Aaron?
+
+1806
+02:17:20,340 --> 02:17:21,040
+That's sweet.
+
+1807
+02:17:21,640 --> 02:17:22,200
+Yeah.
+
+1808
+02:17:48,010 --> 02:17:50,950
+Oh, you can go back to your old missions with him.
+
+1809
+02:17:51,250 --> 02:17:52,690
+It's like you're recounting history.
+
+1810
+02:17:53,470 --> 02:17:53,830
+I don't know.
+
+1811
+02:17:54,010 --> 02:17:55,090
+Let me switch cameras.
+
+1812
+02:17:55,090 --> 02:17:58,170
+Oh, I could do first person.
+
+1813
+02:17:59,490 --> 02:18:03,610
+Oh, go to a map to access fast travel.
+
+1814
+02:18:04,750 --> 02:18:06,770
+Uh, well, Christians display highlight fast travel.
+
+1815
+02:18:08,530 --> 02:18:10,710
+Oh, I didn't know you could do first person.
+
+1816
+02:18:10,990 --> 02:18:11,670
+Oh, that's cool.
+
+1817
+02:18:17,350 --> 02:18:17,950
+Uh.
+
+1818
+02:18:19,610 --> 02:18:21,950
+Oh, personal roster.
+
+1819
+02:18:22,510 --> 02:18:24,430
+Oh, these are people on my team right now.
+
+1820
+02:18:29,220 --> 02:18:29,820
+Oh.
+
+1821
+02:18:29,840 --> 02:18:31,400
+There's public information.
+
+1822
+02:18:31,960 --> 02:18:32,700
+Oh, the Titans.
+
+1823
+02:18:34,060 --> 02:18:35,040
+Oh, that's cool.
+
+1824
+02:18:35,360 --> 02:18:39,080
+Oh, it's a little like Wikipedia for you.
+
+1825
+02:18:39,340 --> 02:18:40,660
+But Doki, the chosen one.
+
+1826
+02:18:40,960 --> 02:18:41,840
+That's me.
+
+1827
+02:18:45,000 --> 02:18:45,620
+Location.
+
+1828
+02:18:47,780 --> 02:18:49,720
+They're all gonna live under my command.
+
+1829
+02:18:54,820 --> 02:18:55,440
+Okay.
+
+1830
+02:18:59,160 --> 02:18:59,780
+And...
+
+1831
+02:18:59,840 --> 02:19:01,840
+This is like...
+
+1832
+02:19:01,840 --> 02:19:03,840
+Yeah, so I can...
+
+1833
+02:19:04,620 --> 02:19:06,440
+Go back to it whenever I want.
+
+1834
+02:19:07,520 --> 02:19:09,000
+So cool, mysterious.
+
+1835
+02:19:09,400 --> 02:19:10,280
+Oh my god.
+
+1836
+02:19:14,600 --> 02:19:15,980
+See, I have to go downstairs.
+
+1837
+02:19:16,360 --> 02:19:18,040
+Wait, is there anything upstairs though?
+
+1838
+02:19:19,780 --> 02:19:21,280
+I wanna see if there's anything upstairs.
+
+1839
+02:19:24,890 --> 02:19:26,950
+No, I assume this loops, yeah.
+
+1840
+02:19:27,090 --> 02:19:28,030
+Oh, no, it doesn't.
+
+1841
+02:19:28,210 --> 02:19:30,330
+Oh, it's like another area.
+
+1842
+02:19:34,150 --> 02:19:35,350
+Uh-oh.
+
+1843
+02:19:35,810 --> 02:19:35,830
+Uh-oh.
+
+1844
+02:19:35,950 --> 02:19:38,090
+Just one minute, just give me a little bit.
+
+1845
+02:19:39,630 --> 02:19:45,770
+Just so you know, that gas and the gas is going to increase
+the gas Just so you can't do that.
+
+1846
+02:19:49,630 --> 02:19:55,470
+Well, no, I mean, it's not that I don't know, right?
+
+1847
+02:19:56,050 --> 02:19:57,350
+I'll keep it at least it's not worth it.
+
+1848
+02:19:59,590 --> 02:20:00,190
+Okay.
+
+1849
+02:20:02,910 --> 02:20:03,910
+It is!
+
+1850
+02:20:09,510 --> 02:20:14,690
+It's like I'm in the anime right now.
+
+1851
+02:20:15,450 --> 02:20:15,450
+Always.
+
+1852
+02:20:16,550 --> 02:20:17,390
+Reflection, yeah.
+
+1853
+02:20:17,970 --> 02:20:20,030
+I want to say it is your fault, but I don't have that
+option.
+
+1854
+02:20:20,690 --> 02:20:21,590
+Got tough love.
+
+1855
+02:20:26,010 --> 02:20:28,510
+What doesn't kill you makes you stronger, Thomas.
+
+1856
+02:20:34,630 --> 02:20:39,250
+Yeah, I used to be part of the Survey Corps, but then I
+retired.
+
+1857
+02:20:40,850 --> 02:20:41,630
+Because I lived.
+
+1858
+02:20:42,490 --> 02:20:43,850
+It's very rare, you see.
+
+1859
+02:20:44,410 --> 02:20:49,470
+It's very rare to see a retired Survey Corps member, but I
+usually don't live long enough to retire.
+
+1860
+02:20:51,910 --> 02:20:53,810
+I'm like an instructor for them now.
+
+1861
+02:20:57,450 --> 02:20:59,010
+I'm the one percent.
+
+1862
+02:21:04,330 --> 02:21:04,890
+Uh...
+
+1863
+02:21:04,890 --> 02:21:06,830
+They work a bit harder though, Connie.
+
+1864
+02:21:12,090 --> 02:21:13,830
+How's your mom, by the way?
+
+1865
+02:21:14,690 --> 02:21:16,470
+She's pretty much very much alive, right?
+
+1866
+02:21:31,410 --> 02:21:32,110
+All right.
+
+1867
+02:21:34,390 --> 02:21:36,190
+I understood him very well.
+
+1868
+02:21:36,650 --> 02:21:40,210
+Oh, there's Aaron, Armin, and Annie.
+
+1869
+02:21:40,990 --> 02:21:41,610
+Wait, yeah, Armin.
+
+1870
+02:21:41,750 --> 02:21:43,070
+I'm not here to talk to you.
+
+1871
+02:21:44,790 --> 02:21:47,290
+Yeah, Armin is just the third wheel.
+
+1872
+02:21:48,290 --> 02:21:49,610
+He's the fourth wheel, actually.
+
+1873
+02:21:58,410 --> 02:21:59,490
+That's true.
+
+1874
+02:22:01,210 --> 02:22:02,050
+That's actually true.
+
+1875
+02:22:10,410 --> 02:22:14,330
+Yeah, not all top 10 choose the military police.
+
+1876
+02:22:41,390 --> 02:22:45,630
+The two areads looking at each other.
+
+1877
+02:22:48,150 --> 02:22:51,450
+Oh, wait, I didn't see Mikasa there.
+
+1878
+02:22:53,690 --> 02:22:56,610
+I didn't see Mikasa there.
+
+1879
+02:23:07,110 --> 02:23:09,610
+And I saved the best for last.
+
+1880
+02:23:14,190 --> 02:23:16,990
+Oh my god, Bertha, you're so smart.
+
+1881
+02:23:18,590 --> 02:23:22,810
+I don't know why I'm so smart.
+
+1882
+02:23:26,610 --> 02:23:28,510
+Oh my god, you predicted that?
+
+1883
+02:23:28,610 --> 02:23:30,570
+You're so smart Berthos!
+
+1884
+02:23:31,110 --> 02:23:32,970
+Oh my god!
+
+1885
+02:23:33,390 --> 02:23:38,670
+Oh yeah, the sleeping positions!
+
+1886
+02:23:57,110 --> 02:23:58,830
+Oh my goodness!
+
+1887
+02:23:59,850 --> 02:24:00,970
+That's all that matters.
+
+1888
+02:24:02,130 --> 02:24:04,310
+I don't care about the other recruits.
+
+1889
+02:24:11,470 --> 02:24:12,350
+Let's go!
+
+1890
+02:24:14,230 --> 02:24:16,690
+Okay, let's go!
+
+1891
+02:24:17,410 --> 02:24:24,250
+Okay, let's go.
+
+1892
+02:24:25,310 --> 02:24:26,590
+Okay, let's go.
+
+1893
+02:24:31,050 --> 02:24:35,190
+I would say being small is actually beneficial if you're a
+VME user.
+
+1894
+02:24:36,270 --> 02:24:38,250
+The smaller you are, the faster you go.
+
+1895
+02:24:41,670 --> 02:24:43,410
+I'm so in, guys.
+
+1896
+02:24:49,250 --> 02:24:52,490
+You can tell who I ship birth gold with the most.
+
+1897
+02:24:54,710 --> 02:24:57,650
+And they say they were best friends and roommate.
+
+1898
+02:25:02,430 --> 02:25:03,270
+Exactly!
+
+1899
+02:25:03,630 --> 02:25:04,430
+More aerodynamic!
+
+1900
+02:25:05,910 --> 02:25:06,230
+More aerodynamic!
+
+1901
+02:25:06,230 --> 02:25:18,110
+I feel like that and my stomach won't aggre Hey, It's a good
+thing you are not so sure if I get that!
+
+1902
+02:25:39,610 --> 02:25:43,390
+I also love the 3D models for this game.
+
+1903
+02:25:44,030 --> 02:25:48,010
+Because it's very hard to make like anime models look good,
+you know?
+
+1904
+02:25:50,890 --> 02:25:58,610
+like how very accurate it is to like the anime style that's
+like one of the things i feel like is like an issue a lot of
+
+1905
+02:25:58,610 --> 02:26:09,430
+like anime games turn into 3d uh it's very hard to make like
+2d anime into a 3d game sometimes they look so off but like
+
+1906
+02:26:09,430 --> 02:26:11,990
+i really like how the 3d looks here
+
+1907
+02:26:18,390 --> 02:26:21,430
+you really see people don't Yeah, I knew.
+
+1908
+02:26:21,430 --> 02:26:22,130
+That's true.
+
+1909
+02:26:22,130 --> 02:26:24,150
+The moods shoe...
+
+1910
+02:26:24,150 --> 02:26:24,210
+...muchie, she lives.
+
+1911
+02:26:25,730 --> 02:26:26,630
+My...
+
+1912
+02:26:26,730 --> 02:26:28,410
+... '告诉' ...' ...' popping.
+
+1913
+02:26:29,630 --> 02:26:30,710
+It's good to me.
+
+1914
+02:26:30,710 --> 02:26:30,730
+...
+
+1915
+02:26:30,730 --> 02:26:30,870
+...
+
+1916
+02:26:30,870 --> 02:26:37,730
+... 'I'm totally thankful for the ...
+
+1917
+02:26:37,730 --> 02:26:38,930
+Let's do it.
+
+1918
+02:26:40,870 --> 02:26:41,130
+...
+
+1919
+02:26:42,250 --> 02:26:43,150
+...
+
+1920
+02:26:50,150 --> 02:26:52,330
+Yeah, a really big happy family.
+
+1921
+02:26:54,710 --> 02:26:55,130
+Exactly.
+
+1922
+02:26:56,950 --> 02:26:59,070
+We're all gonna live and grow old together.
+
+1923
+02:27:00,230 --> 02:27:03,170
+A right, an old age of 25.
+
+1924
+02:27:07,730 --> 02:27:10,870
+The very old, old age of 25.
+
+1925
+02:27:24,450 --> 02:27:26,190
+That's too old, Doki.
+
+1926
+02:27:26,510 --> 02:27:26,790
+You're right.
+
+1927
+02:27:26,950 --> 02:27:27,810
+Maybe 24.
+
+1928
+02:27:28,490 --> 02:27:30,550
+Let's not be too optimistic.
+
+1929
+02:27:30,730 --> 02:27:33,650
+here a
+
+1930
+02:27:39,340 --> 02:27:46,480
+member of the southern division of the 104th training corps
+he was one of the few survivors after titans ransacked as oh
+
+1931
+02:27:48,810 --> 02:27:51,070
+several more months later
+
+1932
+02:27:56,930 --> 02:27:58,670
+got this guys
+
+1933
+02:28:10,810 --> 02:28:14,350
+He was special, a chosen one.
+
+1934
+02:28:14,350 --> 02:28:14,370
+Me!
+
+1935
+02:28:18,470 --> 02:28:24,410
+Oh, he's talking about himself, that's right.
+
+1936
+02:28:31,450 --> 02:28:34,810
+See, guys, I lost 20 people.
+
+1937
+02:28:34,930 --> 02:28:36,130
+He lost hundreds.
+
+1938
+02:28:36,730 --> 02:28:38,670
+This makes me different from him.
+
+1939
+02:28:38,750 --> 02:28:40,130
+It's like I'm the chosen one.
+
+1940
+02:28:40,390 --> 02:28:40,870
+He's not
+
+1941
+02:29:13,830 --> 02:29:15,390
+That's right.
+
+1942
+02:29:16,790 --> 02:29:19,050
+LeBron's signing up.
+
+1943
+02:29:19,950 --> 02:29:23,550
+LeBron is a friendly matchup with the kids.
+
+1944
+02:29:42,150 --> 02:29:45,730
+LeBron in the friendly pickup game against middle school
+children.
+
+1945
+02:29:52,250 --> 02:29:56,350
+Okay, it's enabled each time each press toggles.
+
+1946
+02:29:56,750 --> 02:29:57,230
+Oh, okay.
+
+1947
+02:30:00,590 --> 02:30:02,450
+Use to control and press to turn.
+
+1948
+02:30:02,590 --> 02:30:05,290
+Okay, I have it on for now.
+
+1949
+02:30:16,150 --> 02:30:17,750
+Then why don't...
+
+1950
+02:30:19,390 --> 02:30:20,790
+Then why don't you quit?
+
+1951
+02:30:21,150 --> 02:30:21,830
+Just leave.
+
+1952
+02:30:26,190 --> 02:30:29,290
+I'm trying to change the timeline, guys.
+
+1953
+02:30:32,030 --> 02:30:34,450
+Guys, I want to change the timeline.
+
+1954
+02:30:34,670 --> 02:30:35,290
+You should quit.
+
+1955
+02:30:51,190 --> 02:30:57,010
+I will save my own sheet.
+
+1956
+02:30:59,970 --> 02:31:01,470
+All right, let's go.
+
+1957
+02:31:02,730 --> 02:31:03,950
+Got this.
+
+1958
+02:31:07,290 --> 02:31:09,370
+You should quit now.
+
+1959
+02:31:32,230 --> 02:31:33,050
+Oh my god.
+
+1960
+02:31:34,110 --> 02:31:36,150
+I don't know if I... I think I messed it up.
+
+1961
+02:31:36,170 --> 02:31:45,550
+up guys oh my god messed it up
+
+1962
+02:31:48,910 --> 02:31:50,190
+oh fuck
+
+1963
+02:32:02,190 --> 02:32:06,770
+okay the auto shit is actually fucking me up guys not gonna
+let Why?
+
+1964
+02:32:11,490 --> 02:32:12,070
+No!
+
+1965
+02:32:19,270 --> 02:32:23,050
+Oh my god, the Arnold shit is actually fucking me up though.
+
+1966
+02:32:24,350 --> 02:32:26,090
+Actually messing me up.
+
+1967
+02:32:30,810 --> 02:32:31,210
+Okay.
+
+1968
+02:32:31,210 --> 02:32:38,210
+All right, I got it.
+
+1969
+02:32:38,910 --> 02:32:43,110
+All right, I got this.
+
+1970
+02:32:45,750 --> 02:32:47,990
+All right.
+
+1971
+02:32:48,250 --> 02:32:49,410
+All right, okay.
+
+1972
+02:32:53,080 --> 02:32:53,860
+Boom!
+
+1973
+02:32:57,570 --> 02:32:57,690
+Bubbles!
+
+1974
+02:32:57,870 --> 02:32:58,590
+I'm comboing!
+
+1975
+02:33:03,230 --> 02:33:05,950
+Wait, where is his neck?
+
+1976
+02:33:06,590 --> 02:33:09,270
+Where is his regular titans?
+
+1977
+02:33:09,910 --> 02:33:10,670
+Where's his feet?
+
+1978
+02:33:15,550 --> 02:33:16,670
+All right.
+
+1979
+02:33:18,230 --> 02:33:18,690
+I'm doing it.
+
+1980
+02:33:18,950 --> 02:33:20,170
+I'm starting to believe, guys.
+
+1981
+02:33:21,950 --> 02:33:23,150
+I'm starting to believe.
+
+1982
+02:33:26,670 --> 02:33:30,570
+Start to believe!
+
+1983
+02:33:32,590 --> 02:33:33,230
+Alright,
+
+1984
+02:33:36,450 --> 02:33:39,110
+there you go.
+
+1985
+02:33:39,210 --> 02:33:42,210
+Alright, there you go.
+
+1986
+02:33:42,270 --> 02:33:42,770
+Slash!
+
+1987
+02:33:57,010 --> 02:34:07,530
+that's right number one that's how you do it that's right
+kids you'll never be good as me you'll never be as good
+
+1988
+02:34:10,870 --> 02:34:12,270
+Yeah.
+
+1989
+02:34:12,710 --> 02:34:13,390
+Yeah.
+
+1990
+02:34:13,390 --> 02:34:15,190
+Oh, whoops.
+
+1991
+02:34:15,190 --> 02:34:15,690
+Whoops.
+
+1992
+02:34:16,730 --> 02:34:17,310
+Whoops.
+
+1993
+02:34:18,070 --> 02:34:23,810
+There you go.
+
+1994
+02:34:23,810 --> 02:34:27,410
+Oh, that's awkward.
+
+1995
+02:34:29,110 --> 02:34:32,610
+I just felt bad, guys.
+
+1996
+02:34:37,490 --> 02:34:39,850
+I just want to let them catch up, you know?
+
+1997
+02:34:44,270 --> 02:34:45,310
+I felt bad.
+
+1998
+02:34:45,470 --> 02:34:46,550
+I'm letting her catch up.
+
+1999
+02:34:51,760 --> 02:34:53,000
+Alright, there we go.
+
+2000
+02:35:01,520 --> 02:35:02,920
+Where are the arrests?
+
+2001
+02:35:03,040 --> 02:35:04,140
+Oh my god, there it is.
+
+2002
+02:35:10,000 --> 02:35:11,540
+Oh, come on!
+
+2003
+02:35:11,800 --> 02:35:12,220
+There you go.
+
+2004
+02:35:12,940 --> 02:35:13,460
+Can't let her get it.
+
+2005
+02:35:13,800 --> 02:35:14,340
+There you go.
+
+2006
+02:35:14,600 --> 02:35:15,040
+Got it.
+
+2007
+02:35:19,580 --> 02:35:20,540
+There you go.
+
+2008
+02:35:20,700 --> 02:35:20,940
+There you go.
+
+2009
+02:35:21,700 --> 02:35:25,220
+Oh my god, please.
+
+2010
+02:35:25,940 --> 02:35:26,620
+Can't let her have this!
+
+2011
+02:35:27,320 --> 02:35:28,160
+It's mine!
+
+2012
+02:35:30,540 --> 02:35:31,280
+There you go.
+
+2013
+02:35:31,700 --> 02:35:32,960
+I got it before she got it.
+
+2014
+02:35:38,500 --> 02:35:40,300
+There you go.
+
+2015
+02:35:40,300 --> 02:35:41,920
+I should get it with the momentum.
+
+2016
+02:35:43,560 --> 02:35:45,120
+Get that momentum!
+
+2017
+02:35:47,340 --> 02:35:48,200
+Oh god.
+
+2018
+02:35:49,720 --> 02:35:53,060
+Oh my god, she's getting closer.
+
+2019
+02:35:54,400 --> 02:35:57,840
+We gotta get this.
+
+2020
+02:36:01,320 --> 02:36:03,200
+We can't let her get close!
+
+2021
+02:36:03,760 --> 02:36:05,380
+I need to make her feel inferior!
+
+2022
+02:36:12,040 --> 02:36:16,080
+All right, there we go.
+
+2023
+02:36:16,860 --> 02:36:18,560
+Okay, wait, wait, wait, wait.
+
+2024
+02:36:19,640 --> 02:36:20,500
+There we go.
+
+2025
+02:36:21,540 --> 02:36:22,340
+What the fuck?
+
+2026
+02:36:24,540 --> 02:36:26,040
+Why is it not slashing?
+
+2027
+02:36:28,300 --> 02:36:29,820
+Oh, my blade!
+
+2028
+02:36:30,700 --> 02:36:32,080
+Oh, fuck, that's why!
+
+2029
+02:36:32,220 --> 02:36:33,460
+Okay, what's...
+
+2030
+02:36:33,460 --> 02:36:34,300
+Reload!
+
+2031
+02:36:37,700 --> 02:36:39,220
+My blades are broken.
+
+2032
+02:36:39,880 --> 02:36:42,740
+I forgot to reload my blades.
+
+2033
+02:36:45,540 --> 02:36:46,320
+I...
+
+2034
+02:36:46,320 --> 02:36:47,200
+Reload.
+
+2035
+02:36:47,900 --> 02:36:49,500
+Welcome, thank you for the gift of the ship.
+
+2036
+02:36:49,860 --> 02:36:50,620
+Thank you.
+
+2037
+02:36:51,460 --> 02:36:53,600
+Excuse you.
+
+2038
+02:36:54,600 --> 02:36:58,380
+I killed a lot of titans even when my blades are broken.
+
+2039
+02:37:02,320 --> 02:37:04,440
+I'm you but cooler, Aaron.
+
+2040
+02:37:05,980 --> 02:37:07,240
+Still what?
+
+2041
+02:37:10,400 --> 02:37:21,380
+they couldn't even beat a man with no with broken blade
+maybe they need a more a couple more years guys maybe even a
+
+2042
+02:37:21,380 --> 02:37:26,900
+training court a little bit longer maybe karma they couldn't
+even beat me
+
+2043
+02:37:43,690 --> 02:37:49,710
+Yeah, I nerfed myself and I still won.
+
+2044
+02:37:50,090 --> 02:37:50,770
+That's aura.
+
+2045
+02:37:54,970 --> 02:37:57,650
+Um, I like to put Bertho rank one.
+
+2046
+02:37:58,170 --> 02:38:01,710
+I like to veto this.
+
+2047
+02:38:02,430 --> 02:38:04,110
+Rikidae, even a rui-no-nay, it's-nay.
+
+2048
+02:38:06,890 --> 02:38:10,910
+Riner Browne is a good, strong, tight-cooked, strong,
+strong, strong.
+
+2049
+02:38:12,050 --> 02:38:21,610
+Veltor and Fuber are the same size and power of the enemy,
+Leonhardt, Zankek, and his head are the best of the two, and
+
+2050
+02:38:21,610 --> 02:38:23,550
+the four, these three, they are all.
+
+2051
+02:38:24,630 --> 02:38:26,030
+Next, I want to ask you a little bit of your own opinion.
+
+2052
+02:38:27,790 --> 02:38:29,270
+First, Jan Kirstein.
+
+2053
+02:38:39,690 --> 02:38:43,710
+should take fifth place what's up to me
+
+2054
+02:38:47,390 --> 02:38:59,220
+i would say jean jean so it makes aaron can be more
+motivated to try harder
+
+2055
+02:39:08,530 --> 02:39:13,130
+What will be unarmed against Titans?
+
+2056
+02:39:17,490 --> 02:39:19,710
+What do you mean?
+
+2057
+02:39:20,390 --> 02:39:21,810
+What will be unarmed?
+
+2058
+02:39:24,930 --> 02:39:29,130
+What's that gonna matter?
+
+2059
+02:39:34,210 --> 02:39:36,150
+He's gonna start punching.
+
+2060
+02:39:36,290 --> 02:39:49,850
+the titans we don't know that yet but the thing is we don't
+know that yet well you mean who cares about thomas and mina
+
+2061
+02:39:58,010 --> 02:39:59,390
+Definitely not Armin.
+
+2062
+02:40:02,170 --> 02:40:03,530
+I mean, I'm not even sure.
+
+2063
+02:40:05,510 --> 02:40:06,050
+I'm not as a good thing.
+
+2064
+02:40:06,050 --> 02:40:06,610
+Other things?
+
+2065
+02:40:08,670 --> 02:40:10,450
+No, I don't know.
+
+2066
+02:40:10,450 --> 02:40:12,330
+Then I'll Krista Lenz, I'll choose.
+
+2067
+02:40:13,570 --> 02:40:14,340
+I'll just let you know.
+
+2068
+02:40:14,910 --> 02:40:15,970
+I'll meet Armin Arrelton.
+
+2069
+02:40:16,190 --> 02:40:17,670
+I'll be able to talk to you.
+
+2070
+02:40:17,670 --> 02:40:18,290
+I'll be the one.
+
+2071
+02:40:18,550 --> 02:40:18,790
+I'll be the one.
+
+2072
+02:40:20,290 --> 02:40:23,830
+I've heard enough transfer him to the engineer department.
+
+2073
+02:40:43,880 --> 02:40:53,460
+Like, I feel like unarmed combat should not matter on the
+grades, on these grades, because it's like, when will we
+
+2074
+02:40:53,460 --> 02:40:54,500
+ever be un...
+
+2075
+02:40:54,500 --> 02:40:57,940
+Like, okay, let's just hypothetically, everyone did not have
+the Titan power.
+
+2076
+02:40:58,400 --> 02:41:00,440
+Like, it's not useful at all.
+
+2077
+02:41:03,820 --> 02:41:05,680
+Because he wants to join the Survey Corps.
+
+2078
+02:41:06,140 --> 02:41:07,940
+When will you ever be unarmed?
+
+2079
+02:41:08,600 --> 02:41:12,340
+Like, what are you going to do?
+
+2080
+02:41:12,680 --> 02:41:14,240
+Fucking punch their ankles?
+
+2081
+02:41:21,050 --> 02:41:24,490
+Yeah, but we all know he's not going to fucking join the
+military police.
+
+2082
+02:41:27,810 --> 02:41:30,010
+He's got punches at his real life.
+
+2083
+02:41:30,430 --> 02:41:32,330
+I mean, yeah, when he has the time, like, yes.
+
+2084
+02:41:32,590 --> 02:41:34,370
+But we're going, we don't know that yet.
+
+2085
+02:41:39,910 --> 02:41:40,790
+Shouldn't matter.
+
+2086
+02:41:41,130 --> 02:41:44,530
+Gene has better BME skills than him.
+
+2087
+02:41:45,510 --> 02:41:47,390
+And that's what matters the most.
+
+2088
+02:41:49,710 --> 02:41:50,490
+Oh, shit.
+
+2089
+02:41:50,670 --> 02:41:51,870
+I keep forgetting that's me.
+
+2090
+02:41:54,090 --> 02:41:56,110
+I've always looked at him for so long.
+
+2091
+02:41:56,210 --> 02:41:59,590
+The mustache is like, I don't even see the mustache anymore.
+
+2092
+02:42:04,310 --> 02:42:05,390
+That's all I had to tell.
+
+2093
+02:42:05,650 --> 02:42:11,190
+You know, when like, Like certain characteristics are like
+disappear in your brain.
+
+2094
+02:42:16,570 --> 02:42:19,490
+I thought that was errant for a second.
+
+2095
+02:42:27,650 --> 02:42:30,650
+It broke on an exterior scouting mission.
+
+2096
+02:42:31,810 --> 02:42:32,130
+That's...
+
+2097
+02:42:33,270 --> 02:42:33,910
+...
+
+2098
+02:42:33,910 --> 02:42:34,050
+...
+
+2099
+02:42:34,050 --> 02:42:34,110
+...
+
+2100
+02:42:34,110 --> 02:42:35,010
+...
+
+2101
+02:42:35,010 --> 02:42:36,110
+...
+
+2102
+02:42:36,110 --> 02:42:36,130
+...
+
+2103
+02:42:36,130 --> 02:42:36,370
+...
+
+2104
+02:42:36,370 --> 02:42:36,390
+...
+
+2105
+02:42:50,090 --> 02:42:57,450
+It symbolizes the outside world.
+
+2106
+02:43:04,740 --> 02:43:05,440
+What?
+
+2107
+02:43:06,560 --> 02:43:11,180
+The being the chosen one?
+
+2108
+02:43:32,220 --> 02:43:34,900
+Oh my god, I got the eye color right too.
+
+2109
+02:43:35,000 --> 02:43:35,900
+I just noticed that.
+
+2110
+02:43:37,240 --> 02:43:38,420
+There's a lot to do first.
+
+2111
+02:43:43,300 --> 02:43:44,980
+It's like a mirror.
+
+2112
+02:43:53,940 --> 02:44:03,600
+It looks like the cut from Aaron to me gets me every time.
+
+2113
+02:44:06,880 --> 02:44:08,620
+It never gets old.
+
+2114
+02:44:08,720 --> 02:44:09,320
+I'm sorry.
+
+2115
+02:44:11,180 --> 02:44:21,130
+here every time that's it then the closing ceremony is over
+with hard to believe it's been three three years
+
+2116
+02:44:57,080 --> 02:44:59,200
+I'm going back to the survey core.
+
+2117
+02:44:59,700 --> 02:45:01,880
+That's just that easy to fix PTSD.
+
+2118
+02:45:06,780 --> 02:45:07,320
+Guys, I'm cured.
+
+2119
+02:45:10,820 --> 02:45:12,480
+I'm fucking cured, guys.
+
+2120
+02:45:12,740 --> 02:45:25,980
+it's that easy i was like damn your motivation is what
+drives you there are various different motivate motivations
+
+2121
+02:45:25,980 --> 02:45:32,840
+and each of your actions corresponds to one leveling up by
+taking actions that match each way of your life no belt
+
+2122
+02:45:32,840 --> 02:45:41,860
+points oh my god there's a skill tree bravery knowledge and
+leadership personal growth occurs when you something that's
+
+2123
+02:45:41,860 --> 02:45:50,080
+true the particular motivation for bravery that's battling
+titans for knowledge is exploring exterior and developing
+
+2124
+02:45:50,080 --> 02:46:01,850
+equipment and for leadership it's managing the squad and
+interacting with conrad's you're right i'm too too busy to
+
+2125
+02:46:01,850 --> 02:46:03,750
+process my trauma apparently
+
+2126
+02:46:09,100 --> 02:46:19,980
+check motivation on the info menu to see which skills and
+traits you've acquired all right by expanding motivation
+
+2127
+02:46:19,980 --> 02:46:27,900
+points and also as rewards for offering vice to comrades
+skills need to be equipped in order to make use of them
+
+2128
+02:46:34,040 --> 02:46:41,000
+uh traits on a hand in hand come into effect as soon as you
+acquire them with some expectation you can toggle traits on
+
+2129
+02:46:41,000 --> 02:46:51,620
+and off if you can toggle activation depending on different
+situations okay oh i can toggle I'll go to them depending on
+
+2130
+02:46:51,620 --> 02:46:52,980
+what mission I'm doing.
+
+2131
+02:46:55,600 --> 02:46:55,700
+Oh.
+
+2132
+02:46:57,440 --> 02:46:59,140
+Oh, that's interesting.
+
+2133
+02:47:02,580 --> 02:47:05,640
+So it depends on, like, what exactly I'm doing at that time.
+
+2134
+02:47:06,380 --> 02:47:07,400
+I get it.
+
+2135
+02:47:14,690 --> 02:47:16,050
+That's very interesting.
+
+2136
+02:47:29,690 --> 02:47:31,170
+At two units...
+
+2137
+02:47:31,170 --> 02:47:33,390
+At two skills to the skill capacity.
+
+2138
+02:47:36,070 --> 02:47:36,630
+Okay.
+
+2139
+02:47:37,990 --> 02:47:39,250
+now has more faith in you.
+
+2140
+02:47:39,350 --> 02:47:40,110
+What did I do?
+
+2141
+02:47:46,570 --> 02:47:48,490
+Oh, they all believe in me now.
+
+2142
+02:47:48,870 --> 02:47:49,130
+Okay.
+
+2143
+02:47:51,490 --> 02:47:52,770
+is this one.
+
+2144
+02:47:54,830 --> 02:47:56,990
+Oh, I don't have enough motivation points.
+
+2145
+02:48:01,110 --> 02:48:01,310
+Alright.
+
+2146
+02:48:02,030 --> 02:48:02,490
+Yeah!
+
+2147
+02:48:03,070 --> 02:48:04,730
+The one that matters the most.
+
+2148
+02:48:05,370 --> 02:48:06,290
+Ha ha ha ha.
+
+2149
+02:48:11,990 --> 02:48:12,950
+Hell yeah.
+
+2150
+02:48:19,800 --> 02:48:20,240
+All right.
+
+2151
+02:48:21,020 --> 02:48:21,340
+Let's see.
+
+2152
+02:48:30,110 --> 02:48:32,030
+Sorry, I look at this real quick.
+
+2153
+02:48:34,390 --> 02:48:34,690
+All right.
+
+2154
+02:48:36,690 --> 02:48:37,710
+I'm going to talk to you.
+
+2155
+02:48:39,170 --> 02:48:40,010
+For me!
+
+2156
+02:48:46,800 --> 02:48:47,280
+Yeah!
+
+2157
+02:48:47,820 --> 02:48:52,500
+Okay, I think this is a good time to call it here, guys.
+
+2158
+02:48:53,780 --> 02:48:54,360
+Thank you.
+
+2159
+02:48:54,400 --> 02:48:59,120
+I want to say I think this is a good stopping point, guys,
+for this sponsor.
+
+2160
+02:48:59,420 --> 02:49:03,220
+But, yeah, if you guys want to learn more about the game,
+you want to play it yourself.
+
+2161
+02:49:03,700 --> 02:49:03,960
+Oh, my God.
+
+2162
+02:49:04,040 --> 02:49:04,940
+I got to take a photo of this.
+
+2163
+02:49:05,540 --> 02:49:05,840
+Hello.
+
+2164
+02:49:09,500 --> 02:49:14,120
+But, again, thank you again to Koei for sponsoring today's
+stream.
+
+2165
+02:49:15,140 --> 02:49:16,600
+I really appreciate... I can't believe... Oh, my God.
+
+2166
+02:49:16,660 --> 02:49:18,380
+I can't believe I'm sponsoring to play Attack on Titan.
+
+2167
+02:49:20,240 --> 02:49:21,620
+Attack on Titan 3, too.
+
+2168
+02:49:23,060 --> 02:49:28,960
+If you guys want to check out the game yourself or play
+further than me, please feel free to click on the link
+
+2169
+02:49:28,960 --> 02:49:31,440
+pinned in the chat or in the description below.
+
+2170
+02:49:31,680 --> 02:49:38,620
+It really does help support the stream, support the channel,
+and also support Attack on Titan 3 and Koei.
+
+2171
+02:49:39,400 --> 02:49:40,740
+So I would really appreciate it.
+
+2172
+02:49:40,920 --> 02:49:42,640
+Just, you know, check out the game yourself as well.
+
+2173
+02:49:42,860 --> 02:49:45,280
+It made me, you know, progress further than me.
+
+2174
+02:49:46,920 --> 02:49:48,940
+I definitely enjoyed it a lot for sure.
+
+2175
+02:49:48,940 --> 02:49:57,460
+It's a very, I really like the, everything feels like very,
+like, I'm, you know, like very natural that, like, in the
+
+2176
+02:49:57,460 --> 02:50:03,960
+game as well, there's a reason why I'm, like, in the game,
+like, I'm not putting, I'm not putting, like, any of the
+
+2177
+02:50:03,960 --> 02:50:11,620
+other established characters, like, I'm my own character, I
+get to have, like, my decisions affect the, affect the
+
+2178
+02:50:11,620 --> 02:50:17,920
+progression of the story as well, and the customization, I
+really like the customization of this game as well, it's
+
+2179
+02:50:17,920 --> 02:50:18,920
+very detailed, too.
+
+2180
+02:50:18,940 --> 02:50:28,680
+I can basically look like any one of them But a huge shout
+out again Thank you for Koi for the sponsor You can Okay let
+
+2181
+02:50:28,680 --> 02:50:29,140
+me see
+
+2182
+02:50:33,260 --> 02:50:42,680
+But let me get this real quick But yeah I want to take I
+want to try out the game yourself You can check it out on
+
+2183
+02:50:43,400 --> 02:50:50,460
+PS5, Xbox Series XS, Steam and the Nintendo Switch too Or
+you can wishlessly game and you're like you know undecided
+
+2184
+02:50:50,460 --> 02:51:00,300
+for now you can still wish list the game and everything um
+but um i really love the experience of the game itself um
+
+2185
+02:51:00,300 --> 02:51:08,880
+and i you know it you know it's cool that you can play from
+the beginning all the way to the end as well i think that's
+
+2186
+02:51:08,880 --> 02:51:16,200
+really cool uh there's also a free demo oh yes if you're
+still undecided there is a uh free demo of the game that you
+
+2187
+02:51:16,200 --> 02:51:19,180
+can check out and like, you know, play, check, try the
+controls out yourself.
+
+2188
+02:51:19,480 --> 02:51:20,280
+I'm using controller.
+
+2189
+02:51:20,400 --> 02:51:25,380
+I don't know how it is on mouse and keyboard, but I feel
+like this game is quite a controller game, just because of
+
+2190
+02:51:25,380 --> 02:51:26,640
+all the movement and stuff.
+
+2191
+02:51:28,100 --> 02:51:29,960
+Oh, maybe I would have done better on mouse and keyboard.
+
+2192
+02:51:30,320 --> 02:51:34,840
+I just felt like, for the VME maneuver, I felt like I had to
+use a controller.
+
+2193
+02:51:36,020 --> 02:51:38,720
+But, you know, you can try it on mouse and keyboard, see if
+that's easier.
+
+2194
+02:51:40,140 --> 02:51:42,200
+But anyway, guys, I'm going to call here today.
+
+2195
+02:51:42,620 --> 02:51:45,560
+As always, everybody, stay hydrated, posture check.
+
+2196
+02:51:45,580 --> 02:51:53,060
+get up and move around to get that blood flowing and if you
+stood up for me head to bed cause you deserve it i'll see
+
+2197
+02:51:53,060 --> 02:52:04,220
+you guys next time oh yeah and i get i like that i got to
+talk to britton yeah uh oh joe uh oh joe thank you for the
+
+2198
+02:52:04,220 --> 02:52:08,900
+super chat thank you thank you i appreciate the space and
+vibe you and the goons got for real thank you the super chat
+
+2199
+02:52:08,900 --> 02:52:15,740
+thank you thank you nobody's think of a super chat thank you
+thank you good night toky hope you have some fun games Well,
+
+2200
+02:52:15,880 --> 02:52:16,400
+thank you, Mr. Prasad.
+
+2201
+02:52:16,540 --> 02:52:17,180
+Thank you, thank you.
+
+2202
+02:52:17,260 --> 02:52:19,280
+Yeah, I have to practice for the tournament tomorrow.
+
+2203
+02:52:19,640 --> 02:52:22,340
+I was like, oh my gosh, all right, tomorrow's my rest day
+now.
+
+2204
+02:52:22,600 --> 02:52:24,180
+And I was like, oh, the tournament's tomorrow.
+
+2205
+02:52:27,080 --> 02:52:31,840
+I was like, Joey, can't wait to have a rest day tomorrow.
+
+2206
+02:52:32,340 --> 02:52:34,800
+And I was like, oh, whoops, tournament's tomorrow.
+
+2207
+02:52:35,580 --> 02:52:37,000
+Guess I gotta practice.
+
+2208
+02:52:37,420 --> 02:52:39,700
+I did not practice at all since waking up.
+
+2209
+02:52:39,940 --> 02:52:42,020
+I passed out after yesterday's tournament.
+
+2210
+02:52:42,900 --> 02:52:45,000
+And I woke up, did some work stuff.
+
+2211
+02:52:45,580 --> 02:52:51,880
+another nap uh took a three hour nap because i was so tired
+i had like i slept 11 hours by the way and i was still so
+
+2212
+02:52:51,880 --> 02:53:00,900
+tired like i worked a bit and i took a nap and because i was
+still so tired but i'm okay now i'm okay no i'm gonna get
+
+2213
+02:53:00,900 --> 02:53:05,940
+absolutely destroyed tomorrow i know everybody's labbing
+against me but the thing is i have to practice against
+
+2214
+02:53:05,940 --> 02:53:12,760
+everyone dude like that's the worst part when everybody's
+labbing against me while i have to lab against three
+
+2215
+02:53:12,760 --> 02:53:17,440
+different That's the worst part.
+
+2216
+02:53:17,920 --> 02:53:18,460
+Anyway, guys.
+
+2217
+02:53:18,680 --> 02:53:20,080
+I'm going to see you guys later, everybody.
+
+2218
+02:53:20,580 --> 02:53:21,620
+Bye, guys.
+
+2219
+02:53:22,720 --> 02:53:23,140
+Bye.
+
